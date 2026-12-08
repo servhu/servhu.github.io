@@ -10,6 +10,26 @@ header('Cache-Control: no-store');
 const ZIEL = 'mail@meinlev.de';
 const ABSENDER = 'mail@meinlev.de';
 
+// Zweiter Weg, falls mail() auf dem Server gesperrt ist: direkt an den eigenen Mailserver (localhost:25).
+// Die Mail geht nur an das eigene Postfach (ZIEL), deshalb braucht es keine Anmeldung.
+function smtp_lokal(string $an, string $von, string $betreff, string $kopf, string $inhalt): bool {
+    $s = @fsockopen('127.0.0.1', 25, $nr, $txt, 10);
+    if (!$s) { error_log("meinlev-formular: SMTP lokal nicht erreichbar: $txt"); return false; }
+    stream_set_timeout($s, 15);
+    $lies = function () use ($s) { $z = ''; while (($l = fgets($s, 1024)) !== false) { $z .= $l; if (strlen($l) < 4 || $l[3] === ' ') break; } return $z; };
+    $cmd = function (string $c, string $soll) use ($s, $lies) { fwrite($s, $c . "\r\n"); $a = $lies(); if (strpos($a, $soll) !== 0) { error_log('meinlev-formular: SMTP ' . strtok($c, ' ') . ' -> ' . trim($a)); return false; } return true; };
+    if (strpos($lies(), '220') !== 0) { fclose($s); return false; }
+    $ok = $cmd('EHLO meinlev.de', '250') && $cmd("MAIL FROM:<$von>", '250') && $cmd("RCPT TO:<$an>", '250') && $cmd('DATA', '354');
+    if ($ok) {
+        $daten = "To: <$an>\r\nSubject: $betreff\r\nDate: " . date('r') . "\r\nMessage-ID: <" . bin2hex(random_bytes(8)) . "@meinlev.de>\r\n" . $kopf . "\r\n\r\n" . $inhalt;
+        $daten = preg_replace('/^\./m', '..', str_replace(["\r\n", "\n"], ["\n", "\r\n"], $daten));
+        fwrite($s, $daten . "\r\n.\r\n");
+        $a = $lies(); $ok = strpos($a, '250') === 0; if (!$ok) error_log('meinlev-formular: SMTP DATA -> ' . trim($a));
+    }
+    @fwrite($s, "QUIT\r\n"); fclose($s);
+    return $ok;
+}
+
 function antwort(bool $ok, string $fehler = ''): void {
     echo json_encode($ok ? ['ok' => true] : ['ok' => false, 'fehler' => $fehler], JSON_UNESCAPED_UNICODE);
     exit;
@@ -132,5 +152,6 @@ if (!$ok) {
     $ok = @mail(ZIEL, $betreffKod, $body, implode("\r\n", $header));
     if (!$ok) { $e = error_get_last(); error_log('meinlev-formular: mail() ohne -f fehlgeschlagen: ' . ($e['message'] ?? 'ohne Meldung')); }
 }
+if (!$ok) { $ok = smtp_lokal(ZIEL, ABSENDER, $betreffKod, implode("\r\n", $header), $body); }
 if (!$ok) { http_response_code(500); antwort(false, ''); }   // leer: Seite bietet den E-Mail-Weg an
 antwort(true);
