@@ -217,6 +217,7 @@
     var S = { q: "", zeit: "alle", st: "", kat: "", ab: "", vorbei: false };
     var p = parseSearch(search); ["q", "zeit", "st", "kat", "ab"].forEach(function (k) { if (p[k]) S[k] = p[k]; });
     if (p.vorbei) S.vorbei = true;
+    form.addEventListener("submit", function (ev) { ev.preventDefault(); });
     var el = form.elements;
     var mf = $("[data-mehrfilter]", form);
     function mfSet(on) { form.classList.toggle("offen", on); if (mf) mf.setAttribute("aria-expanded", on ? "true" : "false"); }
