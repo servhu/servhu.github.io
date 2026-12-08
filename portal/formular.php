@@ -10,16 +10,35 @@ header('Cache-Control: no-store');
 const ZIEL = 'mail@meinlev.de';
 const ABSENDER = 'mail@meinlev.de';
 
-// Zweiter Weg, falls mail() auf dem Server gesperrt ist: direkt an den eigenen Mailserver (localhost:25).
-// Die Mail geht nur an das eigene Postfach (ZIEL), deshalb braucht es keine Anmeldung.
-function smtp_lokal(string $an, string $von, string $betreff, string $kopf, string $inhalt): bool {
-    $s = @fsockopen('127.0.0.1', 25, $nr, $txt, 10);
-    if (!$s) { error_log("meinlev-formular: SMTP lokal nicht erreichbar: $txt"); return false; }
-    stream_set_timeout($s, 15);
-    $lies = function () use ($s) { $z = ''; while (($l = fgets($s, 1024)) !== false) { $z .= $l; if (strlen($l) < 4 || $l[3] === ' ') break; } return $z; };
-    $cmd = function (string $c, string $soll) use ($s, $lies) { fwrite($s, $c . "\r\n"); $a = $lies(); if (strpos($a, $soll) !== 0) { error_log('meinlev-formular: SMTP ' . strtok($c, ' ') . ' -> ' . trim($a)); return false; } return true; };
-    if (strpos($lies(), '220') !== 0) { fclose($s); return false; }
-    $ok = $cmd('EHLO meinlev.de', '250') && $cmd("MAIL FROM:<$von>", '250') && $cmd("RCPT TO:<$an>", '250') && $cmd('DATA', '354');
+// Versand per angemeldetem SMTP (Power Netz: mail() und Port 25 sind gesperrt).
+// Zugangsdaten liegen NICHT hier und nicht im Repo, sondern in einer Datei AUSSERHALB von /httpdocs:
+//   <Webspace>/meinlev-formular-smtp.php  mit Inhalt:  <?php return ['user' => 'mail@meinlev.de', 'pass' => '...'];
+const SMTP_HOST = 'd310.x-mailer.de';
+const SMTP_PORT = 587;
+function smtp_zugang(): ?array {
+    $kandidaten = [dirname(__DIR__, 2) . '/meinlev-formular-smtp.php', dirname(__DIR__) . '/meinlev-formular-smtp.php'];
+    foreach ($kandidaten as $f) {
+        if (@is_file($f)) { $z = include $f; if (is_array($z) && !empty($z['user']) && !empty($z['pass'])) return $z; }
+    }
+    error_log('meinlev-formular: SMTP-Zugangsdatei fehlt (meinlev-formular-smtp.php oberhalb von httpdocs)');
+    return null;
+}
+function smtp_senden(string $an, string $von, string $betreff, string $kopf, string $inhalt): bool {
+    $z = smtp_zugang(); if (!$z) return false;
+    $s = @stream_socket_client('tcp://' . SMTP_HOST . ':' . SMTP_PORT, $nr, $txt, 15);
+    if (!$s) { error_log("meinlev-formular: SMTP nicht erreichbar: $txt"); return false; }
+    stream_set_timeout($s, 20);
+    $lies = function () use ($s) { $r = ''; while (($l = fgets($s, 1024)) !== false) { $r .= $l; if (strlen($l) < 4 || $l[3] === ' ') break; } return $r; };
+    $cmd = function (string $c, string $soll, string $log = '') use ($s, $lies) { fwrite($s, $c . "\r\n"); $a = $lies(); if (strpos($a, $soll) !== 0) { error_log('meinlev-formular: SMTP ' . ($log !== '' ? $log : strtok($c, ' ')) . ' -> ' . trim($a)); return false; } return true; };
+    $ok = strpos($lies(), '220') === 0 && $cmd('EHLO meinlev.de', '250') && $cmd('STARTTLS', '220');
+    if ($ok) {
+        stream_context_set_option($s, 'ssl', 'peer_name', SMTP_HOST);
+        $ok = (bool) @stream_socket_enable_crypto($s, true, STREAM_CRYPTO_METHOD_TLSv1_2_CLIENT | (defined('STREAM_CRYPTO_METHOD_TLSv1_3_CLIENT') ? STREAM_CRYPTO_METHOD_TLSv1_3_CLIENT : 0));
+        if (!$ok) error_log('meinlev-formular: STARTTLS fehlgeschlagen');
+    }
+    $ok = $ok && $cmd('EHLO meinlev.de', '250')
+        && $cmd('AUTH LOGIN', '334') && $cmd(base64_encode((string) $z['user']), '334', 'AUTH user') && $cmd(base64_encode((string) $z['pass']), '235', 'AUTH pass')
+        && $cmd("MAIL FROM:<$von>", '250') && $cmd("RCPT TO:<$an>", '250') && $cmd('DATA', '354');
     if ($ok) {
         $daten = "To: <$an>\r\nSubject: $betreff\r\nDate: " . date('r') . "\r\nMessage-ID: <" . bin2hex(random_bytes(8)) . "@meinlev.de>\r\n" . $kopf . "\r\n\r\n" . $inhalt;
         $daten = preg_replace('/^\./m', '..', str_replace(["\r\n", "\n"], ["\n", "\r\n"], $daten));
@@ -145,13 +164,6 @@ if ($foto) {
     $body = $text;
 }
 $betreffKod = '=?UTF-8?B?' . base64_encode($betreff) . '?=';
-$ok = @mail(ZIEL, $betreffKod, $body, implode("\r\n", $header), '-f' . ABSENDER);
-if (!$ok) {
-    $e = error_get_last();
-    error_log('meinlev-formular: mail() mit -f fehlgeschlagen: ' . ($e['message'] ?? 'ohne Meldung'));
-    $ok = @mail(ZIEL, $betreffKod, $body, implode("\r\n", $header));
-    if (!$ok) { $e = error_get_last(); error_log('meinlev-formular: mail() ohne -f fehlgeschlagen: ' . ($e['message'] ?? 'ohne Meldung')); }
-}
-if (!$ok) { $ok = smtp_lokal(ZIEL, ABSENDER, $betreffKod, implode("\r\n", $header), $body); }
+$ok = smtp_senden(ZIEL, ABSENDER, $betreffKod, implode("\r\n", $header), $body);
 if (!$ok) { http_response_code(500); antwort(false, ''); }   // leer: Seite bietet den E-Mail-Weg an
 antwort(true);
