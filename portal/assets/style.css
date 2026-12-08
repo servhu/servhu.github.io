@@ -687,3 +687,16 @@ footer .flogo img { height: 52px; }
 .blinks a{font-weight:700;color:var(--blue-dd);overflow-wrap:anywhere;font-size:15.5px}
 
 .bildnachweis{font-size:10.5px !important;opacity:.75;margin-top:8px !important}
+/* Vorteile-Leiste Startseite */
+.vorteile{padding-top:8px;padding-bottom:4px}
+.vt{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.vt a{display:flex;flex-direction:column;gap:6px;height:100%;padding:16px;border-radius:18px;background:#fff;box-shadow:0 1px 2px rgba(20,30,60,.06),0 6px 18px rgba(20,30,60,.06);text-decoration:none;color:var(--ink);border:1px solid transparent;transition:transform .15s,border-color .15s}
+.vt a:hover{transform:translateY(-2px);border-color:var(--line)}
+.vt-ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:4px}
+.vt-ic svg.ico{width:24px;height:24px;margin:0;color:#fff}
+.vt-pin .vt-ic{background:#004ebe}.vt-ver .vt-ic{background:#7a4fc0}.vt-herz .vt-ic{background:#23912c}.vt-plus .vt-ic{background:#e2631b}
+.vt b{font-size:17px;line-height:1.25}
+.vt-tx{font-size:14.5px;line-height:1.45;color:#4a5160}
+.vt-mehr{margin-top:auto;padding-top:4px;font-size:14px;font-weight:700;color:var(--blue-dd)}
+@media (max-width:900px){.vt{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.vt{gap:10px}.vt a{padding:13px}.vt-tx{font-size:13.5px}.vt b{font-size:15.5px}}
