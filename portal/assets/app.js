@@ -143,10 +143,10 @@
     var up = T.filter(function (t) { return t.e >= TODAY; });
     $$("[data-count-st]", rootEl).forEach(function (el) {
       var n = up.filter(function (t) { return t.st.indexOf(el.getAttribute("data-count-st")) >= 0; }).length;
-      el.textContent = n;
+      el.textContent = "";
       var chip = el.closest(".chip"); if (chip) chip.classList.toggle("leer0", !n);
     });
-    $$("[data-count-kat]", rootEl).forEach(function (el) { var n = up.filter(function (t) { return t.kat === el.getAttribute("data-count-kat"); }).length; el.textContent = n ? n + " kommend" : "aktuell keine"; });
+    $$("[data-count-kat]", rootEl).forEach(function (el) { var n = up.filter(function (t) { return t.kat === el.getAttribute("data-count-kat"); }).length; el.textContent = n ? "Termine ansehen" : "gerade keine Termine"; });
     $$("[data-count-all]", rootEl).forEach(function (el) { el.textContent = up.length; });
   }
 
@@ -225,6 +225,12 @@
       el.q.value = S.q; el.st.value = S.st; el.kat.value = S.kat; el.ab.value = S.ab; el.vorbei.checked = S.vorbei;
       $$("[data-zeit]", form).forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-zeit") === S.zeit ? "true" : "false"); });
     }
+    function ueberschrift() {
+      var was = S.kat && DATA.kat[S.kat] ? DATA.kat[S.kat] : (S.q ? "Passende Veranstaltungen" : "Veranstaltungen");
+      var wo = S.st ? " in Leverkusen-" + S.st : " in Leverkusen";
+      var wann = { heute: " heute", morgen: " morgen", we: " am Wochenende", "7": " in den nächsten 7 Tagen" }[S.zeit] || "";
+      return was + wo + wann;
+    }
     function run(push) {
       var words = norm(S.q).split(" ").filter(Boolean), rg = range(S.zeit), n = 0;
       $$("li.card", ul).forEach(function (li) {
@@ -237,7 +243,7 @@
         if (ok && words.length) { var hay = li.getAttribute("data-q"); ok = words.every(function (w) { return hay.indexOf(w) >= 0; }); }
         li.hidden = !ok; if (ok) n++;
       });
-      $("[data-zaehler]", form).textContent = n + (n === 1 ? " Termin" : " Termine");
+      $("[data-zaehler]", form).textContent = n ? ueberschrift() : "";
       var leer = $("[data-leer]", rootEl); if (leer) leer.hidden = n > 0;
       gruppen(ul);
       if (push && !PREVIEW) {

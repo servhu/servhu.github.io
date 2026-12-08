@@ -650,3 +650,11 @@ footer .flogo img { height: 52px; }
 .seotext p{max-width:860px;color:#4a5160;line-height:1.65;margin:0 0 10px}
 .seotext a{color:#004ebe}
 .rechtbox{background:#1b2440;border-radius:14px;padding:18px 14px;margin:8px 0 16px;max-width:520px}
+.chip .n:empty{display:none}
+.box.beschr p{margin:0 0 10px;line-height:1.65;font-size:17px;color:var(--ink)}
+.box.beschr p.info{font-size:15px;color:#4a5160;background:#f3f7ff;border-radius:10px;padding:10px 12px;margin:6px 0 0}
+.box.sttext p{margin:0 0 10px;line-height:1.65;max-width:70ch}
+.fakten .v b{font-weight:700}
+.detail-hero .wann b,.detail-hero .wo b{font-weight:800}
+.detail-hero .wann span,.detail-hero .wo span{line-height:1.4}
+.card .ort b{font-weight:700;color:var(--ink)}
