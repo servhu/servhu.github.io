@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lz-08@meinlev.de
+DTSTAMP:20261207T080000Z
+DTSTART:20261031T160000
+SUMMARY:Handicap-Open Tischtennis
+LOCATION:Sporthalle der Sekundarschule\, Neukronenberger Straße 81
+DESCRIPTION:Freitag\, 30.10.2026\, ab 16 Uhr\, und Samstag\, 31.10.2026\, ab 13 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/handicap-open-tischtennis-2026-10-31/
+URL:https://www.meinlev.de/portal/termin/handicap-open-tischtennis-2026-10-31/
+END:VEVENT
+END:VCALENDAR

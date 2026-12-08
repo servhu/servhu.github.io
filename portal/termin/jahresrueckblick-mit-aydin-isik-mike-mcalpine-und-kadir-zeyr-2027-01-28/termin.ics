@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-36@meinlev.de
+DTSTAMP:20261207T080000Z
+DTSTART:20270128T200000
+SUMMARY:Jahresrückblick mit Aydin Isik\, Mike McAlpine und Kadir Zeyrek
+LOCATION:Evangelische Kirche Bergisch Neukirchen
+DESCRIPTION:Donnerstag\, 28.01.2027\, 20 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/jahresrueckblick-mit-aydin-isik-mike-mcalpine-und-kadir-zeyr-2027-01-28/
+URL:https://www.meinlev.de/portal/termin/jahresrueckblick-mit-aydin-isik-mike-mcalpine-und-kadir-zeyr-2027-01-28/
+END:VEVENT
+END:VCALENDAR

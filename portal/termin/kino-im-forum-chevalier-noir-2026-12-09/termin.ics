@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-06@meinlev.de
+DTSTAMP:20261207T080000Z
+DTSTART:20261209T180000
+SUMMARY:Kino im Forum: Chevalier Noir
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Mittwoch\, 09.12.2026\, 18 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/kino-im-forum-chevalier-noir-2026-12-09/
+URL:https://www.meinlev.de/portal/termin/kino-im-forum-chevalier-noir-2026-12-09/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-05@meinlev.de
+DTSTAMP:20261207T080000Z
+DTSTART:20261212T180000
+SUMMARY:Christmas Jazz mit Greencard
+LOCATION:Industriemuseum Freudenthaler Sensenhammer\, Freudenthal 68
+DESCRIPTION:Samstag\, 12.12.2026\, und Sonntag\, 13.12.2026\, jeweils 18 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/christmas-jazz-mit-greencard-2026-12-12/
+URL:https://www.meinlev.de/portal/termin/christmas-jazz-mit-greencard-2026-12-12/
+END:VEVENT
+END:VCALENDAR

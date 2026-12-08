@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-30@meinlev.de
+DTSTAMP:20261207T080000Z
+DTSTART:20261031T133000
+SUMMARY:Familientag im NaturGut
+LOCATION:NaturGut Ophoven\, Stauffenbergstraße 17
+DESCRIPTION:Samstag\, 31.10.2026\, 13:30–18 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/familientag-im-naturgut-2026-10-31/
+URL:https://www.meinlev.de/portal/termin/familientag-im-naturgut-2026-10-31/
+END:VEVENT
+END:VCALENDAR

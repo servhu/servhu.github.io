@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-32@meinlev.de
+DTSTAMP:20261207T080000Z
+DTSTART:20270109T193000
+SUMMARY:Gott des Gemetzels: Gastspiel des kompAct-theaters
+LOCATION:Junges Theater\, Karlstraße 9a
+DESCRIPTION:Samstag\, 09.01.2027\, 19:30 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/gott-des-gemetzels-gastspiel-des-kompact-theaters-2027-01-09/
+URL:https://www.meinlev.de/portal/termin/gott-des-gemetzels-gastspiel-des-kompact-theaters-2027-01-09/
+END:VEVENT
+END:VCALENDAR

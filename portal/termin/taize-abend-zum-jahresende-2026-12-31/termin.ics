@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:v-25@meinlev.de
+DTSTAMP:20261207T080000Z
+DTSTART:20261231T180000
+SUMMARY:Taizé-Abend zum Jahresende
+LOCATION:Christuskirche\, Dönhoffstraße 2
+DESCRIPTION:Donnerstag\, 31.12.2026\, 18 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/taize-abend-zum-jahresende-2026-12-31/
+URL:https://www.meinlev.de/portal/termin/taize-abend-zum-jahresende-2026-12-31/
+END:VEVENT
+END:VCALENDAR

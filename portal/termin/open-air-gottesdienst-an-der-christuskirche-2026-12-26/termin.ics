@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:v-22@meinlev.de
+DTSTAMP:20261207T080000Z
+DTSTART:20261226T110000
+SUMMARY:Open-Air-Gottesdienst an der Christuskirche
+LOCATION:Christuskirche\, Dönhoffstraße 2
+DESCRIPTION:Samstag\, 26.12.2026\, 11 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/open-air-gottesdienst-an-der-christuskirche-2026-12-26/
+URL:https://www.meinlev.de/portal/termin/open-air-gottesdienst-an-der-christuskirche-2026-12-26/
+END:VEVENT
+END:VCALENDAR

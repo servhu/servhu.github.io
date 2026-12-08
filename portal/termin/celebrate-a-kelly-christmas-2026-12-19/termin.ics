@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-06@meinlev.de
+DTSTAMP:20261207T080000Z
+DTSTART:20261219T200000
+SUMMARY:Celebrate a Kelly Christmas
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Samstag\, 19.12.2026\, 20 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/celebrate-a-kelly-christmas-2026-12-19/
+URL:https://www.meinlev.de/portal/termin/celebrate-a-kelly-christmas-2026-12-19/
+END:VEVENT
+END:VCALENDAR

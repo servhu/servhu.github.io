@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:op-00@meinlev.de
+DTSTAMP:20261207T080000Z
+DTSTART:20261128T110000
+SUMMARY:Repair Café im Probierwerk
+LOCATION:Stauffenbergstraße 14-20\, Eingang „Zur alten Fabrik“
+DESCRIPTION:Samstag\, 28.11.2026\, 11–15 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/repair-cafe-im-probierwerk-2026-11-28/
+URL:https://www.meinlev.de/portal/termin/repair-cafe-im-probierwerk-2026-11-28/
+END:VEVENT
+END:VCALENDAR

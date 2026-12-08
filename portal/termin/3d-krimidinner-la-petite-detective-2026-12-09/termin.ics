@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-10@meinlev.de
+DTSTAMP:20261207T080000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270301
+SUMMARY:3D-Krimidinner „La Petite Détective“
+LOCATION:Kristallhotel Fettehenne\, Monheimer Straße 2b
+DESCRIPTION:Mittwoch\, 09.12.2026\, bis Sonntag\, 13.12.2026 (weitere Termine 2027)\nMehr Infos: https://www.meinlev.de/portal/termin/3d-krimidinner-la-petite-detective-2026-12-09/
+URL:https://www.meinlev.de/portal/termin/3d-krimidinner-la-petite-detective-2026-12-09/
+END:VEVENT
+END:VCALENDAR

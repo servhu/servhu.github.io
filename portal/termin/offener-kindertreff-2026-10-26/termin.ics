@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lz-07@meinlev.de
+DTSTAMP:20261207T080000Z
+DTSTART:20261026T160000
+SUMMARY:Offener Kindertreff
+LOCATION:Pfarrheim St. Maurinus\, Von-Knoeringen-Straße 4
+DESCRIPTION:Montags\, 16–18 Uhr (z. B. Montag\, 26.10.2026)\nMehr Infos: https://www.meinlev.de/portal/termin/offener-kindertreff-2026-10-26/
+URL:https://www.meinlev.de/portal/termin/offener-kindertreff-2026-10-26/
+END:VEVENT
+END:VCALENDAR
