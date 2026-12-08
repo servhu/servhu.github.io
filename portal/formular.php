@@ -8,7 +8,7 @@ header('X-Robots-Tag: noindex');
 header('Cache-Control: no-store');
 
 const ZIEL = 'mail@meinlev.de';
-const ABSENDER = 'formular@meinlev.de';
+const ABSENDER = 'mail@meinlev.de';
 
 function antwort(bool $ok, string $fehler = ''): void {
     echo json_encode($ok ? ['ok' => true] : ['ok' => false, 'fehler' => $fehler], JSON_UNESCAPED_UNICODE);
@@ -124,6 +124,13 @@ if ($foto) {
     $header[] = 'Content-Transfer-Encoding: 8bit';
     $body = $text;
 }
-$ok = mail(ZIEL, '=?UTF-8?B?' . base64_encode($betreff) . '?=', $body, implode("\r\n", $header), '-f' . ABSENDER);
+$betreffKod = '=?UTF-8?B?' . base64_encode($betreff) . '?=';
+$ok = @mail(ZIEL, $betreffKod, $body, implode("\r\n", $header), '-f' . ABSENDER);
+if (!$ok) {
+    $e = error_get_last();
+    error_log('meinlev-formular: mail() mit -f fehlgeschlagen: ' . ($e['message'] ?? 'ohne Meldung'));
+    $ok = @mail(ZIEL, $betreffKod, $body, implode("\r\n", $header));
+    if (!$ok) { $e = error_get_last(); error_log('meinlev-formular: mail() ohne -f fehlgeschlagen: ' . ($e['message'] ?? 'ohne Meldung')); }
+}
 if (!$ok) { http_response_code(500); antwort(false, ''); }   // leer: Seite bietet den E-Mail-Weg an
 antwort(true);
