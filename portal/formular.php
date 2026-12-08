@@ -8,21 +8,23 @@ header('X-Robots-Tag: noindex');
 header('Cache-Control: no-store');
 
 const ZIEL = 'mail@meinlev.de';
-const ABSENDER = 'mail@meinlev.de';
+const ABSENDER = 'formular@meinlev.de';   // Standard; massgeblich ist 'user' in der Zugangsdatei
 
 // Versand per angemeldetem SMTP (Power Netz: mail() und Port 25 sind gesperrt).
 // Zugangsdaten liegen NICHT hier und nicht im Repo, sondern in einer Datei AUSSERHALB von /httpdocs:
-//   <Webspace>/meinlev-formular-smtp.php  mit Inhalt:  <?php return ['user' => 'mail@meinlev.de', 'pass' => '...'];
+//   <Webspace>/meinlev-formular-smtp.php  mit Inhalt:  <?php return ['user' => 'formular@meinlev.de', 'pass' => '...'];
 const SMTP_HOST = 'd310.x-mailer.de';
 const SMTP_PORT = 587;
 function smtp_zugang(): ?array {
+    static $cache = false; if ($cache !== false) return $cache;
     $kandidaten = [dirname(__DIR__, 2) . '/meinlev-formular-smtp.php', dirname(__DIR__) . '/meinlev-formular-smtp.php'];
     foreach ($kandidaten as $f) {
-        if (@is_file($f)) { $z = include $f; if (is_array($z) && !empty($z['user']) && !empty($z['pass'])) return $z; }
+        if (@is_file($f)) { $z = include $f; if (is_array($z) && !empty($z['user']) && !empty($z['pass'])) return $cache = $z; }
     }
     error_log('meinlev-formular: SMTP-Zugangsdatei fehlt (meinlev-formular-smtp.php oberhalb von httpdocs)');
-    return null;
+    return $cache = null;
 }
+function absender(): string { $z = smtp_zugang(); return $z ? (string) $z['user'] : ABSENDER; }
 function smtp_senden(string $an, string $von, string $betreff, string $kopf, string $inhalt): bool {
     $z = smtp_zugang(); if (!$z) return false;
     $s = @stream_socket_client('tcp://' . SMTP_HOST . ':' . SMTP_PORT, $nr, $txt, 15);
@@ -147,7 +149,7 @@ if ($typ === 'kontakt') {
 }
 
 $header = [
-    'From: Mein Leverkusen Formular <' . ABSENDER . '>',
+    'From: Mein Leverkusen Formular <' . absender() . '>',
     'Reply-To: ' . $mail,
     'MIME-Version: 1.0',
     'X-Mailer: meinlev-formular',
@@ -164,6 +166,6 @@ if ($foto) {
     $body = $text;
 }
 $betreffKod = '=?UTF-8?B?' . base64_encode($betreff) . '?=';
-$ok = smtp_senden(ZIEL, ABSENDER, $betreffKod, implode("\r\n", $header), $body);
+$ok = smtp_senden(ZIEL, absender(), $betreffKod, implode("\r\n", $header), $body);
 if (!$ok) { http_response_code(500); antwort(false, ''); }   // leer: Seite bietet den E-Mail-Weg an
 antwort(true);
