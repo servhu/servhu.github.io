@@ -651,8 +651,8 @@ footer .flogo img { height: 52px; }
 .seotext a{color:#004ebe}
 .rechtbox{background:#1b2440;border-radius:14px;padding:18px 14px;margin:8px 0 16px;max-width:520px}
 .chip .n:empty{display:none}
-.box.beschr p{margin:0 0 10px;line-height:1.65;font-size:17px;color:var(--ink)}
-.box.beschr p.info{font-size:15px;color:#4a5160;background:#f3f7ff;border-radius:10px;padding:10px 12px;margin:6px 0 0}
+.box.beschr > p{margin:0 0 10px;line-height:1.65;font-size:17px;color:var(--ink)}
+.box.beschr > p.info{font-size:15px;color:#4a5160;background:#f3f7ff;border-radius:10px;padding:10px 12px;margin:6px 0 0}
 .box.sttext p{margin:0 0 10px;line-height:1.65;max-width:70ch}
 .fakten .v b{font-weight:700}
 .detail-hero .wann b,.detail-hero .wo b{font-weight:800}
@@ -700,3 +700,4 @@ footer .flogo img { height: 52px; }
 .vt-mehr{margin-top:auto;padding-top:4px;font-size:14px;font-weight:700;color:var(--blue-dd)}
 @media (max-width:900px){.vt{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:420px){.vt{gap:10px}.vt a{padding:13px}.vt-tx{font-size:13.5px}.vt b{font-size:15.5px}}
+.box.beschr .h-infos{margin:22px 0 12px;padding-top:18px;border-top:1px solid var(--line)}
