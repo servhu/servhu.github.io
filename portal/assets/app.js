@@ -60,7 +60,7 @@
   function uhr(t) { if (!t) return ""; var h = +t.slice(0, 2), m = t.slice(3, 5); return h + (m === "00" ? "" : ":" + m) + " Uhr"; }
   function wzeile(t) {
     var d = D(t.s);
-    if (t.e !== t.s) { var dd = D(t.e); return d.getDate() + ". " + MONK[d.getMonth()] + " bis " + dd.getDate() + ". " + MONK[dd.getMonth()]; }
+    if (t.e !== t.s) { var dd = D(t.e); return WTK[d.getDay()] + " " + d.getDate() + ". " + MONK[d.getMonth()] + " bis " + WTK[dd.getDay()] + " " + dd.getDate() + ". " + MONK[dd.getMonth()]; }
     return WT[d.getDay()] + ", " + d.getDate() + ". " + MON[d.getMonth()] + (t.time ? " · " + uhr(t.time) : "");
   }
   function kachel(t) {
@@ -74,12 +74,13 @@
     if (t.img) thumb = '<div class="thumb"><img src="' + A(t.img) + '" alt="' + esc(t.alt) + '" width="480" height="480" loading="lazy">' + kachel(t) + ki + "</div>";
     else { thumb = '<div class="thumb leer">' + kachel(t) + ico(DATA.katicon[t.kat]) + "</div>"; cls += " ohne-bild"; }
     var q = norm([t.t, t.where, t.when, t.st.join(" "), org ? org.n : "", DATA.kat[t.kat]].join(" "));
-    var sub = [t.st.slice(0, 2).map(esc).join(" · "), org ? esc(org.n) : ""].filter(Boolean).join(" · ");
+    var ven = t.where.indexOf(", ") > 0 && t.where.indexOf("Start:") !== 0 ? t.where.slice(0, t.where.indexOf(", ")) : t.where;
+    var stl = t.st.slice(0, 2).map(esc).join(" · ");
     return '<li class="' + cls + '" data-id="' + t.id + '" data-start="' + t.s + '" data-end="' + t.e + '" data-st="' + esc(t.st.join("|")) + '" data-kat="' + t.kat + '" data-q="' + esc(q) + '" style="--c:' + t.c + '">' + thumb +
       '<div class="body"><p class="wz">' + esc(wzeile(t)) + "</p>" +
       '<h3><a href="' + U("termin/" + t.slug + "/") + '">' + esc(t.t) + "</a></h3>" +
-      '<p class="ort">' + ico("i-pin") + "<span>" + esc(t.where) + "</span></p>" +
-      '<p class="sub"><span class="kat">' + ico(DATA.katicon[t.kat]) + esc(DATA.kat[t.kat]) + '</span><span class="badge" data-badge hidden></span>' + (sub ? " · " + sub : "") + "</p></div>" +
+      '<p class="ort">' + ico("i-pin") + "<span><b>" + esc(ven) + "</b>" + (stl ? " · " + stl : "") + "</span></p>" +
+      '<p class="sub"><span class="kat">' + ico(DATA.katicon[t.kat]) + esc(DATA.kat[t.kat]) + '</span><span class="badge" data-badge hidden></span></p></div>' +
       '<button type="button" class="merk herz" data-merk="' + t.id + '" aria-pressed="false">' + ico("i-heart") + '<span class="sr">Merken</span></button></li>';
   }
 
