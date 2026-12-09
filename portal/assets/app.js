@@ -280,38 +280,41 @@
       var a = s.getAttribute("data-start"), b = s.getAttribute("data-end"), ey = $("[data-eyebrow]", s);
       ey.textContent = a <= TODAY ? "Läuft gerade" : lang(a);
     });
-    var dots = $("[data-dots]", sl); dots.innerHTML = "";
-    pick.forEach(function (s, i) { var b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-label", "Folie " + (i + 1)); b.addEventListener("click", function () { go(i); }); dots.appendChild(b); });
-    var cur = 0, paused = false, timer = null, reduce = false;
-    function mark() { $$("button", dots).forEach(function (b, i) { b.setAttribute("aria-current", i === cur ? "true" : "false"); }); }
+    var lauf = $("[data-lauf]", sl);
+    var cur = 0, paused = false, timer = null, DAUER = 6000;
+    var reduce = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+    function mark() {
+      pick.forEach(function (s, i) { s.classList.toggle("aktiv", i === cur); s.setAttribute("aria-hidden", i === cur ? "false" : "true"); });
+      if (lauf) { lauf.style.animation = "none"; void lauf.offsetWidth; lauf.style.animation = ""; lauf.style.animationDuration = DAUER + "ms"; sl.classList.toggle("halt", paused || !timer); }
+    }
     var anim = 0;
     function scrollTo2(x) {
       if (reduce) { track.scrollLeft = x; return; }
-      var from = track.scrollLeft, t0 = null, dur = 520, id = ++anim;
+      var from = track.scrollLeft, t0 = null, dur = 700, id = ++anim;
       track.style.scrollSnapType = "none";
       function step(ts) {
         if (id !== anim) return;
         if (t0 === null) t0 = ts;
-        var k = Math.min(1, (ts - t0) / dur), e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+        var k = Math.min(1, (ts - t0) / dur), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
         track.scrollLeft = from + (x - from) * e;
         if (k < 1) requestAnimationFrame(step); else track.style.scrollSnapType = "";
       }
       requestAnimationFrame(step);
     }
-    function go(i) { cur = (i + pick.length) % pick.length; scrollTo2(pick[cur].offsetLeft - track.offsetLeft); mark(); }
-    track.addEventListener("touchstart", function () { anim++; track.style.scrollSnapType = ""; stopT(); }, { passive: true });
+    function go(i) { cur = (i + pick.length) % pick.length; scrollTo2(pick[cur].offsetLeft - track.offsetLeft); tick(); }
+    track.addEventListener("touchstart", function () { anim++; track.style.scrollSnapType = ""; stopT(); mark(); }, { passive: true });
     track.addEventListener("scroll", function () { var w = track.clientWidth || 1, i = Math.round(track.scrollLeft / w); if (i !== cur && i >= 0 && i < pick.length) { cur = i; mark(); } }, { passive: true });
-    $("[data-prev]", sl).addEventListener("click", function () { go(cur - 1); });
-    $("[data-next]", sl).addEventListener("click", function () { go(cur + 1); });
+    track.addEventListener("keydown", function (ev) { if (ev.key === "ArrowRight") { ev.preventDefault(); go(cur + 1); } else if (ev.key === "ArrowLeft") { ev.preventDefault(); go(cur - 1); } });
     var pb = $("[data-pause]", sl);
-    pb.innerHTML = '<span aria-hidden="true" style="font-size:11px;letter-spacing:-1px">❚❚</span>';
-    function stopT() { clearTimeout(timer); timer = null; }
-    function tick() { stopT(); if (paused || pick.length < 2) return; timer = setTimeout(function () { if (!document.hidden && document.body.contains(sl)) go(cur + 1); tick(); }, 5500); }
-    pb.addEventListener("click", function () { paused = !paused; pb.setAttribute("aria-pressed", paused ? "true" : "false"); pb.setAttribute("aria-label", paused ? "Automatisches Weiterschalten starten" : "Automatisches Weiterschalten anhalten"); pb.firstChild.textContent = paused ? "▶" : "❚❚"; tick(); });
+    function pbSet() { pb.setAttribute("aria-pressed", paused ? "true" : "false"); pb.setAttribute("aria-label", paused ? "Automatisches Weiterschalten starten" : "Automatisches Weiterschalten anhalten"); pb.innerHTML = paused ? '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg>' : '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.5h2.5v9H2.5zM7 1.5h2.5v9H7z" fill="currentColor"/></svg>'; }
+    function stopT() { clearTimeout(timer); timer = null; sl.classList.add("halt"); }
+    function tick() { clearTimeout(timer); timer = null; if (!(paused || reduce || pick.length < 2)) { timer = setTimeout(function () { if (!document.hidden && document.body.contains(sl)) go(cur + 1); else tick(); }, DAUER); } mark(); }
+    pb.addEventListener("click", function () { paused = !paused; pbSet(); tick(); });
     if (window.matchMedia && matchMedia("(hover: hover)").matches) { sl.addEventListener("mouseenter", stopT); sl.addEventListener("mouseleave", tick); }
-    sl.addEventListener("focusin", stopT); sl.addEventListener("focusout", tick);
-    track.addEventListener("touchend", function () { setTimeout(tick, 4000); }, { passive: true });
-    mark(); tick();
+    sl.addEventListener("focusin", function (ev) { if (ev.target !== pb) stopT(); }); sl.addEventListener("focusout", tick);
+    track.addEventListener("touchend", function () { setTimeout(tick, 2500); }, { passive: true });
+    if (pick.length < 2) sl.classList.add("einzeln");
+    pbSet(); tick();
   }
 
   /* ---------- Straßensuche ---------- */
