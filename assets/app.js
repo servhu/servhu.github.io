@@ -289,7 +289,7 @@
     if (pick.length > 1) { klon = pick[0].cloneNode(true); klon.classList.add("klon"); klon.setAttribute("aria-hidden", "true"); klon.removeAttribute("id"); $$("a,button", klon).forEach(function (x) { x.setAttribute("tabindex", "-1"); }); track.appendChild(klon); }
     function posOf(el) { return el.offsetLeft - track.offsetLeft; }
     var reduce = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
-    function mark() { pick.forEach(function (s, i) { s.classList.toggle("aktiv", i === cur); s.setAttribute("aria-hidden", i === cur ? "false" : "true"); }); }
+    function mark() { pick.forEach(function (s, i) { s.classList.toggle("aktiv", i === cur); s.setAttribute("aria-hidden", i === cur ? "false" : "true"); $$("a,button", s).forEach(function (x) { if (i === cur) x.removeAttribute("tabindex"); else x.setAttribute("tabindex", "-1"); }); }); }
     var anim = 0;
     function scrollTo2(x, fertig) {
       if (reduce) { track.scrollLeft = x; if (fertig) fertig(); return; }

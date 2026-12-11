@@ -909,10 +909,10 @@ footer .flogo img { height: 52px; }
 .og-txt { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
 .og-txt > b { font-size: 16.5px; line-height: 1.3; }
 .og-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 13.5px; color: var(--muted); }
-.og-st { display: inline-flex; align-items: center; gap: 3px; background: color-mix(in srgb, var(--oc) 10%, #fff); color: var(--oc); font-weight: 700; font-size: 12.5px; padding: 2px 9px 2px 6px; border-radius: 999px; }
+.og-st { display: inline-flex; align-items: center; gap: 3px; background: color-mix(in srgb, var(--oc) 10%, #fff); color: color-mix(in srgb, var(--oc) 72%, #000); font-weight: 700; font-size: 12.5px; padding: 2px 9px 2px 6px; border-radius: 999px; }
 .og-st .ico { width: 13px; height: 13px; }
 .og-next { font-size: 14px; line-height: 1.4; color: #24324a; border-top: 1px dashed #e2e6ee; padding-top: 7px; margin-top: 2px; }
-.og-next small { display: block; font-size: 11.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--oc); }
+.og-next small { display: block; font-size: 11.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: color-mix(in srgb, var(--oc) 72%, #000); }
 .og-next.leer { color: var(--muted); font-style: italic; }
 .og.ruhig .org-karte { opacity: .62; box-shadow: none; border-top-color: #cfd6e2; } .og.ruhig .og-ic { background: #eef1f6; color: #8792a6; }
 .kopfbox .og-ic.gross { margin-right: 4px; }
@@ -978,7 +978,7 @@ footer .flogo img { height: 52px; }
 .foto-credit { position: absolute; right: 8px; bottom: 6px; z-index: 3; font-size: 10px; line-height: 1.2; color: rgba(255,255,255,.82); text-shadow: 0 1px 2px rgba(0,0,0,.7); pointer-events: none; max-width: 70%; text-align: right; }
 .st-karte { position: relative; }
 .st-karte figcaption { position: absolute; right: 12px; bottom: 8px; margin: 0; font-size: 9px; line-height: 1; opacity: .55; }
-.st-karte figcaption a { color: #6b7488; text-decoration: none; }
+.st-karte figcaption a { color: #6b7488; text-decoration: none; display: inline-block; min-height: 24px; min-width: 24px; line-height: 24px; padding: 0 4px; }
 .vt { gap: 10px; }
 .vt a { gap: 3px; padding: 14px 12px; box-shadow: none; }
 .vt-ic { width: 52px; height: 52px; margin-bottom: 4px; background: #fff !important; }
@@ -989,7 +989,7 @@ footer .flogo img { height: 52px; }
 .vt-pin a { background: #e3edfc; } .vt-pin .vt-mehr { color: #004ebe; }
 .vt-ver a { background: #efe7fa; } .vt-ver .vt-mehr { color: #6a3fb0; }
 .vt-herz a { background: #e4f4e5; } .vt-herz .vt-mehr { color: #1d7a25; }
-.vt-plus a { background: #fdeadf; } .vt-plus .vt-mehr { color: #c4520f; }
+.vt-plus a { background: #fdeadf; } .vt-plus .vt-mehr { color: #a3430b; }
 @media (max-width: 420px) { .vt a { padding: 12px 10px; } .vt-ic { width: 46px; height: 46px; } .vt-tx { font-size: 13px; } }
 .galerie { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; margin: 12px 0 4px; clear: both; }
 .galerie figure { margin: 0; }
@@ -998,3 +998,6 @@ footer .flogo img { height: 52px; }
 
 /* KI-Hinweis: sehr klein, unauffaellig (B 11.12.) */
 .bildnachweis .ki-hinweis{font-size:9px;opacity:.6}
+
+/* Lighthouse 11.12.: Kontrast Fehler-melden-Zeile */
+.bildnachweis .fehler-klein, .bildnachweis .fehler-klein a { color: #4b5468; }
