@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:lev-01@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20261128T193000
 SUMMARY:125 Jahre Bayer-Blasorchester
 LOCATION:Erholungshaus\, Nobelstraße 37
-DESCRIPTION:Samstag\, 28.11.2026\, 19:30 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/125-jahre-bayer-blasorchester-2026-11-28/
-URL:https://www.meinlev.de/portal/termin/125-jahre-bayer-blasorchester-2026-11-28/
+DESCRIPTION:Samstag\, 28.11.2026\, 19:30 Uhr\nMehr Infos: https://meinlev.de/portal/termin/125-jahre-bayer-blasorchester-2026-11-28/
+URL:https://meinlev.de/portal/termin/125-jahre-bayer-blasorchester-2026-11-28/
 END:VEVENT
 END:VCALENDAR

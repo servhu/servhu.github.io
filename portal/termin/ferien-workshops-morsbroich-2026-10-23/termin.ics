@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:lev-33@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Ferien-Workshops Morsbroich
 LOCATION:Museum Morsbroich\, Gustav-Heinemann-Straße 80
-DESCRIPTION:Mittwoch\, 21.10.2026\, bis Freitag\, 23.10.2026\nMehr Infos: https://www.meinlev.de/portal/termin/ferien-workshops-morsbroich-2026-10-23/
-URL:https://www.meinlev.de/portal/termin/ferien-workshops-morsbroich-2026-10-23/
+DESCRIPTION:Mittwoch\, 21.10.2026\, bis Freitag\, 23.10.2026\nMehr Infos: https://meinlev.de/portal/termin/ferien-workshops-morsbroich-2026-10-23/
+URL:https://meinlev.de/portal/termin/ferien-workshops-morsbroich-2026-10-23/
 END:VEVENT
 END:VCALENDAR

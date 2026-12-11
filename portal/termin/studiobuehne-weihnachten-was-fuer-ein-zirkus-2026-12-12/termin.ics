@@ -2,12 +2,21 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
-UID:v-06@meinlev.de
-DTSTAMP:20261207T080000Z
+UID:v-06-1-1@meinlev.de
+DTSTAMP:20261211T080000Z
 DTSTART:20261212T150000
 SUMMARY:Studiobühne: Weihnachten – Was für ein Zirkus!?
 LOCATION:Theater im Künstlerbunker\, Karlstraße 9
-DESCRIPTION:Samstag\, 12.12.2026\, 15 Uhr und Sonntag\, 13.12.2026\, 11 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/studiobuehne-weihnachten-was-fuer-ein-zirkus-2026-12-12/
-URL:https://www.meinlev.de/portal/termin/studiobuehne-weihnachten-was-fuer-ein-zirkus-2026-12-12/
+DESCRIPTION:Samstag\, 12.12.2026\, 15 Uhr und Sonntag\, 13.12.2026\, 11 Uhr\nMehr Infos: https://meinlev.de/portal/termin/studiobuehne-weihnachten-was-fuer-ein-zirkus-2026-12-12/
+URL:https://meinlev.de/portal/termin/studiobuehne-weihnachten-was-fuer-ein-zirkus-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-06-2-1@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261213T110000
+SUMMARY:Studiobühne: Weihnachten – Was für ein Zirkus!?
+LOCATION:Theater im Künstlerbunker\, Karlstraße 9
+DESCRIPTION:Samstag\, 12.12.2026\, 15 Uhr und Sonntag\, 13.12.2026\, 11 Uhr\nMehr Infos: https://meinlev.de/portal/termin/studiobuehne-weihnachten-was-fuer-ein-zirkus-2026-12-12/
+URL:https://meinlev.de/portal/termin/studiobuehne-weihnachten-was-fuer-ein-zirkus-2026-12-12/
 END:VEVENT
 END:VCALENDAR

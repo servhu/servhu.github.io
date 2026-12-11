@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:v-41@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20270409T183000
 SUMMARY:Bayer-Blasorchester: Dinnerkonzert
 LOCATION:Kasino\, Kaiser-Wilhelm-Allee
-DESCRIPTION:Freitag\, 09.04.2027\, 18:30 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/bayer-blasorchester-dinnerkonzert-2027-04-09/
-URL:https://www.meinlev.de/portal/termin/bayer-blasorchester-dinnerkonzert-2027-04-09/
+DESCRIPTION:Freitag\, 09.04.2027\, 18:30 Uhr\nMehr Infos: https://meinlev.de/portal/termin/bayer-blasorchester-dinnerkonzert-2027-04-09/
+URL:https://meinlev.de/portal/termin/bayer-blasorchester-dinnerkonzert-2027-04-09/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:ckm-11@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261218T160000
+SUMMARY:DJ FramaX beim ChristkindchenMarkt
+LOCATION:Winterdorf\, ChristkindchenMarkt\, Fußgängerzone Wiesdorf
+DESCRIPTION:Freitag\, 18.12.2026\, 16 Uhr\nMehr Infos: https://meinlev.de/portal/termin/dj-framax-beim-christkindchenmarkt-2026-12-18/
+URL:https://meinlev.de/portal/termin/dj-framax-beim-christkindchenmarkt-2026-12-18/
+END:VEVENT
+END:VCALENDAR

@@ -60,12 +60,14 @@
   function uhr(t) { if (!t) return ""; var h = +t.slice(0, 2), m = t.slice(3, 5); return h + (m === "00" ? "" : ":" + m) + " Uhr"; }
   function wzeile(t) {
     var d = D(t.s);
+    if (t.d) return t.d.map(function (x) { var q = D(x[0]); return WTK[q.getDay()] + " " + q.getDate() + ". " + MONK[q.getMonth()]; }).join(", ").replace(/, ([^,]*)$/, " und $1");
     if (t.e !== t.s) { var dd = D(t.e); return WTK[d.getDay()] + " " + d.getDate() + ". " + MONK[d.getMonth()] + " bis " + WTK[dd.getDay()] + " " + dd.getDate() + ". " + MONK[dd.getMonth()]; }
     return WT[d.getDay()] + ", " + d.getDate() + ". " + MON[d.getMonth()] + (t.time ? " · " + uhr(t.time) : "");
   }
   function kachel(t) {
     var d = D(t.s), bis = "";
-    if (t.e !== t.s) { var dd = D(t.e); bis = "<small>bis " + dd.getDate() + "." + (dd.getMonth() + 1) + ".</small>"; }
+    if (t.d) { var dl = D(t.e); bis = t.d.length === 2 ? "<small>+ " + dl.getDate() + "." + (dl.getMonth() + 1) + ".</small>" : "<small>+ " + (t.d.length - 1) + " Termine</small>"; }
+    else if (t.e !== t.s) { var dd = D(t.e); bis = "<small>bis " + dd.getDate() + "." + (dd.getMonth() + 1) + ".</small>"; }
     return '<div class="datum-kachel" aria-hidden="true"><i>' + WTK[d.getDay()] + "</i><b>" + d.getDate() + "</b><span>" + MONK[d.getMonth()] + "</span>" + bis + "</div>";
   }
   function cardHTML(t) {
@@ -75,7 +77,7 @@
     else { thumb = '<div class="thumb leer">' + kachel(t) + ico(DATA.katicon[t.kat]) + "</div>"; cls += " ohne-bild"; }
     var q = norm([t.t, t.where, t.when, t.st.join(" "), org ? org.n : "", DATA.kat[t.kat]].join(" "));
     var ven = t.where.indexOf(", ") > 0 && t.where.indexOf("Start:") !== 0 ? t.where.slice(0, t.where.indexOf(", ")) : t.where;
-    var stl = t.st.slice(0, 2).map(esc).join(" · ");
+    var stl = t.st.slice(0, 2).filter(function (x) { return ven.indexOf(x) < 0; }).map(esc).join(" · ");
     return '<li class="' + cls + '" data-id="' + t.id + '" data-start="' + t.s + '" data-end="' + t.e + '" data-st="' + esc(t.st.join("|")) + '" data-kat="' + t.kat + '" data-q="' + esc(q) + '" style="--c:' + t.c + '">' + thumb +
       '<div class="body"><p class="wz">' + esc(wzeile(t)) + "</p>" +
       '<h3><a href="' + U("termin/" + t.slug + "/") + '">' + esc(t.t) + "</a></h3>" +
@@ -155,7 +157,9 @@
   function feeds(rootEl) {
     $$("[data-feed]", rootEl).forEach(function (ul) {
       var kind = ul.getAttribute("data-feed"), limit = +ul.getAttribute("data-limit") || 6;
+      var nurSt = (ul.getAttribute("data-st") || "").split(",").filter(Boolean);
       var list = T.filter(function (t) { return kind === "laeuft" ? (t.s < TODAY && t.e >= TODAY) : (t.s >= TODAY); });
+      if (nurSt.length) list = list.filter(function (t) { return (t.st || []).some(function (x) { return nurSt.indexOf(x) >= 0; }); });
       list = list.slice().sort(function (a, b) { return a.s.localeCompare(b.s) || a.t.localeCompare(b.t); }).slice(0, limit);
       var w = window.innerWidth || 0, cols = w >= 900 ? 3 : (w >= 640 ? 2 : 1);   // keine einzelne Karte in der letzten Reihe
       if (cols > 1 && list.length > cols && list.length % cols) list = list.slice(0, list.length - list.length % cols);
@@ -189,6 +193,7 @@
     if (wa) wa.href = "https://wa.me/?text=" + encodeURIComponent("Meine Termine in Leverkusen:\n\n" + lines.join("\n\n"));
   }
   function icsOne(t) {
+    if (t.d) return [].concat.apply([], t.d.map(function (x, n) { return [].concat.apply([], (x[1] ? x[1].split(",") : [""]).map(function (tm, k) { return icsOne({ id: t.id + "-" + (n + 1) + "-" + (k + 1), s: x[0], e: x[0], time: tm, t: t.t, where: t.where, when: t.when, slug: t.slug }); })); }));
     var s = t.s.replace(/-/g, ""), dt;
     if (t.time) dt = ["DTSTART:" + s + "T" + t.time.replace(":", "") + "00"];
     else dt = ["DTSTART;VALUE=DATE:" + s, "DTEND;VALUE=DATE:" + addDays(t.e, 1).replace(/-/g, "")];
@@ -280,16 +285,14 @@
       var a = s.getAttribute("data-start"), b = s.getAttribute("data-end"), ey = $("[data-eyebrow]", s);
       ey.textContent = a <= TODAY ? "Läuft gerade" : lang(a);
     });
-    var lauf = $("[data-lauf]", sl);
-    var cur = 0, paused = false, timer = null, DAUER = 6000;
+    var cur = 0, timer = null, DAUER = 6000, klon = null;
+    if (pick.length > 1) { klon = pick[0].cloneNode(true); klon.classList.add("klon"); klon.setAttribute("aria-hidden", "true"); klon.removeAttribute("id"); $$("a,button", klon).forEach(function (x) { x.setAttribute("tabindex", "-1"); }); track.appendChild(klon); }
+    function posOf(el) { return el.offsetLeft - track.offsetLeft; }
     var reduce = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
-    function mark() {
-      pick.forEach(function (s, i) { s.classList.toggle("aktiv", i === cur); s.setAttribute("aria-hidden", i === cur ? "false" : "true"); });
-      if (lauf) { lauf.style.animation = "none"; void lauf.offsetWidth; lauf.style.animation = ""; lauf.style.animationDuration = DAUER + "ms"; sl.classList.toggle("halt", paused || !timer); }
-    }
+    function mark() { pick.forEach(function (s, i) { s.classList.toggle("aktiv", i === cur); s.setAttribute("aria-hidden", i === cur ? "false" : "true"); }); }
     var anim = 0;
-    function scrollTo2(x) {
-      if (reduce) { track.scrollLeft = x; return; }
+    function scrollTo2(x, fertig) {
+      if (reduce) { track.scrollLeft = x; if (fertig) fertig(); return; }
       var from = track.scrollLeft, t0 = null, dur = 700, id = ++anim;
       track.style.scrollSnapType = "none";
       function step(ts) {
@@ -297,24 +300,53 @@
         if (t0 === null) t0 = ts;
         var k = Math.min(1, (ts - t0) / dur), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
         track.scrollLeft = from + (x - from) * e;
-        if (k < 1) requestAnimationFrame(step); else track.style.scrollSnapType = "";
+        if (k < 1) requestAnimationFrame(step); else { if (fertig) fertig(); track.style.scrollSnapType = ""; }
       }
       requestAnimationFrame(step);
     }
-    function go(i) { cur = (i + pick.length) % pick.length; scrollTo2(pick[cur].offsetLeft - track.offsetLeft); tick(); }
+    function springe(x) { var st = track.style.scrollSnapType; track.style.scrollSnapType = "none"; track.style.scrollBehavior = "auto"; track.scrollLeft = x; track.style.scrollSnapType = st; }
+    function go(i) {
+      if (klon && i >= pick.length) { cur = 0; scrollTo2(posOf(klon), function () { springe(0); }); }
+      else if (klon && i < 0) { springe(posOf(klon)); cur = pick.length - 1; scrollTo2(posOf(pick[cur])); }
+      else { cur = (i + pick.length) % pick.length; scrollTo2(posOf(pick[cur])); }
+      tick();
+    }
+    var ruhe = null;
+    function stopT() { clearTimeout(timer); timer = null; }
+    function tick() { clearTimeout(timer); timer = null; if (!(reduce || pick.length < 2)) { timer = setTimeout(function () { if (!document.hidden && document.body.contains(sl)) go(cur + 1); else tick(); }, DAUER); } mark(); }
     track.addEventListener("touchstart", function () { anim++; track.style.scrollSnapType = ""; stopT(); mark(); }, { passive: true });
-    track.addEventListener("scroll", function () { var w = track.clientWidth || 1, i = Math.round(track.scrollLeft / w); if (i !== cur && i >= 0 && i < pick.length) { cur = i; mark(); } }, { passive: true });
+    track.addEventListener("scroll", function () {
+      var w = track.clientWidth || 1, i = Math.round(track.scrollLeft / w);
+      if (i >= pick.length) i = 0;
+      if (i !== cur && i >= 0 && i < pick.length) { cur = i; mark(); }
+      clearTimeout(ruhe); ruhe = setTimeout(function () { if (klon && Math.round(track.scrollLeft / w) >= pick.length && track.style.scrollSnapType !== "none") springe(0); }, 180);
+    }, { passive: true });
     track.addEventListener("keydown", function (ev) { if (ev.key === "ArrowRight") { ev.preventDefault(); go(cur + 1); } else if (ev.key === "ArrowLeft") { ev.preventDefault(); go(cur - 1); } });
-    var pb = $("[data-pause]", sl);
-    function pbSet() { pb.setAttribute("aria-pressed", paused ? "true" : "false"); pb.setAttribute("aria-label", paused ? "Automatisches Weiterschalten starten" : "Automatisches Weiterschalten anhalten"); pb.innerHTML = paused ? '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg>' : '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.5h2.5v9H2.5zM7 1.5h2.5v9H7z" fill="currentColor"/></svg>'; }
-    function stopT() { clearTimeout(timer); timer = null; sl.classList.add("halt"); }
-    function tick() { clearTimeout(timer); timer = null; if (!(paused || reduce || pick.length < 2)) { timer = setTimeout(function () { if (!document.hidden && document.body.contains(sl)) go(cur + 1); else tick(); }, DAUER); } mark(); }
-    pb.addEventListener("click", function () { paused = !paused; pbSet(); tick(); });
-    if (window.matchMedia && matchMedia("(hover: hover)").matches) { sl.addEventListener("mouseenter", stopT); sl.addEventListener("mouseleave", tick); }
-    sl.addEventListener("focusin", function (ev) { if (ev.target !== pb) stopT(); }); sl.addEventListener("focusout", tick);
+    var pv = $("[data-sl-prev]", sl), nx = $("[data-sl-next]", sl);
+    if (pv) pv.addEventListener("click", function () { go(cur - 1); });
+    if (nx) nx.addEventListener("click", function () { go(cur + 1); });
     track.addEventListener("touchend", function () { setTimeout(tick, 2500); }, { passive: true });
     if (pick.length < 2) sl.classList.add("einzeln");
-    pbSet(); tick();
+    tick();
+  }
+
+  /* ---------- Link-Seiten: Beiträge sortieren (Link in Bio, weitere, schon vorbei) ---------- */
+  function linkliste(rootEl) {
+    var ul = $("[data-linkliste]", rootEl); if (!ul) return;
+    var alt = $("[data-linkliste-alt]", rootEl), altSec = $("[data-lk-alt]", rootEl), sec = $("[data-lk-sec]", rootEl);
+    var d = new Date(), jetzt = TODAY + "T" + ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2);
+    var li = $$("li", ul), bio = [], weiter = [], vorbei = [];
+    li.forEach(function (x) {
+      var seit = x.getAttribute("data-seit") || "", bis = x.getAttribute("data-bis") || "";
+      if (seit && (seit.length > 10 ? seit : seit + "T00:00") > jetzt) { x.remove(); return; }
+      if (bis && bis < TODAY) vorbei.push(x); else if (x.hasAttribute("data-bio")) bio.push(x); else weiter.push(x);
+    });
+    function nachSeit(a, b) { return (b.getAttribute("data-seit") || "").localeCompare(a.getAttribute("data-seit") || ""); }
+    bio.sort(nachSeit); weiter.sort(nachSeit); vorbei.sort(nachSeit);
+    bio.concat(weiter).forEach(function (x) { ul.appendChild(x); });
+    vorbei.forEach(function (x) { alt.appendChild(x); });
+    if (altSec) altSec.hidden = !vorbei.length;
+    if (sec) sec.hidden = !(bio.length + weiter.length);
   }
 
   /* ---------- Straßensuche ---------- */
@@ -450,13 +482,21 @@
     TODAY = today();
     if (search === undefined) search = window.__ML_SEARCH !== undefined ? window.__ML_SEARCH : location.search;
     feeds(rootEl); counts(rootEl); applyStatus(rootEl);
-    slider(rootEl); filterbar(rootEl, search); merkliste(rootEl); strassensuche(rootEl); einreichen(rootEl, search); kontakt(rootEl); details(rootEl);
+    slider(rootEl); linkliste(rootEl); filterbar(rootEl, search); merkliste(rootEl); strassensuche(rootEl); einreichen(rootEl, search); kontakt(rootEl); details(rootEl);
     merkRefresh(rootEl);
+    if (navigator.share) $$("[data-share-li]", rootEl).forEach(function (x) { x.hidden = false; });
     var st = $("[data-stand]"); if (st && !st.__bound) { st.__bound = true; st.value = lsGet("ml_stand", ""); st.addEventListener("change", function () { lsSet("ml_stand", st.value); if (window.__ML_RERENDER) window.__ML_RERENDER(); else location.reload(); }); }
   }
   if (!window.__ML_BOUND) {
     window.__ML_BOUND = true;
     document.addEventListener("click", function (ev) {
+      var of = ev.target.closest && ev.target.closest("[data-orgfilter]");
+      if (of) {
+        var g = of.getAttribute("data-orgfilter"), box = of.parentNode, root = box.parentNode;
+        $$("[data-orgfilter]", box).forEach(function (b) { b.classList.toggle("an", b === of); });
+        $$("[data-orgliste] > li", root).forEach(function (li) { li.hidden = !!g && li.getAttribute("data-gruppe") !== g; });
+        return;
+      }
       var m = ev.target.closest && ev.target.closest("[data-merk]");
       if (m) {
         ev.preventDefault(); ev.stopPropagation();
@@ -466,7 +506,8 @@
         if ($("[data-merkliste]")) merkliste(document); else merkRefresh(document);
         return;
       }
-      var c = ev.target.closest && ev.target.closest("[data-copy]"); if (c) { ev.preventDefault(); copyText(c.getAttribute("data-copy"), "Link kopiert"); return; }
+      var c = ev.target.closest && ev.target.closest("[data-copy]"); if (c) { ev.preventDefault(); copyText(c.getAttribute("data-copy"), "Link kopiert"); var lb = $("[data-copy-label]", c); if (lb) { lb.textContent = "Kopiert ✓"; c.classList.add("ok"); setTimeout(function () { lb.textContent = "Link kopieren"; c.classList.remove("ok"); }, 2200); } return; }
+      var sh = ev.target.closest && ev.target.closest("[data-share]"); if (sh && navigator.share) { ev.preventDefault(); navigator.share({ title: sh.getAttribute("data-title"), text: sh.getAttribute("data-text"), url: sh.getAttribute("data-url") }).catch(function () { }); return; }
       var ic = ev.target.closest && ev.target.closest("[data-ics]");
       if (ic && PREVIEW) { ev.preventDefault(); toast("Kalenderdateien gibt es nur auf der echten Seite, in der Vorschau sind Downloads gesperrt."); return; }
       if (ev.target.closest && ev.target.closest("[data-merk-ics]")) { ev.preventDefault(); var l = merkIds().map(function (i) { return BYID[i]; }); var out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//MeinLev Termine//DE"]; l.forEach(function (t) { out = out.concat(icsOne(t)); }); out.push("END:VCALENDAR"); download("meinlev-merkliste.ics", out.join("\r\n") + "\r\n"); return; }

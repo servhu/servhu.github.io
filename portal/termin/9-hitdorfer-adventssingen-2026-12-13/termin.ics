@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:v-07@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20261213T163000
 SUMMARY:9. Hitdorfer Adventssingen
 LOCATION:Kirmesplatz\, Hitdorfer Straße
-DESCRIPTION:Sonntag\, 13.12.2026\, 16:30 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/9-hitdorfer-adventssingen-2026-12-13/
-URL:https://www.meinlev.de/portal/termin/9-hitdorfer-adventssingen-2026-12-13/
+DESCRIPTION:Sonntag\, 13.12.2026\, 16:30 Uhr\nMehr Infos: https://meinlev.de/portal/termin/9-hitdorfer-adventssingen-2026-12-13/
+URL:https://meinlev.de/portal/termin/9-hitdorfer-adventssingen-2026-12-13/
 END:VEVENT
 END:VCALENDAR

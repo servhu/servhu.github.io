@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:lz-00@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20261128T190000
 SUMMARY:Kneipenquiz „Begegnung verbindet“
 LOCATION:SSV-Vereinsheim\, Am Sportplatz 19
-DESCRIPTION:Samstag\, 28.11.2026\, 19 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/kneipenquiz-begegnung-verbindet-2026-11-28/
-URL:https://www.meinlev.de/portal/termin/kneipenquiz-begegnung-verbindet-2026-11-28/
+DESCRIPTION:Samstag\, 28.11.2026\, 19 Uhr\nMehr Infos: https://meinlev.de/portal/termin/kneipenquiz-begegnung-verbindet-2026-11-28/
+URL:https://meinlev.de/portal/termin/kneipenquiz-begegnung-verbindet-2026-11-28/
 END:VEVENT
 END:VCALENDAR

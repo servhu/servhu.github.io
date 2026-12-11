@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:neu-33@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20270115T200000
 SUMMARY:Kai Olaf im Notenschlüssel
 LOCATION:Notenschlüssel\, Friedrich-Ebert-Straße 122
-DESCRIPTION:Freitag\, 15.01.2027\, 20 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/kai-olaf-im-notenschluessel-2027-01-15/
-URL:https://www.meinlev.de/portal/termin/kai-olaf-im-notenschluessel-2027-01-15/
+DESCRIPTION:Freitag\, 15.01.2027\, 20 Uhr\nMehr Infos: https://meinlev.de/portal/termin/kai-olaf-im-notenschluessel-2027-01-15/
+URL:https://meinlev.de/portal/termin/kai-olaf-im-notenschluessel-2027-01-15/
 END:VEVENT
 END:VCALENDAR

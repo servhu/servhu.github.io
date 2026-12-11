@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:neu-21@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20270105T190000
 SUMMARY:Wladimir Kaminer: Müttertage
 LOCATION:Scala Club\, Uhlandstraße 9
-DESCRIPTION:Dienstag\, 05.01.2027\, 19 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/wladimir-kaminer-muettertage-2027-01-05/
-URL:https://www.meinlev.de/portal/termin/wladimir-kaminer-muettertage-2027-01-05/
+DESCRIPTION:Dienstag\, 05.01.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/portal/termin/wladimir-kaminer-muettertage-2027-01-05/
+URL:https://meinlev.de/portal/termin/wladimir-kaminer-muettertage-2027-01-05/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:ckm-13@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261219T170000
+SUMMARY:Santa mit Engel beim ChristkindchenMarkt
+LOCATION:Funkenbühne\, ChristkindchenMarkt\, Fußgängerzone Wiesdorf
+DESCRIPTION:Samstag\, 19.12.2026\, 17 Uhr\nMehr Infos: https://meinlev.de/portal/termin/santa-mit-engel-beim-christkindchenmarkt-2026-12-19/
+URL:https://meinlev.de/portal/termin/santa-mit-engel-beim-christkindchenmarkt-2026-12-19/
+END:VEVENT
+END:VCALENDAR

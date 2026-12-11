@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:lev-09@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20261206T150000
 SUMMARY:Familienführung im Museum Morsbroich
 LOCATION:Museum Morsbroich\, Gustav-Heinemann-Straße 80
-DESCRIPTION:Sonntag\, 06.12.2026\, 15 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/familienfuehrung-im-museum-morsbroich-2026-12-06/
-URL:https://www.meinlev.de/portal/termin/familienfuehrung-im-museum-morsbroich-2026-12-06/
+DESCRIPTION:Sonntag\, 06.12.2026\, 15 Uhr\nMehr Infos: https://meinlev.de/portal/termin/familienfuehrung-im-museum-morsbroich-2026-12-06/
+URL:https://meinlev.de/portal/termin/familienfuehrung-im-museum-morsbroich-2026-12-06/
 END:VEVENT
 END:VCALENDAR

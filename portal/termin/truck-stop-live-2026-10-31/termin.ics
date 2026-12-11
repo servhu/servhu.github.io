@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:lev-27@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20261031T190000
 SUMMARY:Truck Stop live
 LOCATION:Erholungshaus\, Nobelstraße 37
-DESCRIPTION:Samstag\, 31.10.2026\, 19 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/truck-stop-live-2026-10-31/
-URL:https://www.meinlev.de/portal/termin/truck-stop-live-2026-10-31/
+DESCRIPTION:Samstag\, 31.10.2026\, 19 Uhr\nMehr Infos: https://meinlev.de/portal/termin/truck-stop-live-2026-10-31/
+URL:https://meinlev.de/portal/termin/truck-stop-live-2026-10-31/
 END:VEVENT
 END:VCALENDAR

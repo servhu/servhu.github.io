@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:lev-13@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20261121T200000
 SUMMARY:Annett Louisan bei den Jazztagen
 LOCATION:Erholungshaus\, Nobelstraße 37
-DESCRIPTION:Samstag\, 21.11.2026\, 20 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/annett-louisan-bei-den-jazztagen-2026-11-21/
-URL:https://www.meinlev.de/portal/termin/annett-louisan-bei-den-jazztagen-2026-11-21/
+DESCRIPTION:Samstag\, 21.11.2026\, 20 Uhr\nMehr Infos: https://meinlev.de/portal/termin/annett-louisan-bei-den-jazztagen-2026-11-21/
+URL:https://meinlev.de/portal/termin/annett-louisan-bei-den-jazztagen-2026-11-21/
 END:VEVENT
 END:VCALENDAR

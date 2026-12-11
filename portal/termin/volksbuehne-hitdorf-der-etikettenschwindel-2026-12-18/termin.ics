@@ -2,12 +2,21 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
-UID:v-14@meinlev.de
-DTSTAMP:20261207T080000Z
+UID:v-14-1-1@meinlev.de
+DTSTAMP:20261211T080000Z
 DTSTART:20261218T200000
 SUMMARY:Volksbühne Hitdorf: Der Etikettenschwindel
 LOCATION:Alte Zündholzfabrik\, Hitdorfer Straße 169
-DESCRIPTION:Freitag\, 18.12.2026\, 20 Uhr (Premiere) und Sonntag\, 20.12.2026\, 12 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/volksbuehne-hitdorf-der-etikettenschwindel-2026-12-18/
-URL:https://www.meinlev.de/portal/termin/volksbuehne-hitdorf-der-etikettenschwindel-2026-12-18/
+DESCRIPTION:Freitag\, 18.12.2026\, 20 Uhr (Premiere) und Sonntag\, 20.12.2026\, 12 Uhr\nMehr Infos: https://meinlev.de/portal/termin/volksbuehne-hitdorf-der-etikettenschwindel-2026-12-18/
+URL:https://meinlev.de/portal/termin/volksbuehne-hitdorf-der-etikettenschwindel-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-14-2-1@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261220T120000
+SUMMARY:Volksbühne Hitdorf: Der Etikettenschwindel
+LOCATION:Alte Zündholzfabrik\, Hitdorfer Straße 169
+DESCRIPTION:Freitag\, 18.12.2026\, 20 Uhr (Premiere) und Sonntag\, 20.12.2026\, 12 Uhr\nMehr Infos: https://meinlev.de/portal/termin/volksbuehne-hitdorf-der-etikettenschwindel-2026-12-18/
+URL:https://meinlev.de/portal/termin/volksbuehne-hitdorf-der-etikettenschwindel-2026-12-18/
 END:VEVENT
 END:VCALENDAR

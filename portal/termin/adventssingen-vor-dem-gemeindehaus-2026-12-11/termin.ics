@@ -2,12 +2,21 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
-UID:op-03@meinlev.de
-DTSTAMP:20261207T080000Z
+UID:op-03-1-1@meinlev.de
+DTSTAMP:20261211T080000Z
 DTSTART:20261211T173000
 SUMMARY:Adventssingen vor dem Gemeindehaus
 LOCATION:Gemeindehaus Bielert\, Bielertstraße 14
-DESCRIPTION:Freitag\, 11.12.2026\, und Freitag\, 18.12.2026\, jeweils 17:30–18 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/adventssingen-vor-dem-gemeindehaus-2026-12-11/
-URL:https://www.meinlev.de/portal/termin/adventssingen-vor-dem-gemeindehaus-2026-12-11/
+DESCRIPTION:Freitag\, 11.12.2026\, und Freitag\, 18.12.2026\, jeweils 17:30–18 Uhr\nMehr Infos: https://meinlev.de/portal/termin/adventssingen-vor-dem-gemeindehaus-2026-12-11/
+URL:https://meinlev.de/portal/termin/adventssingen-vor-dem-gemeindehaus-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:op-03-2-1@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261218T173000
+SUMMARY:Adventssingen vor dem Gemeindehaus
+LOCATION:Gemeindehaus Bielert\, Bielertstraße 14
+DESCRIPTION:Freitag\, 11.12.2026\, und Freitag\, 18.12.2026\, jeweils 17:30–18 Uhr\nMehr Infos: https://meinlev.de/portal/termin/adventssingen-vor-dem-gemeindehaus-2026-12-11/
+URL:https://meinlev.de/portal/termin/adventssingen-vor-dem-gemeindehaus-2026-12-11/
 END:VEVENT
 END:VCALENDAR

@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:neu-05@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20261209T200000
 SUMMARY:Bastian Korn & Friends
 LOCATION:topos\, Hauptstraße 134
-DESCRIPTION:Mittwoch\, 09.12.2026\, 20 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/bastian-korn-friends-2026-12-09/
-URL:https://www.meinlev.de/portal/termin/bastian-korn-friends-2026-12-09/
+DESCRIPTION:Mittwoch\, 09.12.2026\, 20 Uhr\nMehr Infos: https://meinlev.de/portal/termin/bastian-korn-friends-2026-12-09/
+URL:https://meinlev.de/portal/termin/bastian-korn-friends-2026-12-09/
 END:VEVENT
 END:VCALENDAR

@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:neu-13@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20261223T190000
 SUMMARY:Samson Fischer: Konzert
 LOCATION:Junges Theater\, Karlstraße 9a
-DESCRIPTION:Mittwoch\, 23.12.2026\, 19 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/samson-fischer-konzert-2026-12-23/
-URL:https://www.meinlev.de/portal/termin/samson-fischer-konzert-2026-12-23/
+DESCRIPTION:Mittwoch\, 23.12.2026\, 19 Uhr\nMehr Infos: https://meinlev.de/portal/termin/samson-fischer-konzert-2026-12-23/
+URL:https://meinlev.de/portal/termin/samson-fischer-konzert-2026-12-23/
 END:VEVENT
 END:VCALENDAR

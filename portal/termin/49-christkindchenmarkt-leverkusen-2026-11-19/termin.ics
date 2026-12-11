@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-11@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261119T110000
+SUMMARY:49. ChristkindchenMarkt Leverkusen
+LOCATION:Fußgängerzone Wiesdorf
+DESCRIPTION:Donnerstag\, 19.11.2026\, bis Mittwoch\, 30.12.2026\, täglich 11–20 Uhr\; Glühweinhütten bis 22 Uhr\nMehr Infos: https://meinlev.de/portal/termin/49-christkindchenmarkt-leverkusen-2026-11-19/
+URL:https://meinlev.de/portal/termin/49-christkindchenmarkt-leverkusen-2026-11-19/
+END:VEVENT
+END:VCALENDAR

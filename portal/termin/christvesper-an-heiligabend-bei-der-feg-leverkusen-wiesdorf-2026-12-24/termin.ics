@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:gd-10@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261224T150000
+SUMMARY:Christvesper an Heiligabend bei der FeG Leverkusen-Wiesdorf
+LOCATION:FeG Leverkusen-Wiesdorf\, Dönhoffstraße 86
+DESCRIPTION:Donnerstag\, 24.12.2026\, 15 Uhr (bis ca. 16 Uhr)\nMehr Infos: https://meinlev.de/portal/termin/christvesper-an-heiligabend-bei-der-feg-leverkusen-wiesdorf-2026-12-24/
+URL:https://meinlev.de/portal/termin/christvesper-an-heiligabend-bei-der-feg-leverkusen-wiesdorf-2026-12-24/
+END:VEVENT
+END:VCALENDAR

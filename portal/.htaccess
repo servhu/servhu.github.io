@@ -8,3 +8,9 @@
   Header always set Cross-Origin-Opener-Policy "same-origin"
   Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
 </IfModule>
+
+# Alte Termin-Adressen auf neue umleiten (11.12.2026)
+<IfModule mod_alias.c>
+  RedirectMatch 301 ^/portal/termin/christkindchenmarkt-wiesdorf-2026-11-19/?$ /portal/termin/49-christkindchenmarkt-leverkusen-2026-11-19/
+  RedirectMatch 301 ^/portal/termin/open-air-gottesdienst-an-der-christuskirche-2026-12-26/?$ /portal/termin/open-air-gottesdienst-zum-2-weihnachtstag-2026-12-26/
+</IfModule>

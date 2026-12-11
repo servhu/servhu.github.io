@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:ckm-18-1-1@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261221T140000
+SUMMARY:Der Grinch beim ChristkindchenMarkt
+LOCATION:Rathaus-Galerie\, ChristkindchenMarkt Wiesdorf
+DESCRIPTION:Montag\, 21.12.2026\, und Dienstag\, 22.12.2026\, jeweils 14–18 Uhr\nMehr Infos: https://meinlev.de/portal/termin/der-grinch-beim-christkindchenmarkt-2026-12-21/
+URL:https://meinlev.de/portal/termin/der-grinch-beim-christkindchenmarkt-2026-12-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:ckm-18-2-1@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261222T140000
+SUMMARY:Der Grinch beim ChristkindchenMarkt
+LOCATION:Rathaus-Galerie\, ChristkindchenMarkt Wiesdorf
+DESCRIPTION:Montag\, 21.12.2026\, und Dienstag\, 22.12.2026\, jeweils 14–18 Uhr\nMehr Infos: https://meinlev.de/portal/termin/der-grinch-beim-christkindchenmarkt-2026-12-21/
+URL:https://meinlev.de/portal/termin/der-grinch-beim-christkindchenmarkt-2026-12-21/
+END:VEVENT
+END:VCALENDAR

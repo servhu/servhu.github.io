@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:ckm-08@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261213T170000
+SUMMARY:Ice Kings beim ChristkindchenMarkt
+LOCATION:Funkenbühne\, ChristkindchenMarkt\, Fußgängerzone Wiesdorf
+DESCRIPTION:Sonntag\, 13.12.2026\, 17 Uhr\nMehr Infos: https://meinlev.de/portal/termin/ice-kings-beim-christkindchenmarkt-2026-12-13/
+URL:https://meinlev.de/portal/termin/ice-kings-beim-christkindchenmarkt-2026-12-13/
+END:VEVENT
+END:VCALENDAR

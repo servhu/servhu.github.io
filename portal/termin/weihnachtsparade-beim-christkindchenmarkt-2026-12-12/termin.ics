@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:ckm-04@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261212T170000
+SUMMARY:Weihnachtsparade beim ChristkindchenMarkt
+LOCATION:Rathaus-Galerie\, ChristkindchenMarkt Wiesdorf
+DESCRIPTION:Samstag\, 12.12.2026\, 13\, 15 und 17 Uhr\nMehr Infos: https://meinlev.de/portal/termin/weihnachtsparade-beim-christkindchenmarkt-2026-12-12/
+URL:https://meinlev.de/portal/termin/weihnachtsparade-beim-christkindchenmarkt-2026-12-12/
+END:VEVENT
+END:VCALENDAR

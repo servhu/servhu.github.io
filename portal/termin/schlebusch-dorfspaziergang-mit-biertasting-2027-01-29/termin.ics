@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:neu-35@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20270129T163000
 SUMMARY:Schlebusch: Dorfspaziergang mit Biertasting
 LOCATION:Villa Wuppermann\, Schlebusch
-DESCRIPTION:Freitag\, 29.01.2027\, 16:30 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/schlebusch-dorfspaziergang-mit-biertasting-2027-01-29/
-URL:https://www.meinlev.de/portal/termin/schlebusch-dorfspaziergang-mit-biertasting-2027-01-29/
+DESCRIPTION:Freitag\, 29.01.2027\, 16:30 Uhr\nMehr Infos: https://meinlev.de/portal/termin/schlebusch-dorfspaziergang-mit-biertasting-2027-01-29/
+URL:https://meinlev.de/portal/termin/schlebusch-dorfspaziergang-mit-biertasting-2027-01-29/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:ckm-19@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261223T140000
+SUMMARY:Walking Santas beim ChristkindchenMarkt
+LOCATION:Rathaus-Galerie\, ChristkindchenMarkt Wiesdorf
+DESCRIPTION:Mittwoch\, 23.12.2026\, 14 Uhr\nMehr Infos: https://meinlev.de/portal/termin/walking-santas-beim-christkindchenmarkt-2026-12-23/
+URL:https://meinlev.de/portal/termin/walking-santas-beim-christkindchenmarkt-2026-12-23/
+END:VEVENT
+END:VCALENDAR

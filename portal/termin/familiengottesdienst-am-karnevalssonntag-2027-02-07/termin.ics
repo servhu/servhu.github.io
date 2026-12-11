@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:v-35@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20270207T111100
 SUMMARY:Familiengottesdienst am Karnevalssonntag
 LOCATION:Christuskirche\, Dönhoffstraße 2
-DESCRIPTION:Sonntag\, 07.02.2027\, 11:11 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/familiengottesdienst-am-karnevalssonntag-2027-02-07/
-URL:https://www.meinlev.de/portal/termin/familiengottesdienst-am-karnevalssonntag-2027-02-07/
+DESCRIPTION:Sonntag\, 07.02.2027\, 11:11 Uhr\nMehr Infos: https://meinlev.de/portal/termin/familiengottesdienst-am-karnevalssonntag-2027-02-07/
+URL:https://meinlev.de/portal/termin/familiengottesdienst-am-karnevalssonntag-2027-02-07/
 END:VEVENT
 END:VCALENDAR

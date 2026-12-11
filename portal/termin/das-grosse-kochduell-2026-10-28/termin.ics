@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:lz-09@meinlev.de
-DTSTAMP:20261207T080000Z
+DTSTAMP:20261211T080000Z
 DTSTART:20261028T100000
 SUMMARY:Das große Kochduell
 LOCATION:Gemeindezentrum Quettingen\, Kolberger Straße 16
-DESCRIPTION:Mittwoch\, 28.10.2026\, 10–15 Uhr\nMehr Infos: https://www.meinlev.de/portal/termin/das-grosse-kochduell-2026-10-28/
-URL:https://www.meinlev.de/portal/termin/das-grosse-kochduell-2026-10-28/
+DESCRIPTION:Mittwoch\, 28.10.2026\, 10–15 Uhr\nMehr Infos: https://meinlev.de/portal/termin/das-grosse-kochduell-2026-10-28/
+URL:https://meinlev.de/portal/termin/das-grosse-kochduell-2026-10-28/
 END:VEVENT
 END:VCALENDAR
