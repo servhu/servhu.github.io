@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-35@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261018T130000
+SUMMARY:Verkaufsoffener Sonntag
+LOCATION:City Wiesdorf / Rathaus-Galerie\, Friedrich-Ebert-Platz 2
+DESCRIPTION:Sonntag\, 18.10.2026\, 13–18 Uhr\nMehr Infos: https://meinlev.de/termin/verkaufsoffener-sonntag-2026-10-18/
+URL:https://meinlev.de/termin/verkaufsoffener-sonntag-2026-10-18/
+END:VEVENT
+END:VCALENDAR

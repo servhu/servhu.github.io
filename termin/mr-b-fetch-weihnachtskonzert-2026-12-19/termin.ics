@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-02@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261219T200000
+SUMMARY:Mr. B. Fetch: Weihnachtskonzert
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Samstag\, 19.12.2026\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/mr-b-fetch-weihnachtskonzert-2026-12-19/
+URL:https://meinlev.de/termin/mr-b-fetch-weihnachtskonzert-2026-12-19/
+END:VEVENT
+END:VCALENDAR

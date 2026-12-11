@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:v-16@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261219T180000
+SUMMARY:Weihnachtsliedersingen mit Kantorin Ulrike Schön
+LOCATION:Evangelische Kirche Quettingen
+DESCRIPTION:Samstag\, 19.12.2026\, 18 Uhr\nMehr Infos: https://meinlev.de/termin/weihnachtsliedersingen-mit-kantorin-ulrike-schoen-2026-12-19/
+URL:https://meinlev.de/termin/weihnachtsliedersingen-mit-kantorin-ulrike-schoen-2026-12-19/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-15@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Vortrag: Die geheimnisvolle Welt der Fledermäuse
+LOCATION:Stadtbibliothek\, Hauptstelle Wiesdorf
+DESCRIPTION:Mittwoch\, 09.12.2026\nMehr Infos: https://meinlev.de/termin/vortrag-die-geheimnisvolle-welt-der-fledermaeuse-2026-12-09/
+URL:https://meinlev.de/termin/vortrag-die-geheimnisvolle-welt-der-fledermaeuse-2026-12-09/
+END:VEVENT
+END:VCALENDAR

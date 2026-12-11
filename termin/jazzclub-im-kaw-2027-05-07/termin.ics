@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:v-42@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20270507T200000
+SUMMARY:Jazzclub im KAW
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 07.05.2027\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/jazzclub-im-kaw-2027-05-07/
+URL:https://meinlev.de/termin/jazzclub-im-kaw-2027-05-07/
+END:VEVENT
+END:VCALENDAR

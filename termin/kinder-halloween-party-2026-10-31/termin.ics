@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-23@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261031T100000
+SUMMARY:Kinder-Halloween-Party
+LOCATION:Marimars Tanztempel\, Kalkstraße 31a
+DESCRIPTION:Samstag\, 31.10.2026\, 10–14 Uhr\nMehr Infos: https://meinlev.de/termin/kinder-halloween-party-2026-10-31/
+URL:https://meinlev.de/termin/kinder-halloween-party-2026-10-31/
+END:VEVENT
+END:VCALENDAR

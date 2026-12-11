@@ -4,3 +4,23 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
 </IfModule>
+
+# Umleitungen (11.12.2026): alte Termin-Adressen und Testpfad /portal -> Startseite
+<IfModule mod_alias.c>
+  RedirectMatch 301 ^/(?:portal/)?termin/christkindchenmarkt-wiesdorf-2026-11-19/?$ /termin/49-christkindchenmarkt-leverkusen-2026-11-19/
+  RedirectMatch 301 ^/(?:portal/)?termin/open-air-gottesdienst-an-der-christuskirche-2026-12-26/?$ /termin/open-air-gottesdienst-zum-2-weihnachtstag-2026-12-26/
+  RedirectMatch 301 ^/portal(?:/(.*))?$ /$1
+</IfModule>
+
+ErrorDocument 404 /404.html
+
+# Sicherheits-Header fuer meinlev.de/portal (Stand 08.12.2026)
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+</IfModule>

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:v-46@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20270219T200000
+SUMMARY:Raketenstart – Vorentscheid für Comedy-Nachwuchs
+LOCATION:K1 (Kolonie 1)\, Hauptstraße 135
+DESCRIPTION:Freitag\, 19.02.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/raketenstart-vorentscheid-fuer-comedy-nachwuchs-2027-02-19/
+URL:https://meinlev.de/termin/raketenstart-vorentscheid-fuer-comedy-nachwuchs-2027-02-19/
+END:VEVENT
+END:VCALENDAR

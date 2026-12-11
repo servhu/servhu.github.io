@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-32@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261020T200000
+SUMMARY:Kunst gegen Bares
+LOCATION:KulturAusbesserungsWerk\, Kolberger Straße 95a
+DESCRIPTION:Dienstag\, 20.10.2026\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/kunst-gegen-bares-2026-10-20/
+URL:https://meinlev.de/termin/kunst-gegen-bares-2026-10-20/
+END:VEVENT
+END:VCALENDAR

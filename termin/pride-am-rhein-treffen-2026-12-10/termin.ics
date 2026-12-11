@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:v-03@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261210T183000
+SUMMARY:Pride am Rhein: Treffen
+LOCATION:Schalander-Bar im Herkenrath Hof\, Bergische Landstraße 74-76
+DESCRIPTION:Donnerstag\, 10.12.2026\, 18:30 Uhr\nMehr Infos: https://meinlev.de/termin/pride-am-rhein-treffen-2026-12-10/
+URL:https://meinlev.de/termin/pride-am-rhein-treffen-2026-12-10/
+END:VEVENT
+END:VCALENDAR

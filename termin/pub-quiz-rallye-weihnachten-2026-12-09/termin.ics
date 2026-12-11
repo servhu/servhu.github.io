@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-10@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261209T200000
+SUMMARY:Pub-Quiz Rallye: Weihnachten
+LOCATION:Notenschlüssel\, Friedrich-Ebert-Straße 122
+DESCRIPTION:Mittwoch\, 09.12.2026\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/pub-quiz-rallye-weihnachten-2026-12-09/
+URL:https://meinlev.de/termin/pub-quiz-rallye-weihnachten-2026-12-09/
+END:VEVENT
+END:VCALENDAR

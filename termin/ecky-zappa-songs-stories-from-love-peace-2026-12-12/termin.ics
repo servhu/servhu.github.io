@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-01@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261212T200000
+SUMMARY:Ecky & Zappa: Songs & Stories from Love & Peace
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Samstag\, 12.12.2026\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/ecky-zappa-songs-stories-from-love-peace-2026-12-12/
+URL:https://meinlev.de/termin/ecky-zappa-songs-stories-from-love-peace-2026-12-12/
+END:VEVENT
+END:VCALENDAR

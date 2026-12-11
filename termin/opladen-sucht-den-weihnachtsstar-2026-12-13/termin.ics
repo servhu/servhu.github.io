@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:v-47@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261213T130000
+SUMMARY:Opladen sucht den Weihnachtsstar
+LOCATION:Bühne vor der Aloysiuskirche\, Weihnachtsmarkt Opladen
+DESCRIPTION:Sonntag\, 13.12.2026\, 13 Uhr\nMehr Infos: https://meinlev.de/termin/opladen-sucht-den-weihnachtsstar-2026-12-13/
+URL:https://meinlev.de/termin/opladen-sucht-den-weihnachtsstar-2026-12-13/
+END:VEVENT
+END:VCALENDAR

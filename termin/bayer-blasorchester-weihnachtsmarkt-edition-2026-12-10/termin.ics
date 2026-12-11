@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:v-02@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261210T190000
+SUMMARY:Bayer-Blasorchester: Weihnachtsmarkt Edition
+LOCATION:Gartensaal im Kasino\, Kaiser-Wilhelm-Allee
+DESCRIPTION:Donnerstag\, 10.12.2026\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/bayer-blasorchester-weihnachtsmarkt-edition-2026-12-10/
+URL:https://meinlev.de/termin/bayer-blasorchester-weihnachtsmarkt-edition-2026-12-10/
+END:VEVENT
+END:VCALENDAR

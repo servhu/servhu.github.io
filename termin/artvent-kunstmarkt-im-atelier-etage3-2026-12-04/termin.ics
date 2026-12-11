@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lz-03-1-1@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261204T160000
+SUMMARY:ARTvent: Kunstmarkt im Atelier etage3
+LOCATION:Atelier etage3\, Benzstraße 1b
+DESCRIPTION:Freitag\, 04.12.2026\, 16–20 Uhr\, und Samstag\, 05.12.2026\, 12–18 Uhr\nMehr Infos: https://meinlev.de/termin/artvent-kunstmarkt-im-atelier-etage3-2026-12-04/
+URL:https://meinlev.de/termin/artvent-kunstmarkt-im-atelier-etage3-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:lz-03-2-1@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261205T120000
+SUMMARY:ARTvent: Kunstmarkt im Atelier etage3
+LOCATION:Atelier etage3\, Benzstraße 1b
+DESCRIPTION:Freitag\, 04.12.2026\, 16–20 Uhr\, und Samstag\, 05.12.2026\, 12–18 Uhr\nMehr Infos: https://meinlev.de/termin/artvent-kunstmarkt-im-atelier-etage3-2026-12-04/
+URL:https://meinlev.de/termin/artvent-kunstmarkt-im-atelier-etage3-2026-12-04/
+END:VEVENT
+END:VCALENDAR

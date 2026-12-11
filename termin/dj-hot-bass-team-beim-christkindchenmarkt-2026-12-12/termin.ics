@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:ckm-05@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261212T160000
+SUMMARY:DJ Hot Bass Team beim ChristkindchenMarkt
+LOCATION:Winterdorf\, ChristkindchenMarkt\, Fußgängerzone Wiesdorf
+DESCRIPTION:Samstag\, 12.12.2026\, 16 Uhr\nMehr Infos: https://meinlev.de/termin/dj-hot-bass-team-beim-christkindchenmarkt-2026-12-12/
+URL:https://meinlev.de/termin/dj-hot-bass-team-beim-christkindchenmarkt-2026-12-12/
+END:VEVENT
+END:VCALENDAR

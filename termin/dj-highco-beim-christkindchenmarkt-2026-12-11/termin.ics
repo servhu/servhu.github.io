@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:ckm-03@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261211T160000
+SUMMARY:DJ HighCo beim ChristkindchenMarkt
+LOCATION:Winterdorf\, ChristkindchenMarkt\, Fußgängerzone Wiesdorf
+DESCRIPTION:Freitag\, 11.12.2026\, 16 Uhr\nMehr Infos: https://meinlev.de/termin/dj-highco-beim-christkindchenmarkt-2026-12-11/
+URL:https://meinlev.de/termin/dj-highco-beim-christkindchenmarkt-2026-12-11/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:gd-05@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Weihnachtsgottesdienste in Opladen und Bergisch Neukirchen (Pfarrei St. Remigius)
+LOCATION:St. Remigius · St. Michael · St. Elisabeth · St. Engelbert · Heilige Drei Könige
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Freitag\, 01.01.2027\nMehr Infos: https://meinlev.de/termin/weihnachtsgottesdienste-in-opladen-und-bergisch-neukirchen-p-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-opladen-und-bergisch-neukirchen-p-2026-12-24/
+END:VEVENT
+END:VCALENDAR

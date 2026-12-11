@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-14-1-1@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261218T180000
+SUMMARY:Eine Weihnachtsgeschichte im Jungen Theater
+LOCATION:Junges Theater\, Karlstraße 9a
+DESCRIPTION:Freitag\, 18.12. und Samstag\, 19.12.2026\, je 18 Uhr\nMehr Infos: https://meinlev.de/termin/eine-weihnachtsgeschichte-im-jungen-theater-2026-12-18/
+URL:https://meinlev.de/termin/eine-weihnachtsgeschichte-im-jungen-theater-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:neu-14-2-1@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261219T180000
+SUMMARY:Eine Weihnachtsgeschichte im Jungen Theater
+LOCATION:Junges Theater\, Karlstraße 9a
+DESCRIPTION:Freitag\, 18.12. und Samstag\, 19.12.2026\, je 18 Uhr\nMehr Infos: https://meinlev.de/termin/eine-weihnachtsgeschichte-im-jungen-theater-2026-12-18/
+URL:https://meinlev.de/termin/eine-weihnachtsgeschichte-im-jungen-theater-2026-12-18/
+END:VEVENT
+END:VCALENDAR

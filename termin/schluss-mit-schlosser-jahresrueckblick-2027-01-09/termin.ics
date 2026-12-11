@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-20@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20270109T200000
+SUMMARY:Schluss mit Schlosser: Jahresrückblick
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Samstag\, 09.01.2027\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/schluss-mit-schlosser-jahresrueckblick-2027-01-09/
+URL:https://meinlev.de/termin/schluss-mit-schlosser-jahresrueckblick-2027-01-09/
+END:VEVENT
+END:VCALENDAR

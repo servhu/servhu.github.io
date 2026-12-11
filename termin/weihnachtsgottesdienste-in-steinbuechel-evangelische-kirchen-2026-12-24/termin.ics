@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:gd-08@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270101
+SUMMARY:Weihnachtsgottesdienste in Steinbüchel (Evangelische Kirchengemeinde Leverkusen-Steinbüchel)
+LOCATION:Gemeindezentrum Steinbüchel und Friedenskirche Schlebusch
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Donnerstag\, 31.12.2026\nMehr Infos: https://meinlev.de/termin/weihnachtsgottesdienste-in-steinbuechel-evangelische-kirchen-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-steinbuechel-evangelische-kirchen-2026-12-24/
+END:VEVENT
+END:VCALENDAR

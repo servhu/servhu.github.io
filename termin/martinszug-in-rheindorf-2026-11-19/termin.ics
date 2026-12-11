@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-16@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261119T163000
+SUMMARY:Martinszug in Rheindorf
+LOCATION:Start: Felderstraße 160\, Friedenspark Rheindorf
+DESCRIPTION:Donnerstag\, 19.11.2026\, 16:30 Uhr\nMehr Infos: https://meinlev.de/termin/martinszug-in-rheindorf-2026-11-19/
+URL:https://meinlev.de/termin/martinszug-in-rheindorf-2026-11-19/
+END:VEVENT
+END:VCALENDAR

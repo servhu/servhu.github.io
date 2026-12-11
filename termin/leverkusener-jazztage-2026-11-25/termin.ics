@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-28@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Leverkusener Jazztage
+LOCATION:Forum\, Erholungshaus\, Scala\, Sensenhammer
+DESCRIPTION:1.–25. November 2026\nMehr Infos: https://meinlev.de/termin/leverkusener-jazztage-2026-11-25/
+URL:https://meinlev.de/termin/leverkusener-jazztage-2026-11-25/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-04@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261218T200000
+SUMMARY:Riesling live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Freitag\, 18.12.2026\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/riesling-live-im-topos-2026-12-18/
+URL:https://meinlev.de/termin/riesling-live-im-topos-2026-12-18/
+END:VEVENT
+END:VCALENDAR

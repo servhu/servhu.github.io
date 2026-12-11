@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-21@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261030T200000
+SUMMARY:Erklär mir\, Liebe – 100 Jahre Ingeborg Bachmann
+LOCATION:Junges Theater Leverkusen\, Karlstraße 9a
+DESCRIPTION:Freitag\, 30.10.2026\, 20–21:30 Uhr\nMehr Infos: https://meinlev.de/termin/erklaer-mir-liebe-100-jahre-ingeborg-bachmann-2026-10-30/
+URL:https://meinlev.de/termin/erklaer-mir-liebe-100-jahre-ingeborg-bachmann-2026-10-30/
+END:VEVENT
+END:VCALENDAR

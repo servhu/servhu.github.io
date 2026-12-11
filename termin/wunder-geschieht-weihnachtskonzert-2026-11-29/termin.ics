@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-03@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261129T143000
+SUMMARY:Wunder geschieht – Weihnachtskonzert
+LOCATION:Christuskirche\, Dönhoffstraße 2
+DESCRIPTION:Sonntag\, 29.11.2026\, Einlass 14:30 Uhr\nMehr Infos: https://meinlev.de/termin/wunder-geschieht-weihnachtskonzert-2026-11-29/
+URL:https://meinlev.de/termin/wunder-geschieht-weihnachtskonzert-2026-11-29/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:v-09@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART:20261214T181500
+SUMMARY:Leben in Hitdorf: Digitale Kommunikation
+LOCATION:Fliedner Kirche\, Theodor-Fliedner-Straße 3
+DESCRIPTION:Montag\, 14.12.2026\, 18:15 Uhr\nMehr Infos: https://meinlev.de/termin/leben-in-hitdorf-digitale-kommunikation-2026-12-14/
+URL:https://meinlev.de/termin/leben-in-hitdorf-digitale-kommunikation-2026-12-14/
+END:VEVENT
+END:VCALENDAR

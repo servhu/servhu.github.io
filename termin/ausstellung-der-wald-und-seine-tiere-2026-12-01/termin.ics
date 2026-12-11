@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-16@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261224
+SUMMARY:Ausstellung: Der Wald und seine Tiere
+LOCATION:Stadtbibliothek\, Hauptstelle Wiesdorf
+DESCRIPTION:bis Mittwoch\, 23.12.2026\nMehr Infos: https://meinlev.de/termin/ausstellung-der-wald-und-seine-tiere-2026-12-01/
+URL:https://meinlev.de/termin/ausstellung-der-wald-und-seine-tiere-2026-12-01/
+END:VEVENT
+END:VCALENDAR

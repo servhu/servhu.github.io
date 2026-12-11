@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:lev-04@meinlev.de
+DTSTAMP:20261211T080000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261218
+SUMMARY:Dezember im Scala Club
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 04.12.2026 bis Donnerstag\, 17.12.2026\nMehr Infos: https://meinlev.de/termin/dezember-im-scala-club-2026-12-04/
+URL:https://meinlev.de/termin/dezember-im-scala-club-2026-12-04/
+END:VEVENT
+END:VCALENDAR
