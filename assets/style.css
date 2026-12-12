@@ -1001,3 +1001,16 @@ footer .flogo img { height: 52px; }
 
 /* Lighthouse 11.12.: Kontrast Fehler-melden-Zeile */
 .bildnachweis .fehler-klein, .bildnachweis .fehler-klein a { color: #4b5468; }
+/* Datum in einer Zeile (B 12.12.) */
+.zz b { white-space: nowrap; font-size: clamp(14px, 4.1vw, 17px); }
+@media (max-width: 520px) {
+  .bz, .bo { display: block; position: relative; padding: 14px; }
+  .bz > svg.ico, .bo > svg.ico { position: absolute; right: 14px; top: 14px; width: 36px; height: 36px; padding: 8px; }
+  .bz .zz:first-child .k, .bo .k { min-height: 36px; display: flex; align-items: center; padding-right: 46px; margin-bottom: 2px; }
+}
+.hero-leiste .wann b { white-space: nowrap; }
+@media (max-width: 520px) {
+  .hero-leiste .leiste-in { gap: 14px; }
+  .hero-leiste .wann > .ico, .hero-leiste .wo > .ico { display: none; }
+  .hero-leiste .wann, .hero-leiste .wo { font-size: clamp(14px, 4.2vw, 16.5px); }
+}
