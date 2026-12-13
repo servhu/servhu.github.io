@@ -271,10 +271,13 @@
   function slider(rootEl) {
     var sl = $("[data-slider]", rootEl); if (!sl) return;
     var slides = $$(".slide", sl), end7 = addDays(TODAY, 7);
-    var pick = slides.filter(function (s) { return s.getAttribute("data-end") >= TODAY && s.getAttribute("data-start") <= end7; });
-    if (!pick.length) pick = slides.filter(function (s) { return s.getAttribute("data-end") >= TODAY; }).slice(0, 4);
-    pick.sort(function (a, b) { return a.getAttribute("data-start").localeCompare(b.getAttribute("data-start")); });
-    pick = pick.slice(0, 6);
+    /* Termine mit echtem Foto (data-echt) kommen 2 Tage vorher fest in den Slider (B 13.12.), die übrigen Highlights 7 Tage vorher, zusammen höchstens 6 */
+    var end2 = addDays(TODAY, 2), nachStart = function (a, b) { return a.getAttribute("data-start").localeCompare(b.getAttribute("data-start")); };
+    var echt = slides.filter(function (s) { return s.hasAttribute("data-echt") && s.getAttribute("data-end") >= TODAY && s.getAttribute("data-start") <= end2; }).sort(nachStart);
+    var rest = slides.filter(function (s) { return !s.hasAttribute("data-echt") && s.getAttribute("data-end") >= TODAY && s.getAttribute("data-start") <= end7; }).sort(nachStart);
+    var pick = echt.slice(0, 6); pick = pick.concat(rest.slice(0, 6 - pick.length));
+    if (!pick.length) pick = slides.filter(function (s) { return s.getAttribute("data-end") >= TODAY; }).sort(nachStart).slice(0, 4);
+    pick.sort(nachStart);
     if (pick.length > 1) { /* bei jedem Aufruf mit einer anderen Folie beginnen, Reihenfolge bleibt im Kreis */
       var st = Math.floor(Math.random() * pick.length), letzte = null;
       try { letzte = localStorage.getItem("ml_slstart"); } catch (e) {}
