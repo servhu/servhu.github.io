@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-08b@meinlev.de
+DTSTAMP:20261213T080000Z
+DTSTART:20261215T180000
+SUMMARY:Kino im Forum: Auf zwei Rädern (mit Filmclub und ADFC)
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Dienstag\, 15.12.2026\, 18 Uhr und 20 Uhr\nMehr Infos: https://meinlev.de/termin/kino-im-forum-auf-zwei-raedern-mit-filmclub-und-adfc-2026-12-15/
+URL:https://meinlev.de/termin/kino-im-forum-auf-zwei-raedern-mit-filmclub-und-adfc-2026-12-15/
+END:VEVENT
+END:VCALENDAR
