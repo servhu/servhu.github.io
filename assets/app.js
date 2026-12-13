@@ -275,6 +275,13 @@
     if (!pick.length) pick = slides.filter(function (s) { return s.getAttribute("data-end") >= TODAY; }).slice(0, 4);
     pick.sort(function (a, b) { return a.getAttribute("data-start").localeCompare(b.getAttribute("data-start")); });
     pick = pick.slice(0, 6);
+    if (pick.length > 1) { /* bei jedem Aufruf mit einer anderen Folie beginnen, Reihenfolge bleibt im Kreis */
+      var st = Math.floor(Math.random() * pick.length), letzte = null;
+      try { letzte = localStorage.getItem("ml_slstart"); } catch (e) {}
+      if (letzte !== null && pick[st].getAttribute("data-start") + pick[st].textContent.length === letzte) st = (st + 1) % pick.length;
+      try { localStorage.setItem("ml_slstart", pick[st].getAttribute("data-start") + pick[st].textContent.length); } catch (e) {}
+      pick = pick.slice(st).concat(pick.slice(0, st));
+    }
     slides.forEach(function (s) { if (pick.indexOf(s) < 0) s.remove(); });
     if (!pick.length) { sl.hidden = true; return; }
     sl.hidden = false;
