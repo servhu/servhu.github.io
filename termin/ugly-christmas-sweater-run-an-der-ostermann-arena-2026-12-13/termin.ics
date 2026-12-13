@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:v-48@meinlev.de
+DTSTAMP:20261213T080000Z
+DTSTART:20261213T100000
+SUMMARY:Ugly Christmas Sweater Run an der Ostermann-Arena
+LOCATION:Ostermann-Arena\, Bismarckstraße 125
+DESCRIPTION:Sonntag\, 13.12.2026\, 10 Uhr (Start)\nMehr Infos: https://meinlev.de/termin/ugly-christmas-sweater-run-an-der-ostermann-arena-2026-12-13/
+URL:https://meinlev.de/termin/ugly-christmas-sweater-run-an-der-ostermann-arena-2026-12-13/
+END:VEVENT
+END:VCALENDAR
