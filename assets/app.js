@@ -73,7 +73,7 @@
   function cardHTML(t) {
     var org = DATA.orgs[t.org], cls = "card", thumb;
     var ki = "";
-    if (t.img) thumb = '<div class="thumb"><img src="' + A(t.img) + '" alt="' + esc(t.alt) + '" width="480" height="480" loading="lazy">' + kachel(t) + ki + "</div>";
+    if (t.img) thumb = '<div class="thumb"><picture><source srcset="' + A(t.img).replace(/\.(jpe?g|png)$/i, ".webp") + '" type="image/webp"><img src="' + A(t.img) + '" alt="' + esc(t.alt) + '" width="480" height="480" loading="lazy"></picture>' + kachel(t) + ki + "</div>";
     else { thumb = '<div class="thumb leer">' + kachel(t) + ico(DATA.katicon[t.kat]) + "</div>"; cls += " ohne-bild"; }
     var q = norm([t.t, t.where, t.when, t.st.join(" "), org ? org.n : "", DATA.kat[t.kat]].join(" "));
     var ven = t.where.indexOf(", ") > 0 && t.where.indexOf("Start:") !== 0 ? t.where.slice(0, t.where.indexOf(", ")) : t.where;

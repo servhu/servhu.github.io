@@ -1014,3 +1014,6 @@ footer .flogo img { height: 52px; }
   .hero-leiste .wann > .ico, .hero-leiste .wo > .ico { display: none; }
   .hero-leiste .wann, .hero-leiste .wo { font-size: clamp(14px, 4.2vw, 16.5px); }
 }
+
+/* WebP-Bilder: <picture> soll das Layout nicht verändern */
+picture{display:contents}
