@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:v-20@meinlev.de
-DTSTAMP:20261211T080000Z
-DTSTART:20261224T210000
+DTSTAMP:20261219T080000Z
+DTSTART:20261224T180000
 SUMMARY:Heiligabend gemeinsam feiern
 LOCATION:Gemeindehaus\, Bielertstraße 14
 DESCRIPTION:Donnerstag\, 24.12.2026\, 18 bis 21 Uhr\nMehr Infos: https://meinlev.de/termin/heiligabend-gemeinsam-feiern-2026-12-24/

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-08@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20261226T200000
+SUMMARY:Boogie Woogie meets Rock'n'Roll im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Samstag\, 26.12.2026\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/boogie-woogie-meets-rock-n-roll-im-topos-2026-12-26/
+URL:https://meinlev.de/termin/boogie-woogie-meets-rock-n-roll-im-topos-2026-12-26/
+END:VEVENT
+END:VCALENDAR

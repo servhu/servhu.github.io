@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-18@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Gottesdienste zu Weihnachten: Ev. Kirchengemeinde Opladen
+LOCATION:Ev. Kirche Quettingen\, St. Anna Kapelle und Marianum
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Freitag\, 01.01.2027\nMehr Infos: https://meinlev.de/termin/gottesdienste-zu-weihnachten-ev-kirchengemeinde-opladen-2026-12-24/
+URL:https://meinlev.de/termin/gottesdienste-zu-weihnachten-ev-kirchengemeinde-opladen-2026-12-24/
+END:VEVENT
+END:VCALENDAR

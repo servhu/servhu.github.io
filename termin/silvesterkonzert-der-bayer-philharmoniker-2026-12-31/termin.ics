@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-12@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20261231T170000
+SUMMARY:Silvesterkonzert der Bayer Philharmoniker
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Donnerstag\, 31.12.2026\, 17 Uhr\nMehr Infos: https://meinlev.de/termin/silvesterkonzert-der-bayer-philharmoniker-2026-12-31/
+URL:https://meinlev.de/termin/silvesterkonzert-der-bayer-philharmoniker-2026-12-31/
+END:VEVENT
+END:VCALENDAR

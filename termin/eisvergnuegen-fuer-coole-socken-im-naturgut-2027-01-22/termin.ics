@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:v-31@meinlev.de
-DTSTAMP:20261211T080000Z
-DTSTART:20270122T180000
+DTSTAMP:20261219T080000Z
+DTSTART:20270122T160000
 SUMMARY:Eisvergnügen für coole Socken im NaturGut
 LOCATION:NaturGut Ophoven
 DESCRIPTION:Freitag\, 22.01.2027\, 16 bis 18 Uhr\nMehr Infos: https://meinlev.de/termin/eisvergnuegen-fuer-coole-socken-im-naturgut-2027-01-22/

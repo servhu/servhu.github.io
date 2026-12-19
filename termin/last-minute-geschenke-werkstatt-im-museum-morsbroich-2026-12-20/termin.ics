@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-02@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20261220T150000
+SUMMARY:Last-Minute-Geschenke-Werkstatt im Museum Morsbroich
+LOCATION:Museum Morsbroich\, Gustav-Heinemann-Straße 80
+DESCRIPTION:Sonntag\, 20.12.2026\, 15 Uhr\nMehr Infos: https://meinlev.de/termin/last-minute-geschenke-werkstatt-im-museum-morsbroich-2026-12-20/
+URL:https://meinlev.de/termin/last-minute-geschenke-werkstatt-im-museum-morsbroich-2026-12-20/
+END:VEVENT
+END:VCALENDAR

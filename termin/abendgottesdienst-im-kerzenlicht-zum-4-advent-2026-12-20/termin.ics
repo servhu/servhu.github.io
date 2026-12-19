@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-04@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20261220T180000
+SUMMARY:Abendgottesdienst im Kerzenlicht zum 4. Advent
+LOCATION:Ev. Kirche Quettingen\, Kolberger Straße 16
+DESCRIPTION:Sonntag\, 20.12.2026\, 18 Uhr\nMehr Infos: https://meinlev.de/termin/abendgottesdienst-im-kerzenlicht-zum-4-advent-2026-12-20/
+URL:https://meinlev.de/termin/abendgottesdienst-im-kerzenlicht-zum-4-advent-2026-12-20/
+END:VEVENT
+END:VCALENDAR

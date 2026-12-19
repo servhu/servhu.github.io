@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-17@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270126T190000
+SUMMARY:Fründe Fiere Fastelovend: Männerchor Bayer
+LOCATION:Stadthalle Hitdorf\, Hitdorfer Straße 113
+DESCRIPTION:Dienstag\, 26.01.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/fruende-fiere-fastelovend-maennerchor-bayer-2027-01-26/
+URL:https://meinlev.de/termin/fruende-fiere-fastelovend-maennerchor-bayer-2027-01-26/
+END:VEVENT
+END:VCALENDAR

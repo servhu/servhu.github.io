@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Mein Leverkusen Termine//DE
 BEGIN:VEVENT
 UID:v-17@meinlev.de
-DTSTAMP:20261211T080000Z
-DTSTART:20261220T163000
+DTSTAMP:20261219T080000Z
+DTSTART:20261220T140000
 SUMMARY:Bingo in Hitdorf
 LOCATION:Fliedner Kirche\, Theodor-Fliedner-Straße 3
 DESCRIPTION:Sonntag\, 20.12.2026\, 14 bis 16:30 Uhr\nMehr Infos: https://meinlev.de/termin/bingo-in-hitdorf-2026-12-20/

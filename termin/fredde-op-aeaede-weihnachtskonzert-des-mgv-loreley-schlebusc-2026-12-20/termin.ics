@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-01@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20261220T160000
+SUMMARY:Fredde op Ääde: Weihnachtskonzert des MGV Loreley Schlebusch
+LOCATION:Friedenskirche Waldsiedlung\, Merziger Straße 2-4
+DESCRIPTION:Sonntag\, 20.12.2026\, 16 Uhr\nMehr Infos: https://meinlev.de/termin/fredde-op-aeaede-weihnachtskonzert-des-mgv-loreley-schlebusc-2026-12-20/
+URL:https://meinlev.de/termin/fredde-op-aeaede-weihnachtskonzert-des-mgv-loreley-schlebusc-2026-12-20/
+END:VEVENT
+END:VCALENDAR

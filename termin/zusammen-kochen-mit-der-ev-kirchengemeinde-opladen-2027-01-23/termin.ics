@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-16@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Zusammen kochen mit der Ev. Kirchengemeinde Opladen
+LOCATION:Evangelische Kirchengemeinde Opladen
+DESCRIPTION:Samstag\, 23.01.2027\nMehr Infos: https://meinlev.de/termin/zusammen-kochen-mit-der-ev-kirchengemeinde-opladen-2027-01-23/
+URL:https://meinlev.de/termin/zusammen-kochen-mit-der-ev-kirchengemeinde-opladen-2027-01-23/
+END:VEVENT
+END:VCALENDAR

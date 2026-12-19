@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-05@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20261222T200000
+SUMMARY:Weihnachten im Zweizelgang
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Dienstag\, 22.12.2026\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/weihnachten-im-zweizelgang-2026-12-22/
+URL:https://meinlev.de/termin/weihnachten-im-zweizelgang-2026-12-22/
+END:VEVENT
+END:VCALENDAR
