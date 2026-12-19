@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:gd-12@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+SUMMARY:Weihnachtsgottesdienste in Bergisch Neukirchen (Evangelische Kirchengemeinde Bergisch Neukirchen)
+LOCATION:Ev. Kirche Bergisch Neukirchen\, Burscheider Straße 71
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Sonntag\, 27.12.2026\nMehr Infos: https://meinlev.de/termin/weihnachtsgottesdienste-in-bergisch-neukirchen-evangelische-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-bergisch-neukirchen-evangelische-2026-12-24/
+END:VEVENT
+END:VCALENDAR
