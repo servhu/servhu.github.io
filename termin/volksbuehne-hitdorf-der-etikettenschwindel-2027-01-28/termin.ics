@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-79-1-1@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270128T200000
+SUMMARY:Volksbühne Hitdorf: Der Etikettenschwindel
+LOCATION:Alte Zündholzfabrik\, Hitdorfer Straße 169
+DESCRIPTION:Donnerstag\, 28.01.2027\, 20 Uhr\, Freitag\, 29.01.2027\, 20 Uhr und Sonntag\, 31.01.2027\, 12 Uhr\nMehr Infos: https://meinlev.de/termin/volksbuehne-hitdorf-der-etikettenschwindel-2027-01-28/
+URL:https://meinlev.de/termin/volksbuehne-hitdorf-der-etikettenschwindel-2027-01-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-79-2-1@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270129T200000
+SUMMARY:Volksbühne Hitdorf: Der Etikettenschwindel
+LOCATION:Alte Zündholzfabrik\, Hitdorfer Straße 169
+DESCRIPTION:Donnerstag\, 28.01.2027\, 20 Uhr\, Freitag\, 29.01.2027\, 20 Uhr und Sonntag\, 31.01.2027\, 12 Uhr\nMehr Infos: https://meinlev.de/termin/volksbuehne-hitdorf-der-etikettenschwindel-2027-01-28/
+URL:https://meinlev.de/termin/volksbuehne-hitdorf-der-etikettenschwindel-2027-01-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-79-3-1@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270131T120000
+SUMMARY:Volksbühne Hitdorf: Der Etikettenschwindel
+LOCATION:Alte Zündholzfabrik\, Hitdorfer Straße 169
+DESCRIPTION:Donnerstag\, 28.01.2027\, 20 Uhr\, Freitag\, 29.01.2027\, 20 Uhr und Sonntag\, 31.01.2027\, 12 Uhr\nMehr Infos: https://meinlev.de/termin/volksbuehne-hitdorf-der-etikettenschwindel-2027-01-28/
+URL:https://meinlev.de/termin/volksbuehne-hitdorf-der-etikettenschwindel-2027-01-28/
+END:VEVENT
+END:VCALENDAR

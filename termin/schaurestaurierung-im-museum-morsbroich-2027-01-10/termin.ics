@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-65@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270110T150000
+SUMMARY:Schaurestaurierung im Museum Morsbroich
+LOCATION:Museum Morsbroich\, Gustav-Heinemann-Straße 80
+DESCRIPTION:Sonntag\, 10.01.2027\, 15 Uhr\nMehr Infos: https://meinlev.de/termin/schaurestaurierung-im-museum-morsbroich-2027-01-10/
+URL:https://meinlev.de/termin/schaurestaurierung-im-museum-morsbroich-2027-01-10/
+END:VEVENT
+END:VCALENDAR

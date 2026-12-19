@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-81@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270228T150000
+SUMMARY:Bingo in Hitdorf
+LOCATION:Fliedner Kirche\, Theodor-Fliedner-Straße 3
+DESCRIPTION:Sonntag\, 28.02.2027\, 15 bis 16:30 Uhr\nMehr Infos: https://meinlev.de/termin/bingo-in-hitdorf-2027-02-28/
+URL:https://meinlev.de/termin/bingo-in-hitdorf-2027-02-28/
+END:VEVENT
+END:VCALENDAR

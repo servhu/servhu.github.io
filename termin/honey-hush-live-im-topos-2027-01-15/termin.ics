@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-40@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270115T200000
+SUMMARY:Honey Hush live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Freitag\, 15.01.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/honey-hush-live-im-topos-2027-01-15/
+URL:https://meinlev.de/termin/honey-hush-live-im-topos-2027-01-15/
+END:VEVENT
+END:VCALENDAR

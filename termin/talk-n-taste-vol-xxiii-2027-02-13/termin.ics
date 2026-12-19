@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-57@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270213T153000
+SUMMARY:Talk n Taste Vol. XXIII
+LOCATION:Notenschlüssel\, Friedrich-Ebert-Straße 122
+DESCRIPTION:Samstag\, 13.02.2027\, 15:30 Uhr\nMehr Infos: https://meinlev.de/termin/talk-n-taste-vol-xxiii-2027-02-13/
+URL:https://meinlev.de/termin/talk-n-taste-vol-xxiii-2027-02-13/
+END:VEVENT
+END:VCALENDAR

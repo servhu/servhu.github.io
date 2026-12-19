@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-08@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270209T200000
+SUMMARY:Michael Mittermeier: Oldboy … sind wir bald da?
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Dienstag\, 09.02.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/michael-mittermeier-oldboy-sind-wir-bald-da-2027-02-09/
+URL:https://meinlev.de/termin/michael-mittermeier-oldboy-sind-wir-bald-da-2027-02-09/
+END:VEVENT
+END:VCALENDAR

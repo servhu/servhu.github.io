@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-38@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270109T200000
+SUMMARY:Kozmic Blue live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Samstag\, 09.01.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/kozmic-blue-live-im-topos-2027-01-09/
+URL:https://meinlev.de/termin/kozmic-blue-live-im-topos-2027-01-09/
+END:VEVENT
+END:VCALENDAR

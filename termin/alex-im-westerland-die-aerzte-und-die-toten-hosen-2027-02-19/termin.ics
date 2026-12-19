@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-16@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270219T200000
+SUMMARY:Alex im Westerland: Die Ärzte und Die Toten Hosen
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 19.02.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/alex-im-westerland-die-aerzte-und-die-toten-hosen-2027-02-19/
+URL:https://meinlev.de/termin/alex-im-westerland-die-aerzte-und-die-toten-hosen-2027-02-19/
+END:VEVENT
+END:VCALENDAR

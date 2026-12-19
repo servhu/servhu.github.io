@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-60-1-1@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270202T190000
+SUMMARY:Revolt. She said. Revolt again.
+LOCATION:Junges Theater\, Karlstraße 9a
+DESCRIPTION:Dienstag\, 02.02.2027\, 19 Uhr und Mittwoch\, 03.02.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/revolt-she-said-revolt-again-2027-02-02/
+URL:https://meinlev.de/termin/revolt-she-said-revolt-again-2027-02-02/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-60-2-1@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270203T190000
+SUMMARY:Revolt. She said. Revolt again.
+LOCATION:Junges Theater\, Karlstraße 9a
+DESCRIPTION:Dienstag\, 02.02.2027\, 19 Uhr und Mittwoch\, 03.02.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/revolt-she-said-revolt-again-2027-02-02/
+URL:https://meinlev.de/termin/revolt-she-said-revolt-again-2027-02-02/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-20@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270223T200000
+SUMMARY:Jürgen B. Hausmann: 25 Jahre – Dat is e Ding! (Nachholtermin)
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Dienstag\, 23.02.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/juergen-b-hausmann-25-jahre-dat-is-e-ding-nachholtermin-2027-02-23/
+URL:https://meinlev.de/termin/juergen-b-hausmann-25-jahre-dat-is-e-ding-nachholtermin-2027-02-23/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-44@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270123T190000
+SUMMARY:ZetaK Duo live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Samstag\, 23.01.2027\, 19 Uhr (Einlass 18 Uhr)\nMehr Infos: https://meinlev.de/termin/zetak-duo-live-im-topos-2027-01-23/
+URL:https://meinlev.de/termin/zetak-duo-live-im-topos-2027-01-23/
+END:VEVENT
+END:VCALENDAR

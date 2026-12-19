@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-31@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270212T193000
+SUMMARY:The Perfect Lovesong
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Freitag\, 12.02.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/the-perfect-lovesong-2027-02-12/
+URL:https://meinlev.de/termin/the-perfect-lovesong-2027-02-12/
+END:VEVENT
+END:VCALENDAR

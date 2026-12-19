@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-73@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270203T153000
+SUMMARY:Wir feiern Waldkarneval (3 bis 6 Jahre)
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Mittwoch\, 03.02.2027\, 15:30 bis 17 Uhr\nMehr Infos: https://meinlev.de/termin/wir-feiern-waldkarneval-3-bis-6-jahre-2027-02-03/
+URL:https://meinlev.de/termin/wir-feiern-waldkarneval-3-bis-6-jahre-2027-02-03/
+END:VEVENT
+END:VCALENDAR

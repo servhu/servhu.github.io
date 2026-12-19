@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-54@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270130T153000
+SUMMARY:My own Whiskycabinet: Martin Heister
+LOCATION:Notenschlüssel\, Friedrich-Ebert-Straße 122
+DESCRIPTION:Samstag\, 30.01.2027\, 15:30 Uhr\nMehr Infos: https://meinlev.de/termin/my-own-whiskycabinet-martin-heister-2027-01-30/
+URL:https://meinlev.de/termin/my-own-whiskycabinet-martin-heister-2027-01-30/
+END:VEVENT
+END:VCALENDAR

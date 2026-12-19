@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-10@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270212T200000
+SUMMARY:Jeff Cascaro: Broadway & Beyond
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 12.02.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/jeff-cascaro-broadway-beyond-2027-02-12/
+URL:https://meinlev.de/termin/jeff-cascaro-broadway-beyond-2027-02-12/
+END:VEVENT
+END:VCALENDAR

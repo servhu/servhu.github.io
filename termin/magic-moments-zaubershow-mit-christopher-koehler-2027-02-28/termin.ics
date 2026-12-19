@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-24@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270228T190000
+SUMMARY:Magic Moments: Zaubershow mit Christopher Köhler
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Sonntag\, 28.02.2027\, 19 Uhr (Einlass 18 Uhr)\nMehr Infos: https://meinlev.de/termin/magic-moments-zaubershow-mit-christopher-koehler-2027-02-28/
+URL:https://meinlev.de/termin/magic-moments-zaubershow-mit-christopher-koehler-2027-02-28/
+END:VEVENT
+END:VCALENDAR

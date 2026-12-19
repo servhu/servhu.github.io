@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-72@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270130T100000
+SUMMARY:Raus in die Natur: Klirrende Kälte (Familien)
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Samstag\, 30.01.2027\, 10 bis 11:30 Uhr\nMehr Infos: https://meinlev.de/termin/raus-in-die-natur-klirrende-kaelte-familien-2027-01-30/
+URL:https://meinlev.de/termin/raus-in-die-natur-klirrende-kaelte-familien-2027-01-30/
+END:VEVENT
+END:VCALENDAR

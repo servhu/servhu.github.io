@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-29@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270126T180000
+SUMMARY:Ausstellung „Demokratie stärken. Rechtsextremismus bekämpfen.“: Eröffnung
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Dienstag\, 26.01.2027\, 18 Uhr\nMehr Infos: https://meinlev.de/termin/ausstellung-demokratie-staerken-rechtsextremismus-bekaempfen-2027-01-26/
+URL:https://meinlev.de/termin/ausstellung-demokratie-staerken-rechtsextremismus-bekaempfen-2027-01-26/
+END:VEVENT
+END:VCALENDAR

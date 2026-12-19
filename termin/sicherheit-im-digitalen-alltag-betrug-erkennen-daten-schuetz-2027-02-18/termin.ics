@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-80@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270218T180000
+SUMMARY:Sicherheit im digitalen Alltag: Betrug erkennen\, Daten schützen
+LOCATION:Fliedner Kirche\, Theodor-Fliedner-Straße 3
+DESCRIPTION:Donnerstag\, 18.02.2027\, 18 bis 19 Uhr\nMehr Infos: https://meinlev.de/termin/sicherheit-im-digitalen-alltag-betrug-erkennen-daten-schuetz-2027-02-18/
+URL:https://meinlev.de/termin/sicherheit-im-digitalen-alltag-betrug-erkennen-daten-schuetz-2027-02-18/
+END:VEVENT
+END:VCALENDAR

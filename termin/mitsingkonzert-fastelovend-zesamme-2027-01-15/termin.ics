@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-58@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270115T200000
+SUMMARY:Mitsingkonzert: Fastelovend zesamme
+LOCATION:Junges Theater\, Karlstraße 9a
+DESCRIPTION:Freitag\, 15.01.2027\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/mitsingkonzert-fastelovend-zesamme-2027-01-15/
+URL:https://meinlev.de/termin/mitsingkonzert-fastelovend-zesamme-2027-01-15/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-11@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270213T200000
+SUMMARY:Nicole Nau & Luis Pereyra: VIDA – Ocaso Amarillo
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 13.02.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/nicole-nau-luis-pereyra-vida-ocaso-amarillo-2027-02-13/
+URL:https://meinlev.de/termin/nicole-nau-luis-pereyra-vida-ocaso-amarillo-2027-02-13/
+END:VEVENT
+END:VCALENDAR

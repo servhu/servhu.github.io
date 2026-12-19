@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-01@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270109T200000
+SUMMARY:All About Joel: A Tribute to Billy Joel
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 09.01.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/all-about-joel-a-tribute-to-billy-joel-2027-01-09/
+URL:https://meinlev.de/termin/all-about-joel-a-tribute-to-billy-joel-2027-01-09/
+END:VEVENT
+END:VCALENDAR

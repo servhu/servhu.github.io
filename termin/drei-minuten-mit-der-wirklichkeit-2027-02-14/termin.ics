@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-33@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270214T180000
+SUMMARY:Drei Minuten mit der Wirklichkeit
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Sonntag\, 14.02.2027\, 18 Uhr\nMehr Infos: https://meinlev.de/termin/drei-minuten-mit-der-wirklichkeit-2027-02-14/
+URL:https://meinlev.de/termin/drei-minuten-mit-der-wirklichkeit-2027-02-14/
+END:VEVENT
+END:VCALENDAR

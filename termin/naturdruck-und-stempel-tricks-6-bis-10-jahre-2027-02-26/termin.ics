@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-78@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270226T160000
+SUMMARY:Naturdruck und Stempel-Tricks (6 bis 10 Jahre)
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Freitag\, 26.02.2027\, 16 bis 18 Uhr\nMehr Infos: https://meinlev.de/termin/naturdruck-und-stempel-tricks-6-bis-10-jahre-2027-02-26/
+URL:https://meinlev.de/termin/naturdruck-und-stempel-tricks-6-bis-10-jahre-2027-02-26/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-56@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270205T200000
+SUMMARY:Mitsingkonzert mit SchälSick Pitter un dä Harry
+LOCATION:Notenschlüssel\, Friedrich-Ebert-Straße 122
+DESCRIPTION:Freitag\, 05.02.2027\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/mitsingkonzert-mit-schaelsick-pitter-un-dae-harry-2027-02-05/
+URL:https://meinlev.de/termin/mitsingkonzert-mit-schaelsick-pitter-un-dae-harry-2027-02-05/
+END:VEVENT
+END:VCALENDAR

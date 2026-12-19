@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-74@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270214T160000
+SUMMARY:Kasperletheater im NaturGut
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Sonntag\, 14.02.2027\, 16 Uhr\nMehr Infos: https://meinlev.de/termin/kasperletheater-im-naturgut-2027-02-14/
+URL:https://meinlev.de/termin/kasperletheater-im-naturgut-2027-02-14/
+END:VEVENT
+END:VCALENDAR

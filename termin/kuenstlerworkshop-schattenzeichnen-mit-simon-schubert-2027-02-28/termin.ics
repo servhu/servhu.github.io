@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-70@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270228T113000
+SUMMARY:Künstlerworkshop: Schattenzeichnen mit Simon Schubert
+LOCATION:Museum Morsbroich\, Gustav-Heinemann-Straße 80
+DESCRIPTION:Sonntag\, 28.02.2027\, 11:30 bis 14 Uhr\nMehr Infos: https://meinlev.de/termin/kuenstlerworkshop-schattenzeichnen-mit-simon-schubert-2027-02-28/
+URL:https://meinlev.de/termin/kuenstlerworkshop-schattenzeichnen-mit-simon-schubert-2027-02-28/
+END:VEVENT
+END:VCALENDAR

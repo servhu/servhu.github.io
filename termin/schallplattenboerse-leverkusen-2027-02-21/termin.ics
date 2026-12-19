@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-34@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270221T110000
+SUMMARY:Schallplattenbörse Leverkusen
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Sonntag\, 21.02.2027\, 11 Uhr\nMehr Infos: https://meinlev.de/termin/schallplattenboerse-leverkusen-2027-02-21/
+URL:https://meinlev.de/termin/schallplattenboerse-leverkusen-2027-02-21/
+END:VEVENT
+END:VCALENDAR

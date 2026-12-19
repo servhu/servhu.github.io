@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-71@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270128T153000
+SUMMARY:Mit allen Sinnen auf Wintertour (3 bis 6 Jahre)
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Donnerstag\, 28.01.2027\, 15:30 bis 17 Uhr\nMehr Infos: https://meinlev.de/termin/mit-allen-sinnen-auf-wintertour-3-bis-6-jahre-2027-01-28/
+URL:https://meinlev.de/termin/mit-allen-sinnen-auf-wintertour-3-bis-6-jahre-2027-01-28/
+END:VEVENT
+END:VCALENDAR

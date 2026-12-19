@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-59@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270122T190000
+SUMMARY:Rotary Club Night im Scala Club: Benefiz für das Junge Theater
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 22.01.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/rotary-club-night-im-scala-club-benefiz-fuer-das-junge-theat-2027-01-22/
+URL:https://meinlev.de/termin/rotary-club-night-im-scala-club-benefiz-fuer-das-junge-theat-2027-01-22/
+END:VEVENT
+END:VCALENDAR

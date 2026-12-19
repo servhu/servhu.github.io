@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-47@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270108T200000
+SUMMARY:Grim Silence und Kalasche
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 08.01.2027\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/grim-silence-und-kalasche-2027-01-08/
+URL:https://meinlev.de/termin/grim-silence-und-kalasche-2027-01-08/
+END:VEVENT
+END:VCALENDAR

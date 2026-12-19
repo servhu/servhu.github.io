@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-19@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270221T190000
+SUMMARY:Cavewoman
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Sonntag\, 21.02.2027\, 19 Uhr (Einlass 18 Uhr)\nMehr Infos: https://meinlev.de/termin/cavewoman-2027-02-21/
+URL:https://meinlev.de/termin/cavewoman-2027-02-21/
+END:VEVENT
+END:VCALENDAR
