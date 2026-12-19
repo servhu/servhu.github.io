@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:jf-86-1-1@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270122T193000
+SUMMARY:Leverkusens Kleinste Sitzung: Karneval trifft Kabarett
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 22.01.2027\, 19:30 Uhr\, Samstag\, 23.01.2027\, 19:30 Uhr\, Sonntag\, 24.01.2027\, 17 Uhr\, Freitag\, 29.01.2027\, 19:30 Uhr und Samstag\, 30.01.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/leverkusens-kleinste-sitzung-karneval-trifft-kabarett-2027-01-22/
+URL:https://meinlev.de/termin/leverkusens-kleinste-sitzung-karneval-trifft-kabarett-2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-86-2-1@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270123T193000
+SUMMARY:Leverkusens Kleinste Sitzung: Karneval trifft Kabarett
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 22.01.2027\, 19:30 Uhr\, Samstag\, 23.01.2027\, 19:30 Uhr\, Sonntag\, 24.01.2027\, 17 Uhr\, Freitag\, 29.01.2027\, 19:30 Uhr und Samstag\, 30.01.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/leverkusens-kleinste-sitzung-karneval-trifft-kabarett-2027-01-22/
+URL:https://meinlev.de/termin/leverkusens-kleinste-sitzung-karneval-trifft-kabarett-2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-86-3-1@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270124T170000
+SUMMARY:Leverkusens Kleinste Sitzung: Karneval trifft Kabarett
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 22.01.2027\, 19:30 Uhr\, Samstag\, 23.01.2027\, 19:30 Uhr\, Sonntag\, 24.01.2027\, 17 Uhr\, Freitag\, 29.01.2027\, 19:30 Uhr und Samstag\, 30.01.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/leverkusens-kleinste-sitzung-karneval-trifft-kabarett-2027-01-22/
+URL:https://meinlev.de/termin/leverkusens-kleinste-sitzung-karneval-trifft-kabarett-2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-86-4-1@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270129T193000
+SUMMARY:Leverkusens Kleinste Sitzung: Karneval trifft Kabarett
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 22.01.2027\, 19:30 Uhr\, Samstag\, 23.01.2027\, 19:30 Uhr\, Sonntag\, 24.01.2027\, 17 Uhr\, Freitag\, 29.01.2027\, 19:30 Uhr und Samstag\, 30.01.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/leverkusens-kleinste-sitzung-karneval-trifft-kabarett-2027-01-22/
+URL:https://meinlev.de/termin/leverkusens-kleinste-sitzung-karneval-trifft-kabarett-2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-86-5-1@meinlev.de
+DTSTAMP:20261219T080000Z
+DTSTART:20270130T193000
+SUMMARY:Leverkusens Kleinste Sitzung: Karneval trifft Kabarett
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 22.01.2027\, 19:30 Uhr\, Samstag\, 23.01.2027\, 19:30 Uhr\, Sonntag\, 24.01.2027\, 17 Uhr\, Freitag\, 29.01.2027\, 19:30 Uhr und Samstag\, 30.01.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/leverkusens-kleinste-sitzung-karneval-trifft-kabarett-2027-01-22/
+URL:https://meinlev.de/termin/leverkusens-kleinste-sitzung-karneval-trifft-kabarett-2027-01-22/
+END:VEVENT
+END:VCALENDAR
