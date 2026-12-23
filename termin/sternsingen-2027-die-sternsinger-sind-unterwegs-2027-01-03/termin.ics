@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-02@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270106
+SUMMARY:Sternsingen 2027: Die Sternsinger sind unterwegs
+LOCATION:Pfarrei St. Maurinus und Marien\, Lützenkirchen und Quettingen
+DESCRIPTION:Sonntag\, 03.01.2027 bis Dienstag\, 05.01.2027\nMehr Infos: https://meinlev.de/termin/sternsingen-2027-die-sternsinger-sind-unterwegs-2027-01-03/
+URL:https://meinlev.de/termin/sternsingen-2027-die-sternsinger-sind-unterwegs-2027-01-03/
+END:VEVENT
+END:VCALENDAR
