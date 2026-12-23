@@ -117,18 +117,27 @@
         else b.hidden = true;
       }
     });
+    /* Vergangene Termine nie oben: in festen Listen grau ans Ende, mit Hinweis „vorbei“ (B 23.12.) */
+    $$("ul.list", rootEl).forEach(function (ul) {
+      if (ul.hasAttribute("data-feed") || ul.hasAttribute("data-filterlist") || ul.hasAttribute("data-hide-past")) return;
+      $$(":scope > li.card.vorbei", ul).forEach(function (li) { ul.appendChild(li); });
+    });
     $$("ul.list.reihen", rootEl).forEach(function (ul) { if (!ul.hasAttribute("data-filterlist") && !ul.hasAttribute("data-hide-past")) gruppen(ul); });
     $$("ul.list[data-hide-past]", rootEl).forEach(function (ul) {
       if (ul.hasAttribute("data-filterlist")) return;
       var show = ul.hasAttribute("data-show-past"), limit = +ul.getAttribute("data-limit") || 0, n = 0, hiddenPast = 0;
+      var karten = $$(":scope > li.card", ul), kommend = karten.filter(function (li) { return !li.classList.contains("vorbei"); }).length;
+      var nurVorbei = !kommend && !limit;   /* keine kommenden Termine: die vergangenen bleiben grau sichtbar */
+      karten.forEach(function (li) { if (li.classList.contains("vorbei")) ul.appendChild(li); });
       $$(":scope > li.card", ul).forEach(function (li) {
         var past = li.classList.contains("vorbei");
-        if (past && !show) { li.hidden = true; hiddenPast++; return; }
+        if (past && !show && !nurVorbei) { li.hidden = true; hiddenPast++; return; }
         if (limit && n >= limit) { li.hidden = true; return; }
         li.hidden = false; n++;
       });
       var leer = ul.parentNode && $("[data-leer-seite]", ul.parentNode);
-      if (leer) leer.hidden = n > 0;
+      if (leer) leer.hidden = kommend > 0;
+      if (leer && nurVorbei && karten.length && leer.nextElementSibling !== ul) ul.parentNode.insertBefore(leer, ul);
       if (ul.classList.contains("reihen")) gruppen(ul);
       var pg = ul.nextElementSibling;
       if (pg && pg.hasAttribute("data-pager")) pg.remove();
@@ -160,6 +169,8 @@
       var nurSt = (ul.getAttribute("data-st") || "").split(",").filter(Boolean);
       var list = T.filter(function (t) { return kind === "laeuft" ? (t.s < TODAY && t.e >= TODAY) : (t.s >= TODAY); });
       if (nurSt.length) list = list.filter(function (t) { return (t.st || []).some(function (x) { return nurSt.indexOf(x) >= 0; }); });
+      var ohneSt = (ul.getAttribute("data-ohne-st") || "").split(",").filter(Boolean);
+      if (ohneSt.length) list = list.filter(function (t) { return !(t.st || []).some(function (x) { return ohneSt.indexOf(x) >= 0; }); });
       list = list.slice().sort(function (a, b) { return a.s.localeCompare(b.s) || a.t.localeCompare(b.t); }).slice(0, limit);
       var w = window.innerWidth || 0, cols = w >= 900 ? 3 : (w >= 640 ? 2 : 1);   // keine einzelne Karte in der letzten Reihe
       if (cols > 1 && list.length > cols && list.length % cols) list = list.slice(0, list.length - list.length % cols);
@@ -488,6 +499,14 @@
     var bb = $("[data-bild]", rootEl); if (bb) bb.classList.toggle("vorbei", st === "vorbei");
     if (pill) { pill.hidden = st === "kommt"; pill.textContent = st === "vorbei" ? "vorbei" : (t.s === t.e ? "heute" : "läuft gerade"); }
     if (hint) hint.hidden = st !== "vorbei";
+    /* Deutlicher Hinweis direkt unter dem Kopf, wenn der Termin vorbei ist (B 23.12.) */
+    var lst = $(".hero-leiste", rootEl), alt = $(".vorbei-banner", rootEl);
+    if (lst) lst.classList.toggle("vorbei", st === "vorbei");
+    if (st === "vorbei" && lst && !alt) {
+      var vb = document.createElement("div"); vb.className = "vorbei-banner"; vb.setAttribute("role", "status");
+      vb.innerHTML = '<div class="wrap"><b>Diese Veranstaltung ist vorbei.</b> <span>Sie war am ' + esc(lang(t.s)) + (t.e !== t.s ? " bis " + esc(lang(t.e)) : "") + ".</span></div>";
+      lst.parentNode.insertBefore(vb, lst.nextSibling);
+    } else if (st !== "vorbei" && alt) alt.remove();
   }
 
   /* ---------- Start ---------- */

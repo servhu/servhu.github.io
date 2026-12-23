@@ -1069,3 +1069,11 @@ picture{display:contents}
 .b-mehr a{font-weight:700;color:var(--blue);text-decoration:none}
 .bericht p a,.bericht li a{overflow-wrap:anywhere}
 .b-karte b{hyphens:auto;overflow-wrap:break-word}
+
+/* Vergangene Termine (B 23.12.2026): grauer Kopf und deutlicher Hinweis */
+.hero-leiste.vorbei { background: #5b6475 !important; }
+.hero-leiste.vorbei .ico { color: #dfe3ea; }
+.detail-hero [data-status]:not([hidden]) { background: #2b3140; color: #fff; border-color: #2b3140; }
+.vorbei-banner { background: #ffe9a8; color: #3a2e00; border-bottom: 1px solid #e8cf7a; }
+.vorbei-banner .wrap { padding-top: 12px; padding-bottom: 12px; font-size: 16px; line-height: 1.4; }
+.vorbei-banner b { font-weight: 800; }
