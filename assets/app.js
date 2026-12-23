@@ -270,12 +270,15 @@
   /* ---------- Slider ---------- */
   function slider(rootEl) {
     var sl = $("[data-slider]", rootEl); if (!sl) return;
-    var slides = $$(".slide", sl), end7 = addDays(TODAY, 7);
+    var alle = $$(".slide", sl), end7 = addDays(TODAY, 7);
+    /* Sonderseiten (data-fest, z. B. Weihnachten) stehen in ihrem Zeitraum immer als erste Folie fest im Slider (B 23.12.) */
+    var fest = alle.filter(function (s) { return s.hasAttribute("data-fest") && s.getAttribute("data-start") <= TODAY && s.getAttribute("data-end") >= TODAY; });
+    var slides = alle.filter(function (s) { return !s.hasAttribute("data-fest"); });
     /* Termine mit echtem Foto (data-echt) kommen 2 Tage vorher fest in den Slider (B 13.12.), die übrigen Highlights 7 Tage vorher, zusammen höchstens 6 */
     var end2 = addDays(TODAY, 2), nachStart = function (a, b) { return a.getAttribute("data-start").localeCompare(b.getAttribute("data-start")); };
     var echt = slides.filter(function (s) { return s.hasAttribute("data-echt") && s.getAttribute("data-end") >= TODAY && s.getAttribute("data-start") <= end2; }).sort(nachStart);
     var rest = slides.filter(function (s) { return !s.hasAttribute("data-echt") && s.getAttribute("data-end") >= TODAY && s.getAttribute("data-start") <= end7; }).sort(nachStart);
-    var pick = echt.slice(0, 6); pick = pick.concat(rest.slice(0, 6 - pick.length));
+    var frei = 6 - fest.length, pick = echt.slice(0, frei); pick = pick.concat(rest.slice(0, frei - pick.length));
     if (!pick.length) pick = slides.filter(function (s) { return s.getAttribute("data-end") >= TODAY; }).sort(nachStart).slice(0, 4);
     pick.sort(nachStart);
     if (pick.length > 1) { /* bei jedem Aufruf mit einer anderen Folie beginnen, Reihenfolge bleibt im Kreis */
@@ -285,7 +288,8 @@
       try { localStorage.setItem("ml_slstart", pick[st].getAttribute("data-start") + pick[st].textContent.length); } catch (e) {}
       pick = pick.slice(st).concat(pick.slice(0, st));
     }
-    slides.forEach(function (s) { if (pick.indexOf(s) < 0) s.remove(); });
+    pick = fest.concat(pick);
+    alle.forEach(function (s) { if (pick.indexOf(s) < 0) s.remove(); });
     if (!pick.length) { sl.hidden = true; return; }
     sl.hidden = false;
     var track = $(".track", sl);
@@ -293,7 +297,7 @@
       s.hidden = false; s.setAttribute("aria-label", (i + 1) + " von " + pick.length);
       track.appendChild(s);
       var a = s.getAttribute("data-start"), b = s.getAttribute("data-end"), ey = $("[data-eyebrow]", s);
-      ey.textContent = a <= TODAY ? "Läuft gerade" : lang(a);
+      if (ey) ey.textContent = a <= TODAY ? "Läuft gerade" : lang(a);
     });
     var cur = 0, timer = null, DAUER = 6000, klon = null;
     if (pick.length > 1) { klon = pick[0].cloneNode(true); klon.classList.add("klon"); klon.setAttribute("aria-hidden", "true"); klon.removeAttribute("id"); $$("a,button", klon).forEach(function (x) { x.setAttribute("tabindex", "-1"); }); track.appendChild(klon); }
