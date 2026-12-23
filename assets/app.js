@@ -33,7 +33,23 @@
   function lsSet(k, v) { try { window.localStorage.setItem(k, v); } catch (e) { mem[k.replace("ml_", "")] = v; } }
   function today() { var s = PREVIEW ? lsGet("ml_stand", "") : ""; return (typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s)) ? s : berlinToday(); }
   var TODAY = today();
-  function status(s, e) { return e < TODAY ? "vorbei" : (s <= TODAY ? "laeuft" : "kommt"); }
+  /* Uhrzeit (B 23.12.): Termine von heute gelten ab ihrem Ende als vorbei, ohne Endzeit 2 Stunden nach Beginn. Was begonnen hat, steht nicht mehr bei „Als Nächstes“. */
+  function berlinMin() {
+    try { var p = {}; new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Berlin", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return (+p.hour % 24) * 60 + (+p.minute); }
+    catch (e) { var d = new Date(); return d.getHours() * 60 + d.getMinutes(); }
+  }
+  var JETZT = berlinMin();
+  function minOf(h, m) { return (+h) * 60 + (+(m || 0)); }
+  function zeiten(t) {
+    if (!t || !t.time || t.s !== t.e || !/^\d{1,2}:\d{2}$/.test(t.time)) return null;
+    var hm = t.time.split(":"), b = minOf(hm[0], hm[1]), e = null;
+    var m = /(\d{1,2})(?:[:.](\d{2}))?\s*(?:Uhr)?\s*(?:–|-|bis)\s*(\d{1,2})(?:[:.](\d{2}))?\s*Uhr/.exec(t.when || "");
+    if (m && minOf(m[1], m[2]) === b) { e = minOf(m[3], m[4]); if (e <= b) e = 24 * 60; }
+    return [b, e === null ? Math.min(b + 120, 24 * 60) : e];
+  }
+  function heuteVorbei(t) { if (!t || t.s !== TODAY) return false; var z = zeiten(t); return !!z && JETZT >= z[1]; }
+  function heuteBegonnen(t) { if (!t || t.s !== TODAY) return false; var z = zeiten(t); return !!z && JETZT >= z[0]; }
+  function status(s, e, t) { return (e < TODAY || heuteVorbei(t)) ? "vorbei" : (s <= TODAY ? "laeuft" : "kommt"); }
   function weekend() {
     var w = D(TODAY).getDay(), off = w === 0 ? -1 : 6 - w, sa = addDays(TODAY, off);
     return [sa, addDays(sa, 1)];
@@ -93,8 +109,9 @@
     $$(":scope > li.card", ul).forEach(function (li) {
       if (li.hidden) return;
       var s = li.getAttribute("data-start"), e = li.getAttribute("data-end"), key, label;
-      if (e < TODAY) { key = "vorbei"; label = "Schon vorbei"; }
-      else if (s < TODAY) { key = "laeuft"; label = "Läuft gerade"; }
+      var tt = BYID[li.getAttribute("data-id")];
+      if (e < TODAY || li.classList.contains("vorbei")) { key = "vorbei"; label = "Schon vorbei"; }
+      else if (s < TODAY || heuteBegonnen(tt)) { key = "laeuft"; label = "Läuft gerade"; }
       else { key = s; label = (s === TODAY ? "Heute · " : s === addDays(TODAY, 1) ? "Morgen · " : "") + lang(s); }
       if (key !== last) {
         var h = document.createElement("li"); h.className = "tagkopf"; h.innerHTML = "<h2>" + esc(label) + "</h2>";
@@ -106,14 +123,14 @@
   /* ---------- Status und Ausblenden ---------- */
   function applyStatus(rootEl) {
     $$("li.card[data-start]", rootEl).forEach(function (li) {
-      var st = status(li.getAttribute("data-start"), li.getAttribute("data-end"));
+      var tt = BYID[li.getAttribute("data-id")], st = status(li.getAttribute("data-start"), li.getAttribute("data-end"), tt);
       li.classList.toggle("vorbei", st === "vorbei");
       var b = $("[data-badge]", li);
       if (b) {
         var one = li.getAttribute("data-start") === li.getAttribute("data-end");
         if (st === "vorbei") { b.textContent = "vorbei"; b.className = "badge vorbeitag"; b.hidden = false; }
         else if (st === "laeuft" && !one) { b.textContent = "läuft gerade"; b.className = "badge laeuft"; b.hidden = false; }
-        else if (st === "laeuft" && one) { b.textContent = "heute"; b.className = "badge laeuft"; b.hidden = false; }
+        else if (st === "laeuft" && one) { b.textContent = heuteBegonnen(tt) ? "läuft gerade" : "heute"; b.className = "badge laeuft"; b.hidden = false; }
         else b.hidden = true;
       }
     });
@@ -152,7 +169,7 @@
 
   /* ---------- Zahlen ---------- */
   function counts(rootEl) {
-    var up = T.filter(function (t) { return t.e >= TODAY; });
+    var up = T.filter(function (t) { return t.e >= TODAY && !heuteVorbei(t); });
     $$("[data-count-st]", rootEl).forEach(function (el) {
       var n = up.filter(function (t) { return t.st.indexOf(el.getAttribute("data-count-st")) >= 0; }).length;
       el.textContent = "";
@@ -167,11 +184,15 @@
     $$("[data-feed]", rootEl).forEach(function (ul) {
       var kind = ul.getAttribute("data-feed"), limit = +ul.getAttribute("data-limit") || 6;
       var nurSt = (ul.getAttribute("data-st") || "").split(",").filter(Boolean);
-      var list = T.filter(function (t) { return kind === "laeuft" ? (t.s < TODAY && t.e >= TODAY) : (t.s >= TODAY); });
+      var list = T.filter(function (t) { return kind === "laeuft" ? ((t.s < TODAY && t.e >= TODAY) || (heuteBegonnen(t) && !heuteVorbei(t))) : (t.s >= TODAY && !heuteBegonnen(t)); });
       if (nurSt.length) list = list.filter(function (t) { return (t.st || []).some(function (x) { return nurSt.indexOf(x) >= 0; }); });
       var ohneSt = (ul.getAttribute("data-ohne-st") || "").split(",").filter(Boolean);
       if (ohneSt.length) list = list.filter(function (t) { return !(t.st || []).some(function (x) { return ohneSt.indexOf(x) >= 0; }); });
-      list = list.slice().sort(function (a, b) { return a.s.localeCompare(b.s) || a.t.localeCompare(b.t); }).slice(0, limit);
+      var zt = function (x) { return /^\d{1,2}:\d{2}$/.test(x.time || "") ? (x.time.length < 5 ? "0" + x.time : x.time) : "99"; };
+      list = list.slice().sort(function (a, b) {
+        if (kind === "laeuft") { var ha = a.s === TODAY ? 0 : 1, hb = b.s === TODAY ? 0 : 1; if (ha !== hb) return ha - hb; }   /* was heute gerade begonnen hat, zuerst */
+        return a.s.localeCompare(b.s) || zt(a).localeCompare(zt(b)) || a.t.localeCompare(b.t);
+      }).slice(0, limit);
       var w = window.innerWidth || 0, cols = w >= 900 ? 3 : (w >= 640 ? 2 : 1);   // keine einzelne Karte in der letzten Reihe
       if (cols > 1 && list.length > cols && list.length % cols) list = list.slice(0, list.length - list.length % cols);
       ul.innerHTML = list.map(cardHTML).join("");
@@ -253,7 +274,7 @@
       var words = norm(S.q).split(" ").filter(Boolean), rg = range(S.zeit), n = 0;
       $$("li.card", ul).forEach(function (li) {
         var s = li.getAttribute("data-start"), e = li.getAttribute("data-end"), ok = true;
-        if (e < TODAY && !S.vorbei) ok = false;
+        if ((e < TODAY || heuteVorbei(BYID[li.getAttribute("data-id")])) && !S.vorbei) ok = false;
         if (ok && S.st && li.getAttribute("data-st").split("|").indexOf(S.st) < 0) ok = false;
         if (ok && S.kat && li.getAttribute("data-kat") !== S.kat) ok = false;
         if (ok && rg && !(s <= rg[1] && e >= rg[0])) ok = false;
@@ -286,6 +307,8 @@
     var fest = alle.filter(function (s) { return s.hasAttribute("data-fest") && s.getAttribute("data-start") <= TODAY && s.getAttribute("data-end") >= TODAY; });
     var slides = alle.filter(function (s) { return !s.hasAttribute("data-fest"); });
     /* Termine mit echtem Foto (data-echt) kommen 2 Tage vorher fest in den Slider (B 13.12.), die übrigen Highlights 7 Tage vorher, zusammen höchstens 6 */
+    var slVorbei = function (s) { var a = $("h2 a", s), m = a && /termin\/([^\/]+)\//.exec(a.getAttribute("href") || ""); return !!(m && heuteVorbei(BYSLUG[m[1]])); };
+    slides = slides.filter(function (s) { return !slVorbei(s); });
     var end2 = addDays(TODAY, 2), nachStart = function (a, b) { return a.getAttribute("data-start").localeCompare(b.getAttribute("data-start")); };
     var echt = slides.filter(function (s) { return s.hasAttribute("data-echt") && s.getAttribute("data-end") >= TODAY && s.getAttribute("data-start") <= end2; }).sort(nachStart);
     var rest = slides.filter(function (s) { return !s.hasAttribute("data-echt") && s.getAttribute("data-end") >= TODAY && s.getAttribute("data-start") <= end7; }).sort(nachStart);
@@ -494,10 +517,10 @@
   function details(rootEl) {
     var h = $("[data-hero]", rootEl); if (!h) return;
     var t = BYSLUG[h.getAttribute("data-slug")]; if (!t) return;
-    var st = status(t.s, t.e), pill = $("[data-status]", rootEl), hint = $("[data-vorbei-hinweis]", rootEl);
+    var st = status(t.s, t.e, t), pill = $("[data-status]", rootEl), hint = $("[data-vorbei-hinweis]", rootEl);
     h.classList.toggle("vorbei", st === "vorbei");
     var bb = $("[data-bild]", rootEl); if (bb) bb.classList.toggle("vorbei", st === "vorbei");
-    if (pill) { pill.hidden = st === "kommt"; pill.textContent = st === "vorbei" ? "vorbei" : (t.s === t.e ? "heute" : "läuft gerade"); }
+    if (pill) { pill.hidden = st === "kommt"; pill.textContent = st === "vorbei" ? "vorbei" : (t.s === t.e && !heuteBegonnen(t) ? "heute" : "läuft gerade"); }
     if (hint) hint.hidden = st !== "vorbei";
     /* Deutlicher Hinweis direkt unter dem Kopf, wenn der Termin vorbei ist (B 23.12.) */
     var lst = $(".hero-leiste", rootEl), alt = $(".vorbei-banner", rootEl);
@@ -512,7 +535,7 @@
   /* ---------- Start ---------- */
   function init(rootEl, search) {
     rootEl = rootEl || document;
-    TODAY = today();
+    TODAY = today(); JETZT = berlinMin();
     if (search === undefined) search = window.__ML_SEARCH !== undefined ? window.__ML_SEARCH : location.search;
     feeds(rootEl); counts(rootEl); applyStatus(rootEl);
     slider(rootEl); linkliste(rootEl); filterbar(rootEl, search); merkliste(rootEl); strassensuche(rootEl); einreichen(rootEl, search); kontakt(rootEl); details(rootEl);
