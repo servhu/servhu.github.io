@@ -102,16 +102,36 @@
       '<button type="button" class="merk herz" data-merk="' + t.id + '" aria-pressed="false">' + ico("i-heart") + '<span class="sr">Merken</span></button></li>';
   }
 
-  /* Tagesueberschriften in Listen (Laeuft gerade, Heute, Morgen, je Tag, Vorbei) */
+  /* Reihenfolge in Listen (B 23.12.): erst was heute gerade begonnen hat, dann heute und morgen nach Uhrzeit,
+     dann Märkte/Ausstellungen, die schon länger laufen, dann die übrigen Tage, Vergangenes ganz unten */
+  function zeitKey(t) { return t && /^\d{1,2}:\d{2}$/.test(t.time || "") ? (t.time.length < 5 ? "0" + t.time : t.time) : "99"; }
+  function rang(li) {
+    var s = li.getAttribute("data-start"), e = li.getAttribute("data-end"), t = BYID[li.getAttribute("data-id")], z = zeitKey(t);
+    if (e < TODAY || li.classList.contains("vorbei")) return [9, "9" + e + z];
+    if (s === TODAY && heuteBegonnen(t)) return [0, "0" + z];
+    if (s === TODAY) return [1, "1" + z];
+    var morgen = addDays(TODAY, 1);
+    if (s === morgen) return [2, "2" + z];
+    if (s < TODAY) return [3, "3" + e];
+    return [4, "4" + s + z];
+  }
+  function sortier(ul) {
+    var karten = $$(":scope > li.card", ul), pos = {};
+    karten.forEach(function (li, i) { pos[li.getAttribute("data-id")] = i; li.__rang = rang(li); });
+    karten.sort(function (a, b) { return a.__rang[1].localeCompare(b.__rang[1]) || pos[a.getAttribute("data-id")] - pos[b.getAttribute("data-id")]; });
+    karten.forEach(function (li) { ul.appendChild(li); });
+  }
+  /* Tagesueberschriften in Listen (Läuft gerade, Heute, Morgen, Läuft noch länger, je Tag, Vorbei) */
   function gruppen(ul) {
     $$(":scope > li.tagkopf", ul).forEach(function (x) { x.remove(); });
+    sortier(ul);
     var last = "";
     $$(":scope > li.card", ul).forEach(function (li) {
       if (li.hidden) return;
-      var s = li.getAttribute("data-start"), e = li.getAttribute("data-end"), key, label;
-      var tt = BYID[li.getAttribute("data-id")];
-      if (e < TODAY || li.classList.contains("vorbei")) { key = "vorbei"; label = "Schon vorbei"; }
-      else if (s < TODAY || heuteBegonnen(tt)) { key = "laeuft"; label = "Läuft gerade"; }
+      var s = li.getAttribute("data-start"), r = li.__rang[0], key, label;
+      if (r === 9) { key = "vorbei"; label = "Schon vorbei"; }
+      else if (r === 0) { key = "jetzt"; label = "Läuft gerade"; }
+      else if (r === 3) { key = "laenger"; label = "Läuft noch länger"; }
       else { key = s; label = (s === TODAY ? "Heute · " : s === addDays(TODAY, 1) ? "Morgen · " : "") + lang(s); }
       if (key !== last) {
         var h = document.createElement("li"); h.className = "tagkopf"; h.innerHTML = "<h2>" + esc(label) + "</h2>";
@@ -145,7 +165,7 @@
       var show = ul.hasAttribute("data-show-past"), limit = +ul.getAttribute("data-limit") || 0, n = 0, hiddenPast = 0;
       var karten = $$(":scope > li.card", ul), kommend = karten.filter(function (li) { return !li.classList.contains("vorbei"); }).length;
       var nurVorbei = !kommend && !limit;   /* keine kommenden Termine: die vergangenen bleiben grau sichtbar */
-      karten.forEach(function (li) { if (li.classList.contains("vorbei")) ul.appendChild(li); });
+      sortier(ul); karten = $$(":scope > li.card", ul);
       $$(":scope > li.card", ul).forEach(function (li) {
         var past = li.classList.contains("vorbei");
         if (past && !show && !nurVorbei) { li.hidden = true; hiddenPast++; return; }
