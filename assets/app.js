@@ -22,11 +22,14 @@
   function D(s) { var p = s.slice(0, 10).split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); }
   function iso(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
   function addDays(s, n) { var d = D(s); d.setDate(d.getDate() + n); return iso(d); }
+  /* Uhrzeit vom Server (B 23.12.: „nach Uhrzeit auf dem Server“): Abstand Geräteuhr zur Serveruhr in ms, fällt die Abfrage aus, bleibt die Geräteuhr */
+  var OFFSET = 0;
+  function jetztDate() { return new Date(Date.now() + OFFSET); }
   function berlinToday() {
     try {
-      var p = {}; new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Berlin", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+      var p = {}; new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Berlin", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(jetztDate()).forEach(function (x) { p[x.type] = x.value; });
       return p.year + "-" + p.month + "-" + p.day;
-    } catch (e) { return iso(new Date()); }
+    } catch (e) { return iso(jetztDate()); }
   }
   var mem = { merk: [], stand: "" };
   function lsGet(k, d) { try { var v = window.localStorage.getItem(k); return v === null ? d : v; } catch (e) { return mem[k.replace("ml_", "")] !== undefined ? mem[k.replace("ml_", "")] : d; } }
@@ -35,8 +38,8 @@
   var TODAY = today();
   /* Uhrzeit (B 23.12.): Termine von heute gelten ab ihrem Ende als vorbei, ohne Endzeit 2 Stunden nach Beginn. Was begonnen hat, steht nicht mehr bei „Als Nächstes“. */
   function berlinMin() {
-    try { var p = {}; new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Berlin", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; }); return (+p.hour % 24) * 60 + (+p.minute); }
-    catch (e) { var d = new Date(); return d.getHours() * 60 + d.getMinutes(); }
+    try { var p = {}; new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Berlin", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(jetztDate()).forEach(function (x) { p[x.type] = x.value; }); return (+p.hour % 24) * 60 + (+p.minute); }
+    catch (e) { var d = jetztDate(); return d.getHours() * 60 + d.getMinutes(); }
   }
   var JETZT = berlinMin();
   function minOf(h, m) { return (+h) * 60 + (+(m || 0)); }
@@ -402,7 +405,7 @@
   function linkliste(rootEl) {
     var ul = $("[data-linkliste]", rootEl); if (!ul) return;
     var alt = $("[data-linkliste-alt]", rootEl), altSec = $("[data-lk-alt]", rootEl), sec = $("[data-lk-sec]", rootEl);
-    var d = new Date(), jetzt = TODAY + "T" + ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2);
+    var d = new Date(), hm = berlinMin(), jetzt = TODAY + "T" + ("0" + Math.floor(hm / 60)).slice(-2) + ":" + ("0" + hm % 60).slice(-2), _alt = TODAY + "T" + ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2);
     var li = $$("li", ul), bio = [], weiter = [], vorbei = [];
     li.forEach(function (x) {
       var seit = x.getAttribute("data-seit") || "", bis = x.getAttribute("data-bis") || "";
@@ -595,5 +598,18 @@
     });
   }
   window.MeinLev = { init: init, cardHTML: cardHTML };
-  if (!PREVIEW) { if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { init(document); }); else init(document); }
+  function mitServerzeit(weiter) {
+    var fertig = false, los = function () { if (!fertig) { fertig = true; weiter(); } };
+    try { var c = JSON.parse(window.sessionStorage.getItem("ml_zeit") || "null"); if (c && typeof c.off === "number" && Date.now() - c.am < 600000) { OFFSET = c.off; return los(); } } catch (e) { }
+    if (!window.fetch) return los();
+    setTimeout(los, 1200);
+    var t0 = Date.now();
+    fetch(A("assets/app.js") + "?zeit=" + t0, { method: "HEAD", cache: "no-store" }).then(function (r) {
+      var d = Date.parse(r.headers.get("Date") || ""), t1 = Date.now();
+      if (!isNaN(d) && !fertig) { OFFSET = d + 500 - (t0 + t1) / 2; try { window.sessionStorage.setItem("ml_zeit", JSON.stringify({ off: OFFSET, am: Date.now() })); } catch (e) { } }
+      los();
+    }).catch(los);
+  }
+  function start() { mitServerzeit(function () { init(document); }); }
+  if (!PREVIEW) { if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start(); }
 })();
