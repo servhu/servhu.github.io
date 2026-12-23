@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-81@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270314T160000
+SUMMARY:Offenes Atelier: Raum für Kreativität
+LOCATION:Museum Morsbroich\, Gustav-Heinemann-Straße 80
+DESCRIPTION:Sonntag\, 14.03.2027\, 16 bis 18 Uhr\nMehr Infos: https://meinlev.de/termin/offenes-atelier-raum-fuer-kreativitaet-2027-03-14/
+URL:https://meinlev.de/termin/offenes-atelier-raum-fuer-kreativitaet-2027-03-14/
+END:VEVENT
+END:VCALENDAR

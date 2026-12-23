@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-18@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270408T200000
+SUMMARY:Robert Kreis: Ein Abend mit Robert Kreis
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Donnerstag\, 08.04.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/robert-kreis-ein-abend-mit-robert-kreis-2027-04-08/
+URL:https://meinlev.de/termin/robert-kreis-ein-abend-mit-robert-kreis-2027-04-08/
+END:VEVENT
+END:VCALENDAR

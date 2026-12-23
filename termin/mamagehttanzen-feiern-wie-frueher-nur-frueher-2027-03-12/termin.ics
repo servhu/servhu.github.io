@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-08@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270312T200000
+SUMMARY:MAMAGEHTTANZEN: Feiern wie früher\, nur früher
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 12.03.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/mamagehttanzen-feiern-wie-frueher-nur-frueher-2027-03-12/
+URL:https://meinlev.de/termin/mamagehttanzen-feiern-wie-frueher-nur-frueher-2027-03-12/
+END:VEVENT
+END:VCALENDAR

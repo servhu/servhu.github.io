@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-53@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270311T193000
+SUMMARY:Koresh Dance Company (USA)
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Donnerstag\, 11.03.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/koresh-dance-company-usa-2027-03-11/
+URL:https://meinlev.de/termin/koresh-dance-company-usa-2027-03-11/
+END:VEVENT
+END:VCALENDAR

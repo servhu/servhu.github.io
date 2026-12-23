@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-75@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270322T090000
+SUMMARY:Osterferien im NaturGut: Luftschlösser und Traumhäuser (6 bis 10 Jahre)
+LOCATION:NaturGut Ophoven\, Stauffenbergstraße 17
+DESCRIPTION:Montag\, 22.03.2027 bis Donnerstag\, 25.03.2027\, jeweils 9 bis 14:30 Uhr\nMehr Infos: https://meinlev.de/termin/osterferien-im-naturgut-luftschloesser-und-traumhaeuser-6-bi-2027-03-22/
+URL:https://meinlev.de/termin/osterferien-im-naturgut-luftschloesser-und-traumhaeuser-6-bi-2027-03-22/
+END:VEVENT
+END:VCALENDAR

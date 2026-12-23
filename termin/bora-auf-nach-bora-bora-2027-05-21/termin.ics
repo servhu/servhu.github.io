@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-46@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270521T200000
+SUMMARY:Bora: Auf nach Bora Bora
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 21.05.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/bora-auf-nach-bora-bora-2027-05-21/
+URL:https://meinlev.de/termin/bora-auf-nach-bora-bora-2027-05-21/
+END:VEVENT
+END:VCALENDAR

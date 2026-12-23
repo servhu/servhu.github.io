@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-30@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270424T200000
+SUMMARY:Stadtaffen: Hommage an Peter Fox und Seeed
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 24.04.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/stadtaffen-hommage-an-peter-fox-und-seeed-2027-04-24/
+URL:https://meinlev.de/termin/stadtaffen-hommage-an-peter-fox-und-seeed-2027-04-24/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-36@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270501T200000
+SUMMARY:Lars Reichow: Boomerland
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 01.05.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/lars-reichow-boomerland-2027-05-01/
+URL:https://meinlev.de/termin/lars-reichow-boomerland-2027-05-01/
+END:VEVENT
+END:VCALENDAR

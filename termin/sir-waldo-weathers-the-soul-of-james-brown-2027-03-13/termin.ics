@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-09@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270313T200000
+SUMMARY:Sir Waldo Weathers: The Soul of James Brown
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 13.03.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/sir-waldo-weathers-the-soul-of-james-brown-2027-03-13/
+URL:https://meinlev.de/termin/sir-waldo-weathers-the-soul-of-james-brown-2027-03-13/
+END:VEVENT
+END:VCALENDAR

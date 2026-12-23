@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-72@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270314T150000
+SUMMARY:Kräutertreff: Rund um den Bärlauch
+LOCATION:NaturGut Ophoven\, Talstraße 62
+DESCRIPTION:Sonntag\, 14.03.2027\, 15 bis 17 Uhr\nMehr Infos: https://meinlev.de/termin/kraeutertreff-rund-um-den-baerlauch-2027-03-14/
+URL:https://meinlev.de/termin/kraeutertreff-rund-um-den-baerlauch-2027-03-14/
+END:VEVENT
+END:VCALENDAR

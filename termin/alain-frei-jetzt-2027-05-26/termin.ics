@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-49@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270526T200000
+SUMMARY:Alain Frei: Jetzt
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Mittwoch\, 26.05.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/alain-frei-jetzt-2027-05-26/
+URL:https://meinlev.de/termin/alain-frei-jetzt-2027-05-26/
+END:VEVENT
+END:VCALENDAR

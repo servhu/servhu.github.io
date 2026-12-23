@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-39@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270507T200000
+SUMMARY:Thomas Philipzen: Hirn in Teilzeit
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 07.05.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/thomas-philipzen-hirn-in-teilzeit-2027-05-07/
+URL:https://meinlev.de/termin/thomas-philipzen-hirn-in-teilzeit-2027-05-07/
+END:VEVENT
+END:VCALENDAR

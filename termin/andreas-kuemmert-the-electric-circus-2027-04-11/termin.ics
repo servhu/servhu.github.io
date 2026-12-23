@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-21@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270411T200000
+SUMMARY:Andreas Kümmert & The Electric Circus
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Sonntag\, 11.04.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/andreas-kuemmert-the-electric-circus-2027-04-11/
+URL:https://meinlev.de/termin/andreas-kuemmert-the-electric-circus-2027-04-11/
+END:VEVENT
+END:VCALENDAR

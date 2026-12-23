@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-80@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270313T190000
+SUMMARY:Eine Nacht im Museum: Gute-Nacht-Führung
+LOCATION:Museum Morsbroich\, Gustav-Heinemann-Straße 80
+DESCRIPTION:Samstag\, 13.03.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/eine-nacht-im-museum-gute-nacht-fuehrung-2027-03-13/
+URL:https://meinlev.de/termin/eine-nacht-im-museum-gute-nacht-fuehrung-2027-03-13/
+END:VEVENT
+END:VCALENDAR

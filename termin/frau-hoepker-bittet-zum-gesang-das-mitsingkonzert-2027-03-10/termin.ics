@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-06@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270310T193000
+SUMMARY:Frau Höpker bittet zum Gesang: Das Mitsingkonzert
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Mittwoch\, 10.03.2027\, 19:30 Uhr (Einlass 18:30 Uhr)\nMehr Infos: https://meinlev.de/termin/frau-hoepker-bittet-zum-gesang-das-mitsingkonzert-2027-03-10/
+URL:https://meinlev.de/termin/frau-hoepker-bittet-zum-gesang-das-mitsingkonzert-2027-03-10/
+END:VEVENT
+END:VCALENDAR

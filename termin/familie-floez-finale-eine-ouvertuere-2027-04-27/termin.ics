@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-59@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270427T193000
+SUMMARY:Familie Flöz: Finale (eine Ouvertüre)
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Dienstag\, 27.04.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/familie-floez-finale-eine-ouvertuere-2027-04-27/
+URL:https://meinlev.de/termin/familie-floez-finale-eine-ouvertuere-2027-04-27/
+END:VEVENT
+END:VCALENDAR

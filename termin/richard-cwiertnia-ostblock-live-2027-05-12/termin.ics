@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-42@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270512T200000
+SUMMARY:Richard Cwiertnia: Ostblock Live
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Mittwoch\, 12.05.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/richard-cwiertnia-ostblock-live-2027-05-12/
+URL:https://meinlev.de/termin/richard-cwiertnia-ostblock-live-2027-05-12/
+END:VEVENT
+END:VCALENDAR

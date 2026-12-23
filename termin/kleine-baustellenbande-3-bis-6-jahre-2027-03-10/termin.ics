@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-68@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270310T153000
+SUMMARY:Kleine Baustellenbande (3 bis 6 Jahre)
+LOCATION:NaturGut Ophoven\, Stauffenbergstraße 17
+DESCRIPTION:Mittwoch\, 10.03.2027\, 15:30 bis 17 Uhr\nMehr Infos: https://meinlev.de/termin/kleine-baustellenbande-3-bis-6-jahre-2027-03-10/
+URL:https://meinlev.de/termin/kleine-baustellenbande-3-bis-6-jahre-2027-03-10/
+END:VEVENT
+END:VCALENDAR

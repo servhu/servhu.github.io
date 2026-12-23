@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-57@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270414T193000
+SUMMARY:Ceramic Circus: Zeitgenössischer Zirkus
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Mittwoch\, 14.04.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/ceramic-circus-zeitgenoessischer-zirkus-2027-04-14/
+URL:https://meinlev.de/termin/ceramic-circus-zeitgenoessischer-zirkus-2027-04-14/
+END:VEVENT
+END:VCALENDAR

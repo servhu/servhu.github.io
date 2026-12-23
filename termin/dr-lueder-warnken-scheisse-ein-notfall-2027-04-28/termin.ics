@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-33@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270428T200000
+SUMMARY:Dr. Lüder Warnken: Scheiße\, ein Notfall!
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Mittwoch\, 28.04.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/dr-lueder-warnken-scheisse-ein-notfall-2027-04-28/
+URL:https://meinlev.de/termin/dr-lueder-warnken-scheisse-ein-notfall-2027-04-28/
+END:VEVENT
+END:VCALENDAR

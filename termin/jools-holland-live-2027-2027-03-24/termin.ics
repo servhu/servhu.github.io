@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-15@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270324T200000
+SUMMARY:Jools Holland: Live 2027
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Mittwoch\, 24.03.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/jools-holland-live-2027-2027-03-24/
+URL:https://meinlev.de/termin/jools-holland-live-2027-2027-03-24/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-52-1-1@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270306T160000
+SUMMARY:Das einzigartige Gemälde: Familientheater
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Samstag\, 06.03.2027\, 16 Uhr (Premiere) und Sonntag\, 07.03.2027\, 11 Uhr\nMehr Infos: https://meinlev.de/termin/das-einzigartige-gemaelde-familientheater-2027-03-06/
+URL:https://meinlev.de/termin/das-einzigartige-gemaelde-familientheater-2027-03-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-52-2-1@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270307T110000
+SUMMARY:Das einzigartige Gemälde: Familientheater
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Samstag\, 06.03.2027\, 16 Uhr (Premiere) und Sonntag\, 07.03.2027\, 11 Uhr\nMehr Infos: https://meinlev.de/termin/das-einzigartige-gemaelde-familientheater-2027-03-06/
+URL:https://meinlev.de/termin/das-einzigartige-gemaelde-familientheater-2027-03-06/
+END:VEVENT
+END:VCALENDAR

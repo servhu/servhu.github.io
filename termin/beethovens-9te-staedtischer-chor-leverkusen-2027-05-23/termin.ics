@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-63@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270523T180000
+SUMMARY:Beethovens 9te: Städtischer Chor Leverkusen
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Sonntag\, 23.05.2027\, 18 Uhr\nMehr Infos: https://meinlev.de/termin/beethovens-9te-staedtischer-chor-leverkusen-2027-05-23/
+URL:https://meinlev.de/termin/beethovens-9te-staedtischer-chor-leverkusen-2027-05-23/
+END:VEVENT
+END:VCALENDAR

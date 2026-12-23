@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-34@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270429T200000
+SUMMARY:Benni Stark: Schon lustig\, wenn's witzig ist!
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Donnerstag\, 29.04.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/benni-stark-schon-lustig-wenn-s-witzig-ist-2027-04-29/
+URL:https://meinlev.de/termin/benni-stark-schon-lustig-wenn-s-witzig-ist-2027-04-29/
+END:VEVENT
+END:VCALENDAR

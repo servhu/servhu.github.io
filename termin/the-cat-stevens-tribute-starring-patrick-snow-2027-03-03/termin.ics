@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-03@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270303T200000
+SUMMARY:The Cat Stevens Tribute: Starring Patrick Snow
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Mittwoch\, 03.03.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/the-cat-stevens-tribute-starring-patrick-snow-2027-03-03/
+URL:https://meinlev.de/termin/the-cat-stevens-tribute-starring-patrick-snow-2027-03-03/
+END:VEVENT
+END:VCALENDAR

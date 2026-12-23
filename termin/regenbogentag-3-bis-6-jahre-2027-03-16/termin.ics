@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-73@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270316T153000
+SUMMARY:Regenbogentag (3 bis 6 Jahre)
+LOCATION:NaturGut Ophoven\, Talstraße 62
+DESCRIPTION:Dienstag\, 16.03.2027\, 15:30 bis 17 Uhr\nMehr Infos: https://meinlev.de/termin/regenbogentag-3-bis-6-jahre-2027-03-16/
+URL:https://meinlev.de/termin/regenbogentag-3-bis-6-jahre-2027-03-16/
+END:VEVENT
+END:VCALENDAR

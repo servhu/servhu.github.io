@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-20@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270410T200000
+SUMMARY:Dennis aus Hürth: Der Wille war da\, nur ich nicht!
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 10.04.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/dennis-aus-huerth-der-wille-war-da-nur-ich-nicht-2027-04-10/
+URL:https://meinlev.de/termin/dennis-aus-huerth-der-wille-war-da-nur-ich-nicht-2027-04-10/
+END:VEVENT
+END:VCALENDAR

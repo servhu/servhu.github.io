@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-87@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270424T200000
+SUMMARY:Filmmusik Chor: Apokalypse wow!
+LOCATION:Industriemuseum Freudenthaler Sensenhammer\, Freudenthal 68
+DESCRIPTION:Samstag\, 24.04.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/filmmusik-chor-apokalypse-wow-2027-04-24/
+URL:https://meinlev.de/termin/filmmusik-chor-apokalypse-wow-2027-04-24/
+END:VEVENT
+END:VCALENDAR

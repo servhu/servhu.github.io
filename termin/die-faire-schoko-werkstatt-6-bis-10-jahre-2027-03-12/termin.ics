@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-69@meinlev.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270312T160000
+SUMMARY:Die faire Schoko-Werkstatt (6 bis 10 Jahre)
+LOCATION:NaturGut Ophoven\, Stauffenbergstraße 17
+DESCRIPTION:Freitag\, 12.03.2027\, 16 bis 18 Uhr\nMehr Infos: https://meinlev.de/termin/die-faire-schoko-werkstatt-6-bis-10-jahre-2027-03-12/
+URL:https://meinlev.de/termin/die-faire-schoko-werkstatt-6-bis-10-jahre-2027-03-12/
+END:VEVENT
+END:VCALENDAR
