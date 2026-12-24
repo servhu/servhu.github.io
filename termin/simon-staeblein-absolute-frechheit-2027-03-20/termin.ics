@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:fr-89@meinlev.de
+DTSTAMP:20261224T080000Z
+DTSTART:20270320T200000
+SUMMARY:Simon Stäblein: Absolute Frechheit
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Samstag\, 20.03.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/simon-staeblein-absolute-frechheit-2027-03-20/
+URL:https://meinlev.de/termin/simon-staeblein-absolute-frechheit-2027-03-20/
+END:VEVENT
+END:VCALENDAR
