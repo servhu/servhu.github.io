@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:hf-03@meinlev.de
+DTSTAMP:20261224T080000Z
+DTSTART:20261225T150000
+SUMMARY:Digitale Weihnachtsfeier per Zoom für die Generation 65plus
+LOCATION:Online per Zoom
+DESCRIPTION:Freitag\, 25.12.2026\, 15 Uhr\nMehr Infos: https://meinlev.de/termin/digitale-weihnachtsfeier-per-zoom-fuer-die-generation-65plus-2026-12-25/
+URL:https://meinlev.de/termin/digitale-weihnachtsfeier-per-zoom-fuer-die-generation-65plus-2026-12-25/
+END:VEVENT
+END:VCALENDAR
