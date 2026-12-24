@@ -18,7 +18,7 @@ function render(){
   [].forEach.call(ol.querySelectorAll('.wn-stgruppe'),function(h){h.remove()});
   var sicht=0,letzte='';
   z.forEach(function(r){
-   var ok=(!f.st||r.dataset.st===f.st)&&(!f.tag||r.dataset.d===f.tag)&&(!f.fam||r.hasAttribute('data-fam'));
+   var ok=(!f.st||r.dataset.st===f.st)&&(!f.tag||r.dataset.d===f.tag||(f.tag.length===7&&r.dataset.d.indexOf(f.tag)===0&&r.dataset.d.slice(8)!=='01'))&&(!f.fam||r.hasAttribute('data-fam'));
    r.hidden=!ok;
    if(ok&&f.sort==='st'&&!f.st&&r.dataset.st!==letzte){var h=document.createElement('li');h.className='wn-stgruppe';h.textContent=r.dataset.st;ol.appendChild(h);letzte=r.dataset.st}
    ol.appendChild(r);if(ok){sicht++;if(fotos.length&&sicht%7===0){var li=document.createElement('li');li.className='wn-foto';li.setAttribute('aria-hidden','true');var fg=document.createElement('figure');fg.className='wn-bild';var im=document.createElement('img');im.src='bilder/wn-'+fotos[fi%fotos.length]+'.jpg';im.alt='';im.loading='lazy';im.width=1200;im.height=720;var fc=document.createElement('figcaption');fc.textContent='Symbolbild';fg.appendChild(im);fg.appendChild(fc);li.appendChild(fg);ol.appendChild(li);fi++}}
