@@ -9,6 +9,7 @@ RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
 <IfModule mod_alias.c>
   RedirectMatch 301 ^/(?:portal/)?termin/christkindchenmarkt-wiesdorf-2026-11-19/?$ /termin/49-christkindchenmarkt-leverkusen-2026-11-19/
   RedirectMatch 301 ^/(?:portal/)?termin/open-air-gottesdienst-an-der-christuskirche-2026-12-26/?$ /termin/open-air-gottesdienst-zum-2-weihnachtstag-2026-12-26/
+  RedirectMatch 301 ^/(?:portal/)?termin/das-einzigartige-gemaelde-familientheater-2027-03-06/?$ /termin/das-einzigartige-gemaelde-ballett-am-schloss-benrath-2027-03-06/
   RedirectMatch 301 ^/portal(?:/(.*))?$ /$1
 </IfModule>
 
