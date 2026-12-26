@@ -329,13 +329,13 @@
     /* Sonderseiten (data-fest, z. B. Weihnachten) stehen in ihrem Zeitraum immer als erste Folie fest im Slider (B 23.12.) */
     var fest = alle.filter(function (s) { return s.hasAttribute("data-fest") && s.getAttribute("data-start") <= TODAY && s.getAttribute("data-end") >= TODAY; });
     var slides = alle.filter(function (s) { return !s.hasAttribute("data-fest"); });
-    /* Termine mit echtem Foto (data-echt) kommen 2 Tage vorher fest in den Slider (B 13.12.), die übrigen Highlights 7 Tage vorher, zusammen höchstens 6 */
+    /* Termine mit echtem Foto (data-echt) kommen 2 Tage vorher fest in den Slider (B 13.12.), die übrigen Highlights 7 Tage vorher, zusammen höchstens 10; data-vorab = früher zeigen (B 26.12.) */
     var slVorbei = function (s) { var a = $("h2 a", s), m = a && /termin\/([^\/]+)\//.exec(a.getAttribute("href") || ""); return !!(m && heuteVorbei(BYSLUG[m[1]])); };
     slides = slides.filter(function (s) { return !slVorbei(s); });
     var end2 = addDays(TODAY, 2), nachStart = function (a, b) { return a.getAttribute("data-start").localeCompare(b.getAttribute("data-start")); };
-    var echt = slides.filter(function (s) { return s.hasAttribute("data-echt") && s.getAttribute("data-end") >= TODAY && s.getAttribute("data-start") <= end2; }).sort(nachStart);
+    var echt = slides.filter(function (s) { return s.hasAttribute("data-echt") && s.getAttribute("data-end") >= TODAY && (s.getAttribute("data-start") <= end2 || (s.getAttribute("data-vorab") || "9") <= TODAY); }).sort(nachStart);
     var rest = slides.filter(function (s) { return !s.hasAttribute("data-echt") && s.getAttribute("data-end") >= TODAY && s.getAttribute("data-start") <= end7; }).sort(nachStart);
-    var frei = 6 - fest.length, pick = echt.slice(0, frei); pick = pick.concat(rest.slice(0, frei - pick.length));
+    var frei = 10 - fest.length, pick = echt.slice(0, frei); pick = pick.concat(rest.slice(0, frei - pick.length));
     if (!pick.length) pick = slides.filter(function (s) { return s.getAttribute("data-end") >= TODAY; }).sort(nachStart).slice(0, 4);
     pick.sort(nachStart);
     if (pick.length > 1) { /* bei jedem Aufruf mit einer anderen Folie beginnen, Reihenfolge bleibt im Kreis */
