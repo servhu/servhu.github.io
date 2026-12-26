@@ -3,6 +3,7 @@
 // Schickt die Angaben per Mail an mail@meinlev.de. Speichert nichts auf dem Server (ausser einem kurzen Zaehler gegen Missbrauch, ohne Inhalte). Kein Versand an Dritte.
 // Bild (optional): nur JPG/PNG bis 10 MB, wird mit GD neu gerechnet (entfernt Schadcode-Reste und Metadaten) und NUR als Mail-Anhang verschickt. Die PHP-Temp-Datei wird sofort geloescht.
 declare(strict_types=1);
+date_default_timezone_set('Europe/Berlin');   // „Eingegangen“ in deutscher Zeit (vorher UTC)
 header('Content-Type: application/json; charset=utf-8');
 header('X-Robots-Tag: noindex');
 header('Cache-Control: no-store');
