@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-22@meinlev.de
+DTSTAMP:20261226T080000Z
+DTSTART:20261231T210000
+SUMMARY:Silvester Party im Shadow
+LOCATION:Shadow Leverkusen\, Friedrich-Ebert-Platz 5
+DESCRIPTION:Donnerstag\, 31.12.2026\, ab 21 Uhr\nMehr Infos: https://meinlev.de/termin/silvester-party-im-shadow-2026-12-31/
+URL:https://meinlev.de/termin/silvester-party-im-shadow-2026-12-31/
+END:VEVENT
+END:VCALENDAR

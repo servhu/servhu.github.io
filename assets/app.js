@@ -354,7 +354,10 @@
       s.hidden = false; s.setAttribute("aria-label", (i + 1) + " von " + pick.length);
       track.appendChild(s);
       var a = s.getAttribute("data-start"), b = s.getAttribute("data-end"), ey = $("[data-eyebrow]", s);
-      if (ey) ey.textContent = a <= TODAY ? "Läuft gerade" : lang(a);
+      /* data-zu = Ruhetage (z. B. Weihnachtsmärkte 24.–26.12.): dann nicht „Läuft gerade“, sondern „Wieder offen ab …“ (B 26.12.) */
+      var zu = (s.getAttribute("data-zu") || "").split(",").filter(Boolean), wo = "";
+      if (a <= TODAY && zu.indexOf(TODAY) >= 0) { var dd = D(TODAY); for (var k = 0; k < 14; k++) { dd.setDate(dd.getDate() + 1); var ks = dd.getFullYear() + "-" + ("0" + (dd.getMonth() + 1)).slice(-2) + "-" + ("0" + dd.getDate()).slice(-2); if (ks > b) break; if (zu.indexOf(ks) < 0) { wo = "Wieder offen ab " + lang(ks); break; } } }
+      if (ey) ey.textContent = wo || (a <= TODAY ? "Läuft gerade" : lang(a));
     });
     var cur = 0, timer = null, DAUER = 6000, klon = null;
     if (pick.length > 1) { klon = pick[0].cloneNode(true); klon.classList.add("klon"); klon.setAttribute("aria-hidden", "true"); klon.removeAttribute("id"); $$("a,button", klon).forEach(function (x) { x.setAttribute("tabindex", "-1"); }); track.appendChild(klon); }
