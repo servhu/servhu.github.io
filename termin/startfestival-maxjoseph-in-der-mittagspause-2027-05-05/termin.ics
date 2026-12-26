@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-32@meinlev.de
+DTSTAMP:20261226T080000Z
+DTSTART:20270505T123000
+SUMMARY:stARTfestival: Maxjoseph in der Mittagspause
+LOCATION:Baykomm
+DESCRIPTION:Mittwoch\, 05.05.2027\, 12:30 Uhr\nMehr Infos: https://meinlev.de/termin/startfestival-maxjoseph-in-der-mittagspause-2027-05-05/
+URL:https://meinlev.de/termin/startfestival-maxjoseph-in-der-mittagspause-2027-05-05/
+END:VEVENT
+END:VCALENDAR

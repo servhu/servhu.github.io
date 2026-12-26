@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-27@meinlev.de
+DTSTAMP:20261226T080000Z
+DTSTART:20270413T190000
+SUMMARY:stARTfestival: SANSARA choir – Auf den Spuren der Weißen Rose
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Dienstag\, 13.04.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/startfestival-sansara-choir-auf-den-spuren-der-weissen-rose-2027-04-13/
+URL:https://meinlev.de/termin/startfestival-sansara-choir-auf-den-spuren-der-weissen-rose-2027-04-13/
+END:VEVENT
+END:VCALENDAR

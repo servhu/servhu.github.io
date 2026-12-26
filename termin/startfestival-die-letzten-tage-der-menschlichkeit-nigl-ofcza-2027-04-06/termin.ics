@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-26@meinlev.de
+DTSTAMP:20261226T080000Z
+DTSTART:20270406T190000
+SUMMARY:stARTfestival: Die letzten Tage der Menschlichkeit? Nigl\, Ofczarek\, Hinterhäuser
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Dienstag\, 06.04.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/startfestival-die-letzten-tage-der-menschlichkeit-nigl-ofcza-2027-04-06/
+URL:https://meinlev.de/termin/startfestival-die-letzten-tage-der-menschlichkeit-nigl-ofcza-2027-04-06/
+END:VEVENT
+END:VCALENDAR

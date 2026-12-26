@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-36@meinlev.de
+DTSTAMP:20261226T080000Z
+DTSTART:20270603T190000
+SUMMARY:stARTfestival: Silvia Gribaudi – AMAZZONI
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Donnerstag\, 03.06.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/startfestival-silvia-gribaudi-amazzoni-2027-06-03/
+URL:https://meinlev.de/termin/startfestival-silvia-gribaudi-amazzoni-2027-06-03/
+END:VEVENT
+END:VCALENDAR

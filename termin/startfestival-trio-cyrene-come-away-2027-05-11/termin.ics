@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-33@meinlev.de
+DTSTAMP:20261226T080000Z
+DTSTART:20270511T190000
+SUMMARY:stARTfestival: Trio Cyrene – Come away
+LOCATION:Ev. Kirche Bergisch Neukirchen\, Burscheider Straße 71
+DESCRIPTION:Dienstag\, 11.05.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/startfestival-trio-cyrene-come-away-2027-05-11/
+URL:https://meinlev.de/termin/startfestival-trio-cyrene-come-away-2027-05-11/
+END:VEVENT
+END:VCALENDAR

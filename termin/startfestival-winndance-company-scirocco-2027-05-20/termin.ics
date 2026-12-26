@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-34@meinlev.de
+DTSTAMP:20261226T080000Z
+DTSTART:20270520T190000
+SUMMARY:stARTfestival: WINNDance Company – Scirocco
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Donnerstag\, 20.05.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/startfestival-winndance-company-scirocco-2027-05-20/
+URL:https://meinlev.de/termin/startfestival-winndance-company-scirocco-2027-05-20/
+END:VEVENT
+END:VCALENDAR
