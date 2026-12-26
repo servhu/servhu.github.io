@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-19@meinlev.de
+DTSTAMP:20261226T080000Z
+DTSTART:20270115T200000
+SUMMARY:Die Schule der Diktatoren (Die Laiens)
+LOCATION:matchboxtheater\, Hitdorfer Straße 169
+DESCRIPTION:Freitag\, 15.01.2027\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/die-schule-der-diktatoren-die-laiens-2027-01-15/
+URL:https://meinlev.de/termin/die-schule-der-diktatoren-die-laiens-2027-01-15/
+END:VEVENT
+END:VCALENDAR
