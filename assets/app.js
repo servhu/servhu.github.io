@@ -52,6 +52,10 @@
   }
   function heuteVorbei(t) { if (!t || t.s !== TODAY) return false; var z = zeiten(t); return !!z && JETZT >= z[1]; }
   function heuteBegonnen(t) { if (!t || t.s !== TODAY) return false; var z = zeiten(t); return !!z && JETZT >= z[0]; }
+  /* Ruhetage mehrtägiger Termine (B 26.12.: an Ruhetagen nie „läuft gerade“) */
+  var RUHE = { "lev-11": ["2026-12-24", "2026-12-25", "2026-12-26"], "op-04": ["2026-12-24", "2026-12-25", "2026-12-26"] };
+  function ruht(t) { return !!(t && RUHE[t.id] && RUHE[t.id].indexOf(TODAY) >= 0); }
+  function wiederAb(t) { var r = RUHE[t.id] || [], d = TODAY; for (var k = 0; k < 14; k++) { d = addDays(d, 1); if (d > t.e) return ""; if (r.indexOf(d) < 0) return lang(d); } return ""; }
   function status(s, e, t) { return (e < TODAY || heuteVorbei(t)) ? "vorbei" : (s <= TODAY ? "laeuft" : "kommt"); }
   function weekend() {
     var w = D(TODAY).getDay(), off = w === 0 ? -1 : 6 - w, sa = addDays(TODAY, off);
@@ -152,6 +156,7 @@
       if (b) {
         var one = li.getAttribute("data-start") === li.getAttribute("data-end");
         if (st === "vorbei") { b.textContent = "vorbei"; b.className = "badge vorbeitag"; b.hidden = false; }
+        else if (st === "laeuft" && ruht(tt)) { b.textContent = "Ruhetag"; b.className = "badge"; b.hidden = false; }
         else if (st === "laeuft" && !one) { b.textContent = "läuft gerade"; b.className = "badge laeuft"; b.hidden = false; }
         else if (st === "laeuft" && one) { b.textContent = heuteBegonnen(tt) ? "läuft gerade" : "heute"; b.className = "badge laeuft"; b.hidden = false; }
         else b.hidden = true;
@@ -207,7 +212,7 @@
     $$("[data-feed]", rootEl).forEach(function (ul) {
       var kind = ul.getAttribute("data-feed"), limit = +ul.getAttribute("data-limit") || 6;
       var nurSt = (ul.getAttribute("data-st") || "").split(",").filter(Boolean);
-      var list = T.filter(function (t) { return kind === "laeuft" ? ((t.s < TODAY && t.e >= TODAY) || (heuteBegonnen(t) && !heuteVorbei(t))) : (t.s >= TODAY && !heuteBegonnen(t)); });
+      var list = T.filter(function (t) { return kind === "laeuft" ? (!ruht(t) && ((t.s < TODAY && t.e >= TODAY) || (heuteBegonnen(t) && !heuteVorbei(t)))) : (t.s >= TODAY && !heuteBegonnen(t)); });
       if (nurSt.length) list = list.filter(function (t) { return (t.st || []).some(function (x) { return nurSt.indexOf(x) >= 0; }); });
       var ohneSt = (ul.getAttribute("data-ohne-st") || "").split(",").filter(Boolean);
       if (ohneSt.length) list = list.filter(function (t) { return !(t.st || []).some(function (x) { return ohneSt.indexOf(x) >= 0; }); });
@@ -546,7 +551,7 @@
     var st = status(t.s, t.e, t), pill = $("[data-status]", rootEl), hint = $("[data-vorbei-hinweis]", rootEl);
     h.classList.toggle("vorbei", st === "vorbei");
     var bb = $("[data-bild]", rootEl); if (bb) bb.classList.toggle("vorbei", st === "vorbei");
-    if (pill) { pill.hidden = st === "kommt"; pill.textContent = st === "vorbei" ? "vorbei" : (t.s === t.e && !heuteBegonnen(t) ? "heute" : "läuft gerade"); }
+    if (pill) { pill.hidden = st === "kommt"; pill.textContent = st === "vorbei" ? "vorbei" : (ruht(t) ? (wiederAb(t) ? "wieder offen ab " + wiederAb(t) : "Ruhetag") : t.s === t.e && !heuteBegonnen(t) ? "heute" : "läuft gerade"); }
     if (hint) hint.hidden = st !== "vorbei";
     /* Deutlicher Hinweis direkt unter dem Kopf, wenn der Termin vorbei ist (B 23.12.) */
     var lst = $(".hero-leiste", rootEl), alt = $(".vorbei-banner", rootEl);
