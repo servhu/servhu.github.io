@@ -5,6 +5,18 @@ var liste=document.getElementById('wn-liste');if(!liste)return;
 var zeilen=[].slice.call(liste.querySelectorAll('.wn-zeile'));
 var tage=[].slice.call(liste.querySelectorAll('.wn-tag'));
 var fotos=(liste.dataset.fotos||'').split(',').filter(Boolean);
+/* B 26.12.: vergangene Gottesdienste ausblenden; am 26.12. nur 2. Weihnachtstag, ab 27.12. „zwischen den Jahren“ */
+var heute='';try{heute=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'}).format(new Date())}catch(x){var dd=new Date();heute=dd.getFullYear()+'-'+('0'+(dd.getMonth()+1)).slice(-2)+'-'+('0'+dd.getDate()).slice(-2)}
+zeilen=zeilen.filter(function(r){if(r.dataset.d<heute){r.remove();return false}return true});
+tage=tage.filter(function(t){if(t.dataset.tag<heute){t.remove();return false}return true});
+[].forEach.call(document.querySelectorAll('[data-f-tag]'),function(b){var v=b.getAttribute('data-f-tag');if(v&&v.length===10&&v<heute)b.remove()});
+var orte={},sts={},zsel=zeilen.filter(function(r){return heute!=='2026-12-26'||r.dataset.d==='2026-12-26'});zsel.forEach(function(r){var o=r.querySelector('.wn-ort');orte[(o?o.textContent:'').split('·')[0].trim()]=1;sts[r.dataset.st]=1});
+var zz=document.querySelector('.wn-zahlen');if(zz)zz.innerHTML='<span>'+zsel.length+' Gottesdienste</span><span>'+Object.keys(orte).length+' Kirchen</span><span>'+Object.keys(sts).length+' Stadtteile</span>';
+[].forEach.call(document.querySelectorAll('.wn-punkt'),function(g){var n=zsel.filter(function(r){return r.dataset.st===g.dataset.st}).length,tx=g.querySelector('text');if(tx)tx.textContent=n;g.style.display=n?'':'none'});
+var h1=document.querySelector('.wn-hero h1'),hp=document.querySelector('.wn-hero p');
+if(heute==='2026-12-26'){f.tag='2026-12-26';if(h1)h1.textContent='Gottesdienste am 2. Weihnachtstag';if(hp)hp.innerHTML='<span>Alle Gottesdienste am Samstag, 26.12. in Leverkusen.</span><span>Ab Sonntag, 27.12. findest du hier die Gottesdienste zwischen den Jahren.</span>'}
+else if(heute>='2026-12-27'){if(h1)h1.textContent='Gottesdienste zwischen den Jahren';if(hp)hp.innerHTML='<span>Alle kommenden Gottesdienste in Leverkusen: Sonntag nach Weihnachten, Silvester, Neujahr und Anfang Januar.</span><span>Wähl deinen Stadtteil auf der Karte oder unten in der Liste.</span>'}
+
 var leer=document.querySelector('.wn-leer'),anz=document.querySelector('.wn-anzahl');
 var q=new URLSearchParams(location.search);if(q.get('stadtteil'))f.st=q.get('stadtteil');
 function press(sel,attr,val){[].forEach.call(document.querySelectorAll(sel),function(b){b.setAttribute('aria-pressed',String(b.getAttribute(attr)===val))})}
