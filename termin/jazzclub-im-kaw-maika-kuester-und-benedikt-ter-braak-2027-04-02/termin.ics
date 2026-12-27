@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-40@meinlev.de
+DTSTAMP:20261227T080000Z
+DTSTART:20270402T200000
+SUMMARY:Jazzclub im KAW: Maika Küster und Benedikt ter Braak
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 02.04.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/jazzclub-im-kaw-maika-kuester-und-benedikt-ter-braak-2027-04-02/
+URL:https://meinlev.de/termin/jazzclub-im-kaw-maika-kuester-und-benedikt-ter-braak-2027-04-02/
+END:VEVENT
+END:VCALENDAR
