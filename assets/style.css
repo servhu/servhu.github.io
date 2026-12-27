@@ -1167,3 +1167,19 @@ footer .soz svg { width: 18px; height: 18px; }
 .tagesleiste .chip.tagchip b { font-size: 14px; }
 .kal-abo { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 14px 0 0; font-size: 15px; }
 .kal-abo a { font-weight: 600; }
+
+/* D3 Datumsplakette (B 27.12.2026, Design-Datei 10.12.): Werktag weiß mit grünem Rahmen, Wochenende/Feiertag grün gefüllt. Ortsfarbe nicht mehr in der Plakette. */
+.datum-kachel { --tag: #1e7a27; background: #fff; color: var(--tag); border: 2px solid var(--tag); box-sizing: border-box; }
+.datum-kachel i { background: none; color: var(--tag); padding: 4px 0 0; }
+.datum-kachel b { color: var(--tag); padding-top: 0; }
+.datum-kachel span { color: var(--tag); padding-bottom: 0; }
+.datum-kachel em { display: block; font-style: normal; font-family: var(--body); font-size: 10.5px; font-weight: 700; letter-spacing: .04em; color: var(--tag); padding: 0 0 4px; opacity: .9; }
+.datum-kachel small { background: color-mix(in srgb, var(--tag) 10%, #fff); color: var(--tag); }
+.datum-kachel.frei { background: var(--tag); color: #fff; }
+.datum-kachel.frei i, .datum-kachel.frei b, .datum-kachel.frei span, .datum-kachel.frei em { color: #fff; }
+.datum-kachel.frei small { background: rgba(255,255,255,.18); color: #fff; }
+.card.vorbei .datum-kachel { --tag: #6b7488; }
+/* D4 Startseiten-Kacheln (B 27.12.2026): weiß mit feiner Linie, nur das Symbol farbig */
+.vt a, .vt-pin a, .vt-ver a, .vt-herz a, .vt-plus a { background: #fff; border: 1px solid #dbe3f1; box-shadow: none; }
+.vt a:hover { border-color: #b9c6de; }
+.vt-pin .vt-ic { background: #e3edfc !important; } .vt-ver .vt-ic { background: #efe7fa !important; } .vt-herz .vt-ic { background: #e4f4e5 !important; } .vt-plus .vt-ic { background: #fdeadf !important; }

@@ -89,11 +89,23 @@
     if (t.e !== t.s) { var dd = D(t.e); return WTK[d.getDay()] + " " + d.getDate() + ". " + MONK[d.getMonth()] + " bis " + WTK[dd.getDay()] + " " + dd.getDate() + ". " + MONK[dd.getMonth()]; }
     return WT[d.getDay()] + ", " + d.getDate() + ". " + MON[d.getMonth()] + (t.time ? " · " + uhr(t.time) : "");
   }
+  /* D3 27.12.2026: Wochenende und gesetzliche Feiertage NRW (Plakette grün gefüllt) */
+  var FT_CACHE = {};
+  function feiertageNRW(y) {
+    if (FT_CACHE[y]) return FT_CACHE[y];
+    var a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3),
+        h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451),
+        mo = Math.floor((h + l - 7 * m + 114) / 31), da = ((h + l - 7 * m + 114) % 31) + 1, o = new Date(y, mo - 1, da), set = {};
+    ["01-01", "05-01", "10-03", "11-01", "12-25", "12-26"].forEach(function (x) { set[y + "-" + x] = 1; });
+    [-2, 1, 39, 50, 60].forEach(function (n) { var q = new Date(o.getFullYear(), o.getMonth(), o.getDate() + n); set[q.getFullYear() + "-" + ("0" + (q.getMonth() + 1)).slice(-2) + "-" + ("0" + q.getDate()).slice(-2)] = 1; });
+    return (FT_CACHE[y] = set);
+  }
+  function freierTag(d) { var w = d.getDay(); if (w === 0 || w === 6) return true; return !!feiertageNRW(d.getFullYear())[d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2)]; }
   function kachel(t) {
     var d = D(t.s), bis = "";
     if (t.d) { var dl = D(t.e); bis = t.d.length === 2 ? "<small>+ " + dl.getDate() + "." + (dl.getMonth() + 1) + ".</small>" : "<small>+ " + (t.d.length - 1) + " Termine</small>"; }
     else if (t.e !== t.s) { var dd = D(t.e); bis = "<small>bis " + dd.getDate() + "." + (dd.getMonth() + 1) + ".</small>"; }
-    return '<div class="datum-kachel" aria-hidden="true"><i>' + WTK[d.getDay()] + "</i><b>" + d.getDate() + "</b><span>" + MONK[d.getMonth()] + "</span>" + bis + "</div>";
+    return '<div class="datum-kachel' + (freierTag(d) ? " frei" : "") + '" aria-hidden="true"><i>' + WTK[d.getDay()] + "</i><b>" + d.getDate() + "</b><span>" + MONK[d.getMonth()] + "</span><em>" + d.getFullYear() + "</em>" + bis + "</div>";
   }
   function cardHTML(t) {
     var org = DATA.orgs[t.org], cls = "card", thumb;
