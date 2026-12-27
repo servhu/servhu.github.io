@@ -1184,6 +1184,8 @@ footer .soz svg { width: 18px; height: 18px; }
 .vt a:hover { border-color: #b9c6de; }
 .vt-pin .vt-ic { background: #e3edfc !important; } .vt-ver .vt-ic { background: #efe7fa !important; } .vt-herz .vt-ic { background: #e4f4e5 !important; } .vt-plus .vt-ic { background: #fdeadf !important; }
 /* E5 Kopfbild-Ausschnitt */
+.detail-hero.foto .hero-in { justify-content: flex-end; gap: 12px; }
+.detail-hero.foto .tags { order: 2; }
 .slide .bg { background-position: center 22%; }
 .detail-hero.foto .hero-bg { background-size: 0 0; background-repeat: no-repeat; isolation: isolate; }
 .detail-hero.foto .hero-bg::before, .detail-hero.foto .hero-bg::after { content: ""; position: absolute; background-image: inherit; background-repeat: no-repeat; }
