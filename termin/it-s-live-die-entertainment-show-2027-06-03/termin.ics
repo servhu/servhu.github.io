@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-43@meinlev.de
+DTSTAMP:20261227T080000Z
+DTSTART:20270603T190000
+SUMMARY:IT'S LIVE – Die Entertainment Show
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Donnerstag\, 03.06.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/it-s-live-die-entertainment-show-2027-06-03/
+URL:https://meinlev.de/termin/it-s-live-die-entertainment-show-2027-06-03/
+END:VEVENT
+END:VCALENDAR

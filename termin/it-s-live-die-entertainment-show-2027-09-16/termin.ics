@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-44@meinlev.de
+DTSTAMP:20261227T080000Z
+DTSTART:20270916T190000
+SUMMARY:IT'S LIVE – Die Entertainment Show
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Donnerstag\, 16.09.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/it-s-live-die-entertainment-show-2027-09-16/
+URL:https://meinlev.de/termin/it-s-live-die-entertainment-show-2027-09-16/
+END:VEVENT
+END:VCALENDAR
