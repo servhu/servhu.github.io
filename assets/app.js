@@ -64,6 +64,8 @@
   function range(z) {
     if (z === "heute") return [TODAY, TODAY];
     if (z === "morgen") { var m = addDays(TODAY, 1); return [m, m]; }
+    if (z === "uebermorgen") { var u = addDays(TODAY, 2); return [u, u]; }
+    if (/^\d{4}-\d\d-\d\d$/.test(z || "")) return [z, z];   /* Tagesleiste (Portal-Vergleich Punkt 6) */
     if (z === "we") return weekend();
     if (z === "7") return [TODAY, addDays(TODAY, 7)];
     return null;
@@ -195,6 +197,7 @@
         if (limit && n >= limit) { li.hidden = true; return; }
         li.hidden = false; n++;
       });
+      if (ul.closest("[data-mehr-org]")) ul.closest("[data-mehr-org]").hidden = !n;   /* Mehr vom Veranstalter: nichts Kommendes -> Block weg */
       var leer = ul.parentNode && $("[data-leer-seite]", ul.parentNode);
       if (leer) leer.hidden = kommend > 0;
       if (leer && nurVorbei && karten.length && leer.nextElementSibling !== ul) ul.parentNode.insertBefore(leer, ul);
@@ -303,6 +306,14 @@
     function mfSet(on) { form.classList.toggle("offen", on); if (mf) mf.setAttribute("aria-expanded", on ? "true" : "false"); }
     if (mf && !mf.__bound) { mf.__bound = true; mf.addEventListener("click", function () { mfSet(!form.classList.contains("offen")); }); }
     mfSet(!!(S.st || S.kat || S.ab || S.vorbei));
+    /* Portal-Vergleich 27.12., Punkt 6: Tagesleiste mit Wochentagen (14 Tage ab heute) */
+    var zc = $(".zeitchips", form);
+    if (zc && !$("[data-tagesleiste]", form)) {
+      var KW = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"], tl = document.createElement("div"), h = "";
+      tl.className = "tagesleiste"; tl.setAttribute("data-tagesleiste", ""); tl.setAttribute("role", "group"); tl.setAttribute("aria-label", "Tag wählen");
+      for (var i = 0; i < 14; i++) { var d = addDays(TODAY, i), dd = D(d); h += '<button type="button" class="chip tagchip" data-zeit="' + d + '" aria-pressed="false" aria-label="' + lang(d) + '"><i>' + KW[dd.getDay()] + "</i><b>" + dd.getDate() + "." + (dd.getMonth() + 1) + ".</b></button>"; }
+      tl.innerHTML = h; zc.parentNode.insertBefore(tl, zc.nextSibling);
+    }
     function sync() {
       el.q.value = S.q; el.st.value = S.st; el.kat.value = S.kat; el.ab.value = S.ab; el.vorbei.checked = S.vorbei;
       $$("[data-zeit]", form).forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-zeit") === S.zeit ? "true" : "false"); });
@@ -310,7 +321,7 @@
     function ueberschrift() {
       var was = S.kat && DATA.kat[S.kat] ? DATA.kat[S.kat] : (S.q ? "Passende Veranstaltungen" : "Veranstaltungen");
       var wo = S.st ? " in Leverkusen-" + S.st : " in Leverkusen";
-      var wann = { heute: " heute", morgen: " morgen", we: " am Wochenende", "7": " in den nächsten 7 Tagen" }[S.zeit] || "";
+      var wann = { heute: " heute", morgen: " morgen", uebermorgen: " übermorgen", we: " am Wochenende", "7": " in den nächsten 7 Tagen" }[S.zeit] || (/^\d{4}-/.test(S.zeit) ? " am " + lang(S.zeit) : "");
       return was + wo + wann;
     }
     /* Portal-Vergleich 27.12.: angeheftete Leiste mit aktiven Filtern (ohne Zahlen) und Monats-Sprungleiste; die Karten bleiben im HTML */
@@ -341,7 +352,7 @@
     function aktivChips() {
       var c = [];
       if (S.q) c.push(["q", "„" + S.q + "“"]);
-      if (S.zeit && S.zeit !== "alle") c.push(["zeit", { heute: "Heute", morgen: "Morgen", we: "Wochenende", "7": "Nächste 7 Tage" }[S.zeit] || S.zeit]);
+      if (S.zeit && S.zeit !== "alle") c.push(["zeit", { heute: "Heute", morgen: "Morgen", uebermorgen: "Übermorgen", we: "Wochenende", "7": "Nächste 7 Tage" }[S.zeit] || (/^\d{4}-/.test(S.zeit) ? lang(S.zeit) : S.zeit)]);
       if (S.st) c.push(["st", S.st]);
       if (S.kat) c.push(["kat", DATA.kat[S.kat] || S.kat]);
       if (S.ab) c.push(["ab", "ab " + S.ab.split("-").reverse().join(".")]);

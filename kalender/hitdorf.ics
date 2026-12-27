@@ -1,0 +1,146 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mein Leverkusen: Hitdorf
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gd-13@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270101
+SUMMARY:Weihnachtsgottesdienste in Hitdorf (Fliednerkirche\, Evangelische K
+ irchengemeinde Monheim)
+LOCATION:Fliednerkirche\, Theodor-Fliedner-Straße 3
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Donnerstag\, 31.12.2026\nAlle Inf
+ os laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in
+ -hitdorf-fliednerkirche-evangelisc-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-hitdorf-fliednerki
+ rche-evangelisc-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-02@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Weihnachtsgottesdienste in Rheindorf und Hitdorf (Pfarrei St. Aldeg
+ undis)
+LOCATION:St. Aldegundis · Zum Heiligen Kreuz · St. Stephanus Hitdorf
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Freitag\, 01.01.2027\nAlle Infos 
+ laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in-rh
+ eindorf-und-hitdorf-pfarrei-st-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-rheindorf-und-hitd
+ orf-pfarrei-st-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-26@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261231T190000
+SUMMARY:Silvesterparty in der Stadthalle Hitdorf
+LOCATION:Stadthalle Hitdorf\, Hitdorfer Straße 113
+DESCRIPTION:Donnerstag\, 31.12.2026\, 19 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/silvesterparty-in-der-stadthalle-hitdorf-2026-1
+ 2-31/
+URL:https://meinlev.de/termin/silvesterparty-in-der-stadthalle-hitdorf-2026
+ -12-31/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-19@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270115T200000
+SUMMARY:Die Schule der Diktatoren (Die Laiens)
+LOCATION:matchboxtheater\, Hitdorfer Straße 169
+DESCRIPTION:Freitag\, 15.01.2027\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/die-schule-der-diktatoren-die-laiens-2027-01-15/
+URL:https://meinlev.de/termin/die-schule-der-diktatoren-die-laiens-2027-01-
+ 15/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-20@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270117T180000
+SUMMARY:Die Schule der Diktatoren (Die Laiens)
+LOCATION:matchboxtheater\, Hitdorfer Straße 169
+DESCRIPTION:Sonntag\, 17.01.2027\, 18 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/die-schule-der-diktatoren-die-laiens-2027-01-17/
+URL:https://meinlev.de/termin/die-schule-der-diktatoren-die-laiens-2027-01-
+ 17/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-17@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270126T190000
+SUMMARY:Fründe Fiere Fastelovend: Männerchor Bayer
+LOCATION:Stadthalle Hitdorf\, Hitdorfer Straße 113
+DESCRIPTION:Dienstag\, 26.01.2027\, 19 Uhr\nAlle Infos laut Veranstalter: h
+ ttps://meinlev.de/termin/fruende-fiere-fastelovend-maennerchor-bayer-2027-
+ 01-26/
+URL:https://meinlev.de/termin/fruende-fiere-fastelovend-maennerchor-bayer-2
+ 027-01-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-79@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:Volksbühne Hitdorf: Der Etikettenschwindel
+LOCATION:Alte Zündholzfabrik\, Hitdorfer Straße 169
+DESCRIPTION:Donnerstag\, 28.01.2027\, 20 Uhr\, Freitag\, 29.01.2027\, 20 Uh
+ r und Sonntag\, 31.01.2027\, 12 Uhr\nAlle Infos laut Veranstalter: https:/
+ /meinlev.de/termin/volksbuehne-hitdorf-der-etikettenschwindel-2027-01-28/
+URL:https://meinlev.de/termin/volksbuehne-hitdorf-der-etikettenschwindel-20
+ 27-01-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-34@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270131T150000
+SUMMARY:Bingo in Hitdorf
+LOCATION:Fliedner Kirche\, Theodor-Fliedner-Straße 3
+DESCRIPTION:Sonntag\, 31.01.2027\, 15 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/bingo-in-hitdorf-2027-01-31/
+URL:https://meinlev.de/termin/bingo-in-hitdorf-2027-01-31/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-80@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270218T180000
+SUMMARY:Sicherheit im digitalen Alltag: Betrug erkennen\, Daten schützen
+LOCATION:Fliedner Kirche\, Theodor-Fliedner-Straße 3
+DESCRIPTION:Donnerstag\, 18.02.2027\, 18 bis 19 Uhr\nAlle Infos laut Verans
+ talter: https://meinlev.de/termin/sicherheit-im-digitalen-alltag-betrug-er
+ kennen-daten-schuetz-2027-02-18/
+URL:https://meinlev.de/termin/sicherheit-im-digitalen-alltag-betrug-erkenne
+ n-daten-schuetz-2027-02-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-81@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270228T150000
+SUMMARY:Bingo in Hitdorf
+LOCATION:Fliedner Kirche\, Theodor-Fliedner-Straße 3
+DESCRIPTION:Sonntag\, 28.02.2027\, 15 bis 16:30 Uhr\nAlle Infos laut Verans
+ talter: https://meinlev.de/termin/bingo-in-hitdorf-2027-02-28/
+URL:https://meinlev.de/termin/bingo-in-hitdorf-2027-02-28/
+END:VEVENT
+END:VCALENDAR

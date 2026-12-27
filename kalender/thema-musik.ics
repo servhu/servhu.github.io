@@ -1,0 +1,1054 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mein Leverkusen: Musik
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:neu-19@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261227T200000
+SUMMARY:Polaroid Notes\, Daniele Veronese\, Hye Young Sin und Hügelmann
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Sonntag\, 27.12.2026\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/polaroid-notes-daniele-veronese-hye-young-sin-und-
+ huegelmann-2026-12-27/
+URL:https://meinlev.de/termin/polaroid-notes-daniele-veronese-hye-young-sin
+ -und-huegelmann-2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:ckm-22@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261230T160000
+SUMMARY:Abschiedsparty mit DJ Raphael beim ChristkindchenMarkt
+LOCATION:Winterdorf\, ChristkindchenMarkt\, Fußgängerzone Wiesdorf
+DESCRIPTION:Mittwoch\, 30.12.2026\, 16 Uhr\nAlle Infos laut Veranstalter: h
+ ttps://meinlev.de/termin/abschiedsparty-mit-dj-raphael-beim-christkindchen
+ markt-2026-12-30/
+URL:https://meinlev.de/termin/abschiedsparty-mit-dj-raphael-beim-christkind
+ chenmarkt-2026-12-30/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-12@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261231T170000
+SUMMARY:Silvesterkonzert der Bayer Philharmoniker
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Donnerstag\, 31.12.2026\, 17 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/silvesterkonzert-der-bayer-philharmoniker-2026-
+ 12-31/
+URL:https://meinlev.de/termin/silvesterkonzert-der-bayer-philharmoniker-202
+ 6-12-31/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-23@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261231T170000
+SUMMARY:Silvesterkonzert der Berliner Philharmoniker live im Kino
+LOCATION:Kinopolis Leverkusen\, Friedrich-Ebert-Platz 3e
+DESCRIPTION:Donnerstag\, 31.12.2026\, 17 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/silvesterkonzert-der-berliner-philharmoniker-li
+ ve-im-kino-2026-12-31/
+URL:https://meinlev.de/termin/silvesterkonzert-der-berliner-philharmoniker-
+ live-im-kino-2026-12-31/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-22@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261231T210000
+SUMMARY:Silvester Party im Shadow
+LOCATION:Shadow Leverkusen\, Friedrich-Ebert-Platz 5
+DESCRIPTION:Donnerstag\, 31.12.2026\, ab 21 Uhr\nAlle Infos laut Veranstalt
+ er: https://meinlev.de/termin/silvester-party-im-shadow-2026-12-31/
+URL:https://meinlev.de/termin/silvester-party-im-shadow-2026-12-31/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-13@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270101T170000
+SUMMARY:Neujahrskonzert im Spiegelsaal von Schloss Morsbroich
+LOCATION:Spiegelsaal\, Schloss Morsbroich\, Gustav-Heinemann-Straße 80
+DESCRIPTION:Freitag\, 01.01.2027\, 17 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/neujahrskonzert-im-spiegelsaal-von-schloss-morsbro
+ ich-2027-01-01/
+URL:https://meinlev.de/termin/neujahrskonzert-im-spiegelsaal-von-schloss-mo
+ rsbroich-2027-01-01/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-24@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270101T210000
+SUMMARY:Feuer Frei: Neujahrs-Special im Shadow
+LOCATION:Shadow Leverkusen\, Friedrich-Ebert-Platz 5
+DESCRIPTION:Freitag\, 01.01.2027\, ab 21 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/feuer-frei-neujahrs-special-im-shadow-2027-01-0
+ 1/
+URL:https://meinlev.de/termin/feuer-frei-neujahrs-special-im-shadow-2027-01
+ -01/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-14@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270106T200000
+SUMMARY:New York Gospel Stars in St. Remigius
+LOCATION:Pfarrkirche St. Remigius\, An St. Remigius 7
+DESCRIPTION:Mittwoch\, 06.01.2027\, 20 Uhr\nAlle Infos laut Veranstalter: h
+ ttps://meinlev.de/termin/new-york-gospel-stars-in-st-remigius-2027-01-06/
+URL:https://meinlev.de/termin/new-york-gospel-stars-in-st-remigius-2027-01-
+ 06/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-25@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270108T193000
+SUMMARY:New Generation: Beethoven and more
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Freitag\, 08.01.2027\, 19:30 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/new-generation-beethoven-and-more-2027-01-08/
+URL:https://meinlev.de/termin/new-generation-beethoven-and-more-2027-01-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-47@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270108T200000
+SUMMARY:Grim Silence und Kalasche
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 08.01.2027\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/grim-silence-und-kalasche-2027-01-08/
+URL:https://meinlev.de/termin/grim-silence-und-kalasche-2027-01-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-37@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270108T200000
+SUMMARY:Van der Linde live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Freitag\, 08.01.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/van-der-linde-live-im-topos-2027-
+ 01-08/
+URL:https://meinlev.de/termin/van-der-linde-live-im-topos-2027-01-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-01@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270109T200000
+SUMMARY:All About Joel: A Tribute to Billy Joel
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 09.01.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/all-about-joel-a-tribute-to-billy
+ -joel-2027-01-09/
+URL:https://meinlev.de/termin/all-about-joel-a-tribute-to-billy-joel-2027-0
+ 1-09/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-38@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270109T200000
+SUMMARY:Kozmic Blue live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Samstag\, 09.01.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/kozmic-blue-live-im-topos-2027-01
+ -09/
+URL:https://meinlev.de/termin/kozmic-blue-live-im-topos-2027-01-09/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-02@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270110T190000
+SUMMARY:Alte Bekannte: Das Beste! Von früher bis heute (Zusatztermin)
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Sonntag\, 10.01.2027\, 19 Uhr (Einlass 18 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/alte-bekannte-das-beste-von-frueh
+ er-bis-heute-zusatztermin-2027-01-10/
+URL:https://meinlev.de/termin/alte-bekannte-das-beste-von-frueher-bis-heute
+ -zusatztermin-2027-01-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-39@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270113T190000
+SUMMARY:topos JAM: Blues Session
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Mittwoch\, 13.01.2027\, 19 Uhr (Einlass 18 Uhr)\nAlle Infos lau
+ t Veranstalter: https://meinlev.de/termin/topos-jam-blues-session-2027-01-
+ 13/
+URL:https://meinlev.de/termin/topos-jam-blues-session-2027-01-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:neu-24@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270113T200000
+SUMMARY:Verschoben: Jin Jim bei den Leverkusener Jazztagen
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Mittwoch\, 13.01.2027\, 20 Uhr\nAlle Infos laut Veranstalter: h
+ ttps://meinlev.de/termin/jin-jim-bei-den-leverkusener-jazztagen-2027-01-13/
+URL:https://meinlev.de/termin/jin-jim-bei-den-leverkusener-jazztagen-2027-0
+ 1-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:neu-25@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270115T200000
+SUMMARY:4 Swedes: ABBA Tribute
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 15.01.2027\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/4-swedes-abba-tribute-2027-01-15/
+URL:https://meinlev.de/termin/4-swedes-abba-tribute-2027-01-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-40@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270115T200000
+SUMMARY:Honey Hush live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Freitag\, 15.01.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/honey-hush-live-im-topos-2027-01-
+ 15/
+URL:https://meinlev.de/termin/honey-hush-live-im-topos-2027-01-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-58@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270115T200000
+SUMMARY:Mitsingkonzert: Fastelovend zesamme
+LOCATION:Junges Theater\, Karlstraße 9a
+DESCRIPTION:Freitag\, 15.01.2027\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/mitsingkonzert-fastelovend-zesamme-2027-01-15/
+URL:https://meinlev.de/termin/mitsingkonzert-fastelovend-zesamme-2027-01-15
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-41@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270116T190000
+SUMMARY:HillBilly Deluxe live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Samstag\, 16.01.2027\, 19 Uhr (Einlass 18 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/hillbilly-deluxe-live-im-topos-20
+ 27-01-16/
+URL:https://meinlev.de/termin/hillbilly-deluxe-live-im-topos-2027-01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-15@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270116T200000
+SUMMARY:William Wahl: wahlweise
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 16.01.2027\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/william-wahl-wahlweise-2027-01-16/
+URL:https://meinlev.de/termin/william-wahl-wahlweise-2027-01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-42@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270120T200000
+SUMMARY:Bastian Korn & Friends live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Mittwoch\, 20.01.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos lau
+ t Veranstalter: https://meinlev.de/termin/bastian-korn-friends-live-im-top
+ os-2027-01-20/
+URL:https://meinlev.de/termin/bastian-korn-friends-live-im-topos-2027-01-20
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-04@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270120T200000
+SUMMARY:Die Knef Story: Hommage an Hildegard Knef
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Mittwoch\, 20.01.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos lau
+ t Veranstalter: https://meinlev.de/termin/die-knef-story-hommage-an-hildeg
+ ard-knef-2027-01-20/
+URL:https://meinlev.de/termin/die-knef-story-hommage-an-hildegard-knef-2027
+ -01-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-28@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270121T193000
+SUMMARY:La Bohème
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Donnerstag\, 21.01.2027\, 19:30 Uhr\nAlle Infos laut Veranstalt
+ er: https://meinlev.de/termin/la-boheme-2027-01-21/
+URL:https://meinlev.de/termin/la-boheme-2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-05@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270121T200000
+SUMMARY:Alte Bekannte: Das Beste! Von früher bis heute
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Donnerstag\, 21.01.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos l
+ aut Veranstalter: https://meinlev.de/termin/alte-bekannte-das-beste-von-fr
+ ueher-bis-heute-2027-01-21/
+URL:https://meinlev.de/termin/alte-bekannte-das-beste-von-frueher-bis-heute
+ -2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-59@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270122T190000
+SUMMARY:Rotary Club Night im Scala Club: Benefiz für das Junge Theater
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 22.01.2027\, 19 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/rotary-club-night-im-scala-club-benefiz-fuer-das-j
+ unge-theat-2027-01-22/
+URL:https://meinlev.de/termin/rotary-club-night-im-scala-club-benefiz-fuer-
+ das-junge-theat-2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-52@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270122T200000
+SUMMARY:Celtic Sense Band im Notenschlüssel
+LOCATION:Notenschlüssel\, Friedrich-Ebert-Straße 122
+DESCRIPTION:Freitag\, 22.01.2027\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/celtic-sense-band-im-notenschluessel-2027-01-22/
+URL:https://meinlev.de/termin/celtic-sense-band-im-notenschluessel-2027-01-
+ 22/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-43@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270122T200000
+SUMMARY:Me and the Guys live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Freitag\, 22.01.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/me-and-the-guys-live-im-topos-202
+ 7-01-22/
+URL:https://meinlev.de/termin/me-and-the-guys-live-im-topos-2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-44@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270123T190000
+SUMMARY:ZetaK Duo live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Samstag\, 23.01.2027\, 19 Uhr (Einlass 18 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/zetak-duo-live-im-topos-2027-01-2
+ 3/
+URL:https://meinlev.de/termin/zetak-duo-live-im-topos-2027-01-23/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-17@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270126T190000
+SUMMARY:Fründe Fiere Fastelovend: Männerchor Bayer
+LOCATION:Stadthalle Hitdorf\, Hitdorfer Straße 113
+DESCRIPTION:Dienstag\, 26.01.2027\, 19 Uhr\nAlle Infos laut Veranstalter: h
+ ttps://meinlev.de/termin/fruende-fiere-fastelovend-maennerchor-bayer-2027-
+ 01-26/
+URL:https://meinlev.de/termin/fruende-fiere-fastelovend-maennerchor-bayer-2
+ 027-01-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-45@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270129T190000
+SUMMARY:Cisco Pema live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Freitag\, 29.01.2027\, 19 Uhr (Einlass 18 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/cisco-pema-live-im-topos-2027-01-
+ 29/
+URL:https://meinlev.de/termin/cisco-pema-live-im-topos-2027-01-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-45@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270129T191100
+SUMMARY:Leverkusen singt 2027 – Mitsingkonzert
+LOCATION:Forum Leverkusen\, Terrassensaal
+DESCRIPTION:Freitag\, 29.01.2027\, 19:11 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/leverkusen-singt-2027-mitsingkonzert-2027-01-29/
+URL:https://meinlev.de/termin/leverkusen-singt-2027-mitsingkonzert-2027-01-
+ 29/
+END:VEVENT
+BEGIN:VEVENT
+UID:neu-31@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270129T200000
+SUMMARY:Frontm3n: One For All
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Freitag\, 29.01.2027\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/frontm3n-one-for-all-2027-01-29/
+URL:https://meinlev.de/termin/frontm3n-one-for-all-2027-01-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-46@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270130T200000
+SUMMARY:Belly Roosters live im topos
+LOCATION:topos\, Hauptstraße 134
+DESCRIPTION:Samstag\, 30.01.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/belly-roosters-live-im-topos-2027
+ -01-30/
+URL:https://meinlev.de/termin/belly-roosters-live-im-topos-2027-01-30/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-06@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270130T200000
+SUMMARY:Fred Kellner: Best of Funk & Soul
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 30.01.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/fred-kellner-best-of-funk-soul-20
+ 27-01-30/
+URL:https://meinlev.de/termin/fred-kellner-best-of-funk-soul-2027-01-30/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-56@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270205T200000
+SUMMARY:Mitsingkonzert mit SchälSick Pitter un dä Harry
+LOCATION:Notenschlüssel\, Friedrich-Ebert-Straße 122
+DESCRIPTION:Freitag\, 05.02.2027\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/mitsingkonzert-mit-schaelsick-pitter-un-dae-harry-
+ 2027-02-05/
+URL:https://meinlev.de/termin/mitsingkonzert-mit-schaelsick-pitter-un-dae-h
+ arry-2027-02-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-30@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270210T200000
+SUMMARY:Die Nacht der Musicals
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Mittwoch\, 10.02.2027\, 20 Uhr\nAlle Infos laut Veranstalter: h
+ ttps://meinlev.de/termin/die-nacht-der-musicals-2027-02-10/
+URL:https://meinlev.de/termin/die-nacht-der-musicals-2027-02-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-31@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270212T193000
+SUMMARY:The Perfect Lovesong
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Freitag\, 12.02.2027\, 19:30 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/the-perfect-lovesong-2027-02-12/
+URL:https://meinlev.de/termin/the-perfect-lovesong-2027-02-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-37@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270212T200000
+SUMMARY:Ausfahrt: Christina Zurhausen Quartett (Jazz-Grunge)
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 12.02.2027\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/jazzclub-im-kaw-2027-02-12/
+URL:https://meinlev.de/termin/jazzclub-im-kaw-2027-02-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-10@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270212T200000
+SUMMARY:Jeff Cascaro: Broadway & Beyond
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 12.02.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/jeff-cascaro-broadway-beyond-2027
+ -02-12/
+URL:https://meinlev.de/termin/jeff-cascaro-broadway-beyond-2027-02-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-16@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270219T200000
+SUMMARY:Alex im Westerland: Die Ärzte und Die Toten Hosen
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 19.02.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/alex-im-westerland-die-aerzte-und
+ -die-toten-hosen-2027-02-19/
+URL:https://meinlev.de/termin/alex-im-westerland-die-aerzte-und-die-toten-h
+ osen-2027-02-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-17@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270220T200000
+SUMMARY:BOUNCE: Bon Jovi Tributeband
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 20.02.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/bounce-bon-jovi-tributeband-2027-
+ 02-20/
+URL:https://meinlev.de/termin/bounce-bon-jovi-tributeband-2027-02-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-21@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270225T200000
+SUMMARY:Jakob Hansonis Band plays David Bowie
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Donnerstag\, 25.02.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos l
+ aut Veranstalter: https://meinlev.de/termin/jakob-hansonis-band-plays-davi
+ d-bowie-2027-02-25/
+URL:https://meinlev.de/termin/jakob-hansonis-band-plays-david-bowie-2027-02
+ -25/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-22@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270226T200000
+SUMMARY:Mercy Street: A Tribute to Peter Gabriel
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 26.02.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/mercy-street-a-tribute-to-peter-g
+ abriel-2027-02-26/
+URL:https://meinlev.de/termin/mercy-street-a-tribute-to-peter-gabriel-2027-
+ 02-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-62@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270226T200000
+SUMMARY:Saitenweise Klassik: Gitarrenabend mit Alexander Steinmetz
+LOCATION:Junges Theater\, Karlstraße 9a
+DESCRIPTION:Freitag\, 26.02.2027\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/saitenweise-klassik-gitarrenabend-mit-alexander-st
+ einmetz-2027-02-26/
+URL:https://meinlev.de/termin/saitenweise-klassik-gitarrenabend-mit-alexand
+ er-steinmetz-2027-02-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-36@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270227T193000
+SUMMARY:Requiem: Bayer Philharmoniker
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Samstag\, 27.02.2027\, 19:30 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/requiem-bayer-philharmoniker-2027-02-27/
+URL:https://meinlev.de/termin/requiem-bayer-philharmoniker-2027-02-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-23@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270227T200000
+SUMMARY:Demon's Eye: Deep Purple Tribute
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 27.02.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/demon-s-eye-deep-purple-tribute-2
+ 027-02-27/
+URL:https://meinlev.de/termin/demon-s-eye-deep-purple-tribute-2027-02-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-03@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270303T200000
+SUMMARY:The Cat Stevens Tribute: Starring Patrick Snow
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Mittwoch\, 03.03.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos lau
+ t Veranstalter: https://meinlev.de/termin/the-cat-stevens-tribute-starring
+ -patrick-snow-2027-03-03/
+URL:https://meinlev.de/termin/the-cat-stevens-tribute-starring-patrick-snow
+ -2027-03-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-05@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270307T200000
+SUMMARY:Goods\, Chambers & Charette: State of Mind
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Sonntag\, 07.03.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/goods-chambers-charette-state-of-
+ mind-2027-03-07/
+URL:https://meinlev.de/termin/goods-chambers-charette-state-of-mind-2027-03
+ -07/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-06@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270310T193000
+SUMMARY:Frau Höpker bittet zum Gesang: Das Mitsingkonzert
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Mittwoch\, 10.03.2027\, 19:30 Uhr (Einlass 18:30 Uhr)\nAlle Inf
+ os laut Veranstalter: https://meinlev.de/termin/frau-hoepker-bittet-zum-ge
+ sang-das-mitsingkonzert-2027-03-10/
+URL:https://meinlev.de/termin/frau-hoepker-bittet-zum-gesang-das-mitsingkon
+ zert-2027-03-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-39@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270312T200000
+SUMMARY:Jazzclub im KAW: Puerto Hurraco Sisters
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 12.03.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/jazzclub-im-kaw-puerto-hurraco-si
+ sters-2027-03-12/
+URL:https://meinlev.de/termin/jazzclub-im-kaw-puerto-hurraco-sisters-2027-0
+ 3-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-08@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270312T200000
+SUMMARY:MAMAGEHTTANZEN: Feiern wie früher\, nur früher
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 12.03.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/mamagehttanzen-feiern-wie-frueher
+ -nur-frueher-2027-03-12/
+URL:https://meinlev.de/termin/mamagehttanzen-feiern-wie-frueher-nur-frueher
+ -2027-03-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-54@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270313T193000
+SUMMARY:Sutter & Wangen: Do you believe in spring?
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Samstag\, 13.03.2027\, 19:30 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/sutter-wangen-do-you-believe-in-spring-2027-03-
+ 13/
+URL:https://meinlev.de/termin/sutter-wangen-do-you-believe-in-spring-2027-0
+ 3-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-09@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270313T200000
+SUMMARY:Sir Waldo Weathers: The Soul of James Brown
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 13.03.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/sir-waldo-weathers-the-soul-of-ja
+ mes-brown-2027-03-13/
+URL:https://meinlev.de/termin/sir-waldo-weathers-the-soul-of-james-brown-20
+ 27-03-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-86@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270319T200000
+SUMMARY:Cláudia Sofia & Band: Kapverdische Weltmusik
+LOCATION:Industriemuseum Freudenthaler Sensenhammer\, Freudenthal 68
+DESCRIPTION:Freitag\, 19.03.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/claudia-sofia-band-kapverdische-w
+ eltmusik-2027-03-19/
+URL:https://meinlev.de/termin/claudia-sofia-band-kapverdische-weltmusik-202
+ 7-03-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-13@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270319T200000
+SUMMARY:Kraan in concert
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 19.03.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/kraan-in-concert-2027-03-19/
+URL:https://meinlev.de/termin/kraan-in-concert-2027-03-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-14@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270321T200000
+SUMMARY:Laith Al-Deen: 2 vor Ostern (Nachholtermin)
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Sonntag\, 21.03.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/laith-al-deen-2-vor-ostern-nachho
+ ltermin-2027-03-21/
+URL:https://meinlev.de/termin/laith-al-deen-2-vor-ostern-nachholtermin-2027
+ -03-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-15@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270324T200000
+SUMMARY:Jools Holland: Live 2027
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Mittwoch\, 24.03.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos lau
+ t Veranstalter: https://meinlev.de/termin/jools-holland-live-2027-2027-03-
+ 24/
+URL:https://meinlev.de/termin/jools-holland-live-2027-2027-03-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-16@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270401T200000
+SUMMARY:True Story Tour: Simon Oslender\, Steve Gadd\, Will Lee\, Bruno Mü
+ ller
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Donnerstag\, 01.04.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos l
+ aut Veranstalter: https://meinlev.de/termin/true-story-tour-simon-oslender
+ -steve-gadd-will-lee-bruno-mue-2027-04-01/
+URL:https://meinlev.de/termin/true-story-tour-simon-oslender-steve-gadd-wil
+ l-lee-bruno-mue-2027-04-01/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-40@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270402T200000
+SUMMARY:Jazzclub im KAW: Maika Küster und Benedikt ter Braak
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 02.04.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/jazzclub-im-kaw-maika-kuester-und
+ -benedikt-ter-braak-2027-04-02/
+URL:https://meinlev.de/termin/jazzclub-im-kaw-maika-kuester-und-benedikt-te
+ r-braak-2027-04-02/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-17@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270402T200000
+SUMMARY:Marley's Ghost: Tribute to Bob Marley
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 02.04.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/marley-s-ghost-tribute-to-bob-mar
+ ley-2027-04-02/
+URL:https://meinlev.de/termin/marley-s-ghost-tribute-to-bob-marley-2027-04-
+ 02/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-25@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270403T190000
+SUMMARY:stARTfestival: All that Swing mit den Ballroomshakers
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Samstag\, 03.04.2027\, 19 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/startfestival-all-that-swing-mit-den-ballroomshake
+ rs-2027-04-03/
+URL:https://meinlev.de/termin/startfestival-all-that-swing-mit-den-ballroom
+ shakers-2027-04-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-41@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270409T183000
+SUMMARY:Bayer-Blasorchester: Dinnerkonzert
+LOCATION:Kasino\, Kaiser-Wilhelm-Allee
+DESCRIPTION:Freitag\, 09.04.2027\, 18:30 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/bayer-blasorchester-dinnerkonzert-2027-04-09/
+URL:https://meinlev.de/termin/bayer-blasorchester-dinnerkonzert-2027-04-09/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-56@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270409T193000
+SUMMARY:Mystique: Landesjugendorchester NRW
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Freitag\, 09.04.2027\, 19:30 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/mystique-landesjugendorchester-nrw-2027-04-09/
+URL:https://meinlev.de/termin/mystique-landesjugendorchester-nrw-2027-04-09
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-19@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270409T200000
+SUMMARY:Mother's Finest: European Tour 2027
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 09.04.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/mother-s-finest-european-tour-202
+ 7-2027-04-09/
+URL:https://meinlev.de/termin/mother-s-finest-european-tour-2027-2027-04-09
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-21@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270411T200000
+SUMMARY:Andreas Kümmert & The Electric Circus
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Sonntag\, 11.04.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/andreas-kuemmert-the-electric-cir
+ cus-2027-04-11/
+URL:https://meinlev.de/termin/andreas-kuemmert-the-electric-circus-2027-04-
+ 11/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-27@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270413T190000
+SUMMARY:stARTfestival: SANSARA choir – Auf den Spuren der Weißen Rose
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Dienstag\, 13.04.2027\, 19 Uhr\nAlle Infos laut Veranstalter: h
+ ttps://meinlev.de/termin/startfestival-sansara-choir-auf-den-spuren-der-we
+ issen-rose-2027-04-13/
+URL:https://meinlev.de/termin/startfestival-sansara-choir-auf-den-spuren-de
+ r-weissen-rose-2027-04-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-24@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270415T200000
+SUMMARY:Druckluft: Bunt\, laut\, live
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Donnerstag\, 15.04.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos l
+ aut Veranstalter: https://meinlev.de/termin/druckluft-bunt-laut-live-2027-
+ 04-15/
+URL:https://meinlev.de/termin/druckluft-bunt-laut-live-2027-04-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-27@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270422T190000
+SUMMARY:Altin Gün: stART Festival
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Donnerstag\, 22.04.2027\, 19 Uhr (Einlass 18 Uhr)\nAlle Infos l
+ aut Veranstalter: https://meinlev.de/termin/altin-guen-start-festival-2027
+ -04-22/
+URL:https://meinlev.de/termin/altin-guen-start-festival-2027-04-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-87@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270424T200000
+SUMMARY:Filmmusik Chor: Apokalypse wow!
+LOCATION:Industriemuseum Freudenthaler Sensenhammer\, Freudenthal 68
+DESCRIPTION:Samstag\, 24.04.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/filmmusik-chor-apokalypse-wow-202
+ 7-04-24/
+URL:https://meinlev.de/termin/filmmusik-chor-apokalypse-wow-2027-04-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-30@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270424T200000
+SUMMARY:Stadtaffen: Hommage an Peter Fox und Seeed
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 24.04.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/stadtaffen-hommage-an-peter-fox-u
+ nd-seeed-2027-04-24/
+URL:https://meinlev.de/termin/stadtaffen-hommage-an-peter-fox-und-seeed-202
+ 7-04-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-58@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270425T180000
+SUMMARY:Ein Spanischer Frühling: Bayer Philharmoniker
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Sonntag\, 25.04.2027\, 18 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/ein-spanischer-fruehling-bayer-philharmoniker-2027
+ -04-25/
+URL:https://meinlev.de/termin/ein-spanischer-fruehling-bayer-philharmoniker
+ -2027-04-25/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-32@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270427T200000
+SUMMARY:Randy Hansen: A Tribute to Jimi Hendrix
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Dienstag\, 27.04.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos lau
+ t Veranstalter: https://meinlev.de/termin/randy-hansen-a-tribute-to-jimi-h
+ endrix-2027-04-27/
+URL:https://meinlev.de/termin/randy-hansen-a-tribute-to-jimi-hendrix-2027-0
+ 4-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-30@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270430T190000
+SUMMARY:stARTfestival: Marc André & Mateusz Kowalski
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Freitag\, 30.04.2027\, 19 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/startfestival-marc-andre-mateusz-kowalski-2027-04-
+ 30/
+URL:https://meinlev.de/termin/startfestival-marc-andre-mateusz-kowalski-202
+ 7-04-30/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-35@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270430T200000
+SUMMARY:The Legendary Ghetto Dance Band: Ab in den Mai!
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 30.04.2027\, 20 Uhr (Einlass 18:30 Uhr)\nAlle Infos l
+ aut Veranstalter: https://meinlev.de/termin/the-legendary-ghetto-dance-ban
+ d-ab-in-den-mai-2027-04-30/
+URL:https://meinlev.de/termin/the-legendary-ghetto-dance-band-ab-in-den-mai
+ -2027-04-30/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-61@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270430T200000
+SUMMARY:Ü30 Party im Forum
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Freitag\, 30.04.2027\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/ue30-party-im-forum-2027-04-30/
+URL:https://meinlev.de/termin/ue30-party-im-forum-2027-04-30/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-31@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270502T190000
+SUMMARY:stARTfestival: Cappella Amsterdam – Mare Nostrum
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Sonntag\, 02.05.2027\, 19 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/startfestival-cappella-amsterdam-mare-nostrum-2027
+ -05-02/
+URL:https://meinlev.de/termin/startfestival-cappella-amsterdam-mare-nostrum
+ -2027-05-02/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-32@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270505T123000
+SUMMARY:stARTfestival: Maxjoseph in der Mittagspause
+LOCATION:Baykomm
+DESCRIPTION:Mittwoch\, 05.05.2027\, 12:30 Uhr\nAlle Infos laut Veranstalter
+ : https://meinlev.de/termin/startfestival-maxjoseph-in-der-mittagspause-20
+ 27-05-05/
+URL:https://meinlev.de/termin/startfestival-maxjoseph-in-der-mittagspause-2
+ 027-05-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-42@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270507T200000
+SUMMARY:Just4friends (Jazzclub im KAW)
+LOCATION:KAW\, Kolberger Straße 95A
+DESCRIPTION:Freitag\, 07.05.2027\, 20 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/jazzclub-im-kaw-2027-05-07/
+URL:https://meinlev.de/termin/jazzclub-im-kaw-2027-05-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-40@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270508T200000
+SUMMARY:Metakilla: The Original Metallica Tribute
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 08.05.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/metakilla-the-original-metallica-
+ tribute-2027-05-08/
+URL:https://meinlev.de/termin/metakilla-the-original-metallica-tribute-2027
+ -05-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-33@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270511T190000
+SUMMARY:stARTfestival: Trio Cyrene – Come away
+LOCATION:Ev. Kirche Bergisch Neukirchen\, Burscheider Straße 71
+DESCRIPTION:Dienstag\, 11.05.2027\, 19 Uhr\nAlle Infos laut Veranstalter: h
+ ttps://meinlev.de/termin/startfestival-trio-cyrene-come-away-2027-05-11/
+URL:https://meinlev.de/termin/startfestival-trio-cyrene-come-away-2027-05-1
+ 1/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-44@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270515T200000
+SUMMARY:The Doors in Concert
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Samstag\, 15.05.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/the-doors-in-concert-2027-05-15/
+URL:https://meinlev.de/termin/the-doors-in-concert-2027-05-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-88@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270521T200000
+SUMMARY:One Of These: A Celebration of Pink Floyd
+LOCATION:Industriemuseum Freudenthaler Sensenhammer\, Freudenthal 68
+DESCRIPTION:Freitag\, 21.05.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/one-of-these-a-celebration-of-pin
+ k-floyd-2027-05-21/
+URL:https://meinlev.de/termin/one-of-these-a-celebration-of-pink-floyd-2027
+ -05-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-63@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270523T180000
+SUMMARY:Beethovens 9te: Städtischer Chor Leverkusen
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9
+DESCRIPTION:Sonntag\, 23.05.2027\, 18 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/beethovens-9te-staedtischer-chor-leverkusen-2027-0
+ 5-23/
+URL:https://meinlev.de/termin/beethovens-9te-staedtischer-chor-leverkusen-2
+ 027-05-23/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-48@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270524T200000
+SUMMARY:Greg Howe featuring Dennis Chambers: Extraction Tour
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Montag\, 24.05.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos laut 
+ Veranstalter: https://meinlev.de/termin/greg-howe-featuring-dennis-chamber
+ s-extraction-tour-2027-05-24/
+URL:https://meinlev.de/termin/greg-howe-featuring-dennis-chambers-extractio
+ n-tour-2027-05-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-50@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270527T200000
+SUMMARY:Ida Sand & Band: I Will Be Right There
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Donnerstag\, 27.05.2027\, 20 Uhr (Einlass 19 Uhr)\nAlle Infos l
+ aut Veranstalter: https://meinlev.de/termin/ida-sand-band-i-will-be-right-
+ there-2027-05-27/
+URL:https://meinlev.de/termin/ida-sand-band-i-will-be-right-there-2027-05-2
+ 7/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-35@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270528T190000
+SUMMARY:stARTfestival: stARTacademy feat. Academy of St Martin in the Field
+ s
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Freitag\, 28.05.2027\, 19 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/startfestival-startacademy-feat-academy-of-st-mart
+ in-in-the-2027-05-28/
+URL:https://meinlev.de/termin/startfestival-startacademy-feat-academy-of-st
+ -martin-in-the-2027-05-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-43@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270605T190000
+SUMMARY:Bayer-Blasorchester mit dem SIGNUM Saxophon Quartett
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Samstag\, 05.06.2027\, 19 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/bayer-blasorchester-mit-dem-signum-saxophon-quarte
+ tt-2027-06-05/
+URL:https://meinlev.de/termin/bayer-blasorchester-mit-dem-signum-saxophon-q
+ uartett-2027-06-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-37@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270610T190000
+SUMMARY:stARTfestival: Awa Ly – Essence & Elements
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Donnerstag\, 10.06.2027\, 19 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/startfestival-awa-ly-essence-elements-2027-06-1
+ 0/
+URL:https://meinlev.de/termin/startfestival-awa-ly-essence-elements-2027-06
+ -10/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-38@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270613T190000
+SUMMARY:stARTfestival: Mercy Seat – Winterreise mit Charly Hübner und En
+ semble Resonanz
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Sonntag\, 13.06.2027\, 19 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/startfestival-mercy-seat-winterreise-mit-charly-hu
+ ebner-und-2027-06-13/
+URL:https://meinlev.de/termin/startfestival-mercy-seat-winterreise-mit-char
+ ly-huebner-und-2027-06-13/
+END:VEVENT
+END:VCALENDAR

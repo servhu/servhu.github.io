@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mein Leverkusen: Bergisch Neukirchen
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gd-12@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+SUMMARY:Weihnachtsgottesdienste in Bergisch Neukirchen (Evangelische Kirche
+ ngemeinde Bergisch Neukirchen)
+LOCATION:Ev. Kirche Bergisch Neukirchen\, Burscheider Straße 71
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Sonntag\, 27.12.2026\nAlle Infos 
+ laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in-be
+ rgisch-neukirchen-evangelische-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-bergisch-neukirche
+ n-evangelische-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-05@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Weihnachtsgottesdienste in Opladen und Bergisch Neukirchen (Pfarrei
+  St. Remigius)
+LOCATION:St. Remigius · St. Michael · St. Elisabeth · St. Engelbert · H
+ eilige Drei Könige
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Freitag\, 01.01.2027\nAlle Infos 
+ laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in-op
+ laden-und-bergisch-neukirchen-p-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-opladen-und-bergis
+ ch-neukirchen-p-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-24@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261228T160000
+SUMMARY:Glühweinparty in der Scheune
+LOCATION:Imbach
+DESCRIPTION:Montag\, 28.12.2026\, 16 Uhr\nAlle Infos laut Veranstalter: htt
+ ps://meinlev.de/termin/gluehweinparty-in-der-scheune-2026-12-28/
+URL:https://meinlev.de/termin/gluehweinparty-in-der-scheune-2026-12-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:neu-36@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270128T200000
+SUMMARY:Jahresrückblick mit Aydin Isik\, Mike McAlpine und Kadir Zeyrek
+LOCATION:Evangelische Kirche Bergisch Neukirchen
+DESCRIPTION:Donnerstag\, 28.01.2027\, 20 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/jahresrueckblick-mit-aydin-isik-mike-mcalpine-u
+ nd-kadir-zeyr-2027-01-28/
+URL:https://meinlev.de/termin/jahresrueckblick-mit-aydin-isik-mike-mcalpine
+ -und-kadir-zeyr-2027-01-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-33@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270511T190000
+SUMMARY:stARTfestival: Trio Cyrene – Come away
+LOCATION:Ev. Kirche Bergisch Neukirchen\, Burscheider Straße 71
+DESCRIPTION:Dienstag\, 11.05.2027\, 19 Uhr\nAlle Infos laut Veranstalter: h
+ ttps://meinlev.de/termin/startfestival-trio-cyrene-come-away-2027-05-11/
+URL:https://meinlev.de/termin/startfestival-trio-cyrene-come-away-2027-05-1
+ 1/
+END:VEVENT
+END:VCALENDAR

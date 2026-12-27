@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mein Leverkusen: Nachbarschaft und Vereine
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hf-02@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Plaudernetz der Malteser: länger erreichbar über die Feiertage
+LOCATION:Am Telefon: 0800 330 1111
+DESCRIPTION:Donnerstag\, 24.12.2026 bis Freitag\, 01.01.2027\, täglich 8 b
+ is 24 Uhr\nAlle Infos laut Veranstalter: https://meinlev.de/termin/plauder
+ netz-der-malteser-laenger-erreichbar-ueber-die-feiert-2026-12-24/
+URL:https://meinlev.de/termin/plaudernetz-der-malteser-laenger-erreichbar-u
+ eber-die-feiert-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:hf-01@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Silbernetz-Feiertagstelefon: einfach mal reden
+LOCATION:Am Telefon: 0800 4 70 80 90
+DESCRIPTION:Donnerstag\, 24.12.2026\, ab 8 Uhr bis Freitag\, 01.01.2027\, 2
+ 2 Uhr\, rund um die Uhr\nAlle Infos laut Veranstalter: https://meinlev.de/
+ termin/silbernetz-feiertagstelefon-einfach-mal-reden-2026-12-24/
+URL:https://meinlev.de/termin/silbernetz-feiertagstelefon-einfach-mal-reden
+ -2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-24@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261228T160000
+SUMMARY:Glühweinparty in der Scheune
+LOCATION:Imbach
+DESCRIPTION:Montag\, 28.12.2026\, 16 Uhr\nAlle Infos laut Veranstalter: htt
+ ps://meinlev.de/termin/gluehweinparty-in-der-scheune-2026-12-28/
+URL:https://meinlev.de/termin/gluehweinparty-in-der-scheune-2026-12-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-21@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:Jahreswechselretreat im Zen-Zentrum
+LOCATION:Zen-Zentrum Leverkusen\, Hermann-Nörrenberg-Straße 17
+DESCRIPTION:Donnerstag\, 31.12.2026\, 12 bis 19 Uhr\, und Freitag\, 01.01.2
+ 027\, 10 bis 16 Uhr\nAlle Infos laut Veranstalter: https://meinlev.de/term
+ in/jahreswechselretreat-im-zen-zentrum-2026-12-31/
+URL:https://meinlev.de/termin/jahreswechselretreat-im-zen-zentrum-2026-12-3
+ 1/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-26@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261231T190000
+SUMMARY:Silvesterparty in der Stadthalle Hitdorf
+LOCATION:Stadthalle Hitdorf\, Hitdorfer Straße 113
+DESCRIPTION:Donnerstag\, 31.12.2026\, 19 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/silvesterparty-in-der-stadthalle-hitdorf-2026-1
+ 2-31/
+URL:https://meinlev.de/termin/silvesterparty-in-der-stadthalle-hitdorf-2026
+ -12-31/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-27@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270102T140000
+SUMMARY:Spielenachmittag von Pride am Rhein
+LOCATION:Museum Morsbroich\, Gustav-Heinemann-Straße 80
+DESCRIPTION:Samstag\, 02.01.2027\, 14 bis 17 Uhr\nAlle Infos laut Veranstal
+ ter: https://meinlev.de/termin/pride-am-rhein-im-museum-morsbroich-2027-01
+ -02/
+URL:https://meinlev.de/termin/pride-am-rhein-im-museum-morsbroich-2027-01-0
+ 2/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-49@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270108T184500
+SUMMARY:Edelrather Whiskyrunde: Gute Vorsätze
+LOCATION:Notenschlüssel\, Friedrich-Ebert-Straße 122
+DESCRIPTION:Freitag\, 08.01.2027\, 18:45 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/edelrather-whiskyrunde-gute-vorsaetze-2027-01-0
+ 8/
+URL:https://meinlev.de/termin/edelrather-whiskyrunde-gute-vorsaetze-2027-01
+ -08/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-50@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270113T200000
+SUMMARY:Pub Quiz im Notenschlüssel
+LOCATION:Notenschlüssel\, Friedrich-Ebert-Straße 122
+DESCRIPTION:Mittwoch\, 13.01.2027\, 20 Uhr\nAlle Infos laut Veranstalter: h
+ ttps://meinlev.de/termin/pub-quiz-im-notenschluessel-2027-01-13/
+URL:https://meinlev.de/termin/pub-quiz-im-notenschluessel-2027-01-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-16@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Zusammen kochen mit der Ev. Kirchengemeinde Opladen
+LOCATION:Evangelische Kirchengemeinde Opladen
+DESCRIPTION:Samstag\, 23.01.2027\nAlle Infos laut Veranstalter: https://mei
+ nlev.de/termin/zusammen-kochen-mit-der-ev-kirchengemeinde-opladen-2027-01-
+ 23/
+URL:https://meinlev.de/termin/zusammen-kochen-mit-der-ev-kirchengemeinde-op
+ laden-2027-01-23/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-53@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270124T184500
+SUMMARY:Edelrather Whiskyrunde: Burns Night
+LOCATION:Notenschlüssel\, Friedrich-Ebert-Straße 122
+DESCRIPTION:Sonntag\, 24.01.2027\, 18:45 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/edelrather-whiskyrunde-burns-night-2027-01-24/
+URL:https://meinlev.de/termin/edelrather-whiskyrunde-burns-night-2027-01-24
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-54@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270130T153000
+SUMMARY:My own Whiskycabinet: Martin Heister
+LOCATION:Notenschlüssel\, Friedrich-Ebert-Straße 122
+DESCRIPTION:Samstag\, 30.01.2027\, 15:30 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/my-own-whiskycabinet-martin-heister-2027-01-30/
+URL:https://meinlev.de/termin/my-own-whiskycabinet-martin-heister-2027-01-3
+ 0/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-34@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270131T150000
+SUMMARY:Bingo in Hitdorf
+LOCATION:Fliedner Kirche\, Theodor-Fliedner-Straße 3
+DESCRIPTION:Sonntag\, 31.01.2027\, 15 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/bingo-in-hitdorf-2027-01-31/
+URL:https://meinlev.de/termin/bingo-in-hitdorf-2027-01-31/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-57@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270213T153000
+SUMMARY:Talk n Taste Vol. XXIII
+LOCATION:Notenschlüssel\, Friedrich-Ebert-Straße 122
+DESCRIPTION:Samstag\, 13.02.2027\, 15:30 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/talk-n-taste-vol-xxiii-2027-02-13/
+URL:https://meinlev.de/termin/talk-n-taste-vol-xxiii-2027-02-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-81@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270228T150000
+SUMMARY:Bingo in Hitdorf
+LOCATION:Fliedner Kirche\, Theodor-Fliedner-Straße 3
+DESCRIPTION:Sonntag\, 28.02.2027\, 15 bis 16:30 Uhr\nAlle Infos laut Verans
+ talter: https://meinlev.de/termin/bingo-in-hitdorf-2027-02-28/
+URL:https://meinlev.de/termin/bingo-in-hitdorf-2027-02-28/
+END:VEVENT
+END:VCALENDAR

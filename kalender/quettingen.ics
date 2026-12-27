@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mein Leverkusen: Quettingen
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gd-04@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Weihnachtsgottesdienste in Lützenkirchen und Quettingen (St. Mauri
+ nus und St. Marien)
+LOCATION:St. Maurinus und St. Maria Rosenkranzkönigin
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Freitag\, 01.01.2027\nAlle Infos 
+ laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in-lu
+ etzenkirchen-und-quettingen-st-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-luetzenkirchen-und
+ -quettingen-st-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-11@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Weihnachtsgottesdienste in Opladen\, Quettingen und Lützenkirchen 
+ (Evangelische Kirchengemeinde Opladen)
+LOCATION:Ev. Kirche Quettingen\, St. Anna Kapelle und Marianum
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Freitag\, 01.01.2027\nAlle Infos 
+ laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in-op
+ laden-quettingen-und-luetzenkir-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-opladen-quettingen
+ -und-luetzenkir-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-01@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261228T110000
+SUMMARY:Sternsingen 2027: Vorbereitungstreffen
+LOCATION:Pfarrsaal Quettingen
+DESCRIPTION:Montag\, 28.12.2026\, 11 bis 12:30 Uhr\nAlle Infos laut Veranst
+ alter: https://meinlev.de/termin/sternsingen-2027-vorbereitungstreffen-202
+ 6-12-28/
+URL:https://meinlev.de/termin/sternsingen-2027-vorbereitungstreffen-2026-12
+ -28/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-02@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270106
+SUMMARY:Sternsingen 2027: Die Sternsinger sind unterwegs
+LOCATION:Pfarrei St. Maurinus und Marien\, Lützenkirchen und Quettingen
+DESCRIPTION:Sonntag\, 03.01.2027 bis Dienstag\, 05.01.2027\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/sternsingen-2027-die-sternsinger-
+ sind-unterwegs-2027-01-03/
+URL:https://meinlev.de/termin/sternsingen-2027-die-sternsinger-sind-unterwe
+ gs-2027-01-03/
+END:VEVENT
+END:VCALENDAR

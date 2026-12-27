@@ -1,0 +1,362 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mein Leverkusen: Kinder und Familie
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:jf-63@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270103T140000
+SUMMARY:Familienführung und offene Familienwerkstatt im Museum Morsbroich
+LOCATION:Museum Morsbroich\, Gustav-Heinemann-Straße 80
+DESCRIPTION:Sonntag\, 03.01.2027\, 14 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/familienfuehrung-und-offene-familienwerkstatt-im-m
+ useum-mors-2027-01-03/
+URL:https://meinlev.de/termin/familienfuehrung-und-offene-familienwerkstatt
+ -im-museum-mors-2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:neu-37@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270105T160000
+SUMMARY:Aladin: das Musical
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Dienstag\, 05.01.2027\, 16 Uhr\nAlle Infos laut Veranstalter: h
+ ttps://meinlev.de/termin/aladin-das-musical-2027-01-05/
+URL:https://meinlev.de/termin/aladin-das-musical-2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-26@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270110T150000
+SUMMARY:Tanz-Workshop mit Of Curious Nature (14 bis 27 Jahre)
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Sonntag\, 10.01.2027\, 15 bis 18:30 Uhr\nAlle Infos laut Verans
+ talter: https://meinlev.de/termin/tanz-workshop-mit-of-curious-nature-14-b
+ is-27-jahre-2027-01-10/
+URL:https://meinlev.de/termin/tanz-workshop-mit-of-curious-nature-14-bis-27
+ -jahre-2027-01-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-31@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270122T160000
+SUMMARY:Eisvergnügen für coole Socken im NaturGut
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Freitag\, 22.01.2027\, 16 bis 18 Uhr\nAlle Infos laut Veranstal
+ ter: https://meinlev.de/termin/eisvergnuegen-fuer-coole-socken-im-naturgut
+ -2027-01-22/
+URL:https://meinlev.de/termin/eisvergnuegen-fuer-coole-socken-im-naturgut-2
+ 027-01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-71@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270128T153000
+SUMMARY:Mit allen Sinnen auf Wintertour (3 bis 6 Jahre)
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Donnerstag\, 28.01.2027\, 15:30 bis 17 Uhr\nAlle Infos laut Ver
+ anstalter: https://meinlev.de/termin/mit-allen-sinnen-auf-wintertour-3-bis
+ -6-jahre-2027-01-28/
+URL:https://meinlev.de/termin/mit-allen-sinnen-auf-wintertour-3-bis-6-jahre
+ -2027-01-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-72@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270130T100000
+SUMMARY:Raus in die Natur: Klirrende Kälte (Familien)
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Samstag\, 30.01.2027\, 10 bis 11:30 Uhr\nAlle Infos laut Verans
+ talter: https://meinlev.de/termin/raus-in-die-natur-klirrende-kaelte-famil
+ ien-2027-01-30/
+URL:https://meinlev.de/termin/raus-in-die-natur-klirrende-kaelte-familien-2
+ 027-01-30/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-73@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270203T153000
+SUMMARY:Wir feiern Waldkarneval (3 bis 6 Jahre)
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Mittwoch\, 03.02.2027\, 15:30 bis 17 Uhr\nAlle Infos laut Veran
+ stalter: https://meinlev.de/termin/wir-feiern-waldkarneval-3-bis-6-jahre-2
+ 027-02-03/
+URL:https://meinlev.de/termin/wir-feiern-waldkarneval-3-bis-6-jahre-2027-02
+ -03/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-74@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270214T160000
+SUMMARY:Kasperletheater im NaturGut
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Sonntag\, 14.02.2027\, 16 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/kasperletheater-im-naturgut-2027-02-14/
+URL:https://meinlev.de/termin/kasperletheater-im-naturgut-2027-02-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-75@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270217T153000
+SUMMARY:Klopf\, klopf! Wer steht vor Wanjas Tür? (3 bis 6 Jahre)
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Mittwoch\, 17.02.2027\, 15:30 bis 17 Uhr\nAlle Infos laut Veran
+ stalter: https://meinlev.de/termin/klopf-klopf-wer-steht-vor-wanjas-tuer-3
+ -bis-6-jahre-2027-02-17/
+URL:https://meinlev.de/termin/klopf-klopf-wer-steht-vor-wanjas-tuer-3-bis-6
+ -jahre-2027-02-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-76@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270219T180000
+SUMMARY:Nachtwanderung durch den Winterwald (Familien)
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Freitag\, 19.02.2027\, 18 bis 20 Uhr\nAlle Infos laut Veranstal
+ ter: https://meinlev.de/termin/nachtwanderung-durch-den-winterwald-familie
+ n-2027-02-19/
+URL:https://meinlev.de/termin/nachtwanderung-durch-den-winterwald-familien-
+ 2027-02-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-77@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270221T133000
+SUMMARY:MutReiferei und Mitmachbaustelle
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Sonntag\, 21.02.2027\, 13:30 bis 18 Uhr\nAlle Infos laut Verans
+ talter: https://meinlev.de/termin/mutreiferei-und-mitmachbaustelle-2027-02
+ -21/
+URL:https://meinlev.de/termin/mutreiferei-und-mitmachbaustelle-2027-02-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-35@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270221T180000
+SUMMARY:Händel on Hands
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Sonntag\, 21.02.2027\, 18 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/haendel-on-hands-2027-02-21/
+URL:https://meinlev.de/termin/haendel-on-hands-2027-02-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:jf-78@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270226T160000
+SUMMARY:Naturdruck und Stempel-Tricks (6 bis 10 Jahre)
+LOCATION:NaturGut Ophoven
+DESCRIPTION:Freitag\, 26.02.2027\, 16 bis 18 Uhr\nAlle Infos laut Veranstal
+ ter: https://meinlev.de/termin/naturdruck-und-stempel-tricks-6-bis-10-jahr
+ e-2027-02-26/
+URL:https://meinlev.de/termin/naturdruck-und-stempel-tricks-6-bis-10-jahre-
+ 2027-02-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-64@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270301T153000
+SUMMARY:Buntes Stempel-Abenteuer (3 bis 6 Jahre)
+LOCATION:NaturGut Ophoven\, Talstraße 62
+DESCRIPTION:Montag\, 01.03.2027\, 15:30 bis 17 Uhr\nAlle Infos laut Veranst
+ alter: https://meinlev.de/termin/buntes-stempel-abenteuer-3-bis-6-jahre-20
+ 27-03-01/
+URL:https://meinlev.de/termin/buntes-stempel-abenteuer-3-bis-6-jahre-2027-0
+ 3-01/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-65@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270305T160000
+SUMMARY:Sei kein Frosch! (6 bis 10 Jahre)
+LOCATION:NaturGut Ophoven\, Talstraße 62
+DESCRIPTION:Freitag\, 05.03.2027\, 16 bis 18 Uhr\nAlle Infos laut Veranstal
+ ter: https://meinlev.de/termin/sei-kein-frosch-6-bis-10-jahre-2027-03-05/
+URL:https://meinlev.de/termin/sei-kein-frosch-6-bis-10-jahre-2027-03-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-78@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270307T140000
+SUMMARY:Familienführung und offene Familienwerkstatt im Museum Morsbroich
+LOCATION:Museum Morsbroich\, Gustav-Heinemann-Straße 80
+DESCRIPTION:Sonntag\, 07.03.2027\, 14 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/familienfuehrung-und-offene-familienwerkstatt-im-m
+ useum-mors-2027-03-07/
+URL:https://meinlev.de/termin/familienfuehrung-und-offene-familienwerkstatt
+ -im-museum-mors-2027-03-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-66@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270307T160000
+SUMMARY:Kasperletheater im NaturGut
+LOCATION:NaturGut Ophoven\, Stauffenbergstraße 17
+DESCRIPTION:Sonntag\, 07.03.2027\, 16 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/kasperletheater-im-naturgut-2027-03-07/
+URL:https://meinlev.de/termin/kasperletheater-im-naturgut-2027-03-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-67@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270308T153000
+SUMMARY:Wir Fröschelein (3 bis 6 Jahre)
+LOCATION:NaturGut Ophoven\, Talstraße 62
+DESCRIPTION:Montag\, 08.03.2027\, 15:30 bis 17 Uhr\nAlle Infos laut Veranst
+ alter: https://meinlev.de/termin/wir-froeschelein-3-bis-6-jahre-2027-03-08/
+URL:https://meinlev.de/termin/wir-froeschelein-3-bis-6-jahre-2027-03-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-68@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270310T153000
+SUMMARY:Kleine Baustellenbande (3 bis 6 Jahre)
+LOCATION:NaturGut Ophoven\, Stauffenbergstraße 17
+DESCRIPTION:Mittwoch\, 10.03.2027\, 15:30 bis 17 Uhr\nAlle Infos laut Veran
+ stalter: https://meinlev.de/termin/kleine-baustellenbande-3-bis-6-jahre-20
+ 27-03-10/
+URL:https://meinlev.de/termin/kleine-baustellenbande-3-bis-6-jahre-2027-03-
+ 10/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-69@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270312T160000
+SUMMARY:Die faire Schoko-Werkstatt (6 bis 10 Jahre)
+LOCATION:NaturGut Ophoven\, Stauffenbergstraße 17
+DESCRIPTION:Freitag\, 12.03.2027\, 16 bis 18 Uhr\nAlle Infos laut Veranstal
+ ter: https://meinlev.de/termin/die-faire-schoko-werkstatt-6-bis-10-jahre-2
+ 027-03-12/
+URL:https://meinlev.de/termin/die-faire-schoko-werkstatt-6-bis-10-jahre-202
+ 7-03-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-70@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270314T110000
+SUMMARY:Schatzsuche mit GPS (Familien)
+LOCATION:NaturGut Ophoven\, Stauffenbergstraße 17
+DESCRIPTION:Sonntag\, 14.03.2027\, 11 bis 13:30 Uhr\nAlle Infos laut Verans
+ talter: https://meinlev.de/termin/schatzsuche-mit-gps-familien-2027-03-14/
+URL:https://meinlev.de/termin/schatzsuche-mit-gps-familien-2027-03-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-71@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270314T133000
+SUMMARY:MutReiferei und Mitmachbaustelle: DoppelSpaß
+LOCATION:NaturGut Ophoven\, Stauffenbergstraße 17
+DESCRIPTION:Sonntag\, 14.03.2027\, 13:30 bis 18 Uhr\nAlle Infos laut Verans
+ talter: https://meinlev.de/termin/mutreiferei-und-mitmachbaustelle-doppels
+ pass-2027-03-14/
+URL:https://meinlev.de/termin/mutreiferei-und-mitmachbaustelle-doppelspass-
+ 2027-03-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-73@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270316T153000
+SUMMARY:Regenbogentag (3 bis 6 Jahre)
+LOCATION:NaturGut Ophoven\, Talstraße 62
+DESCRIPTION:Dienstag\, 16.03.2027\, 15:30 bis 17 Uhr\nAlle Infos laut Veran
+ stalter: https://meinlev.de/termin/regenbogentag-3-bis-6-jahre-2027-03-16/
+URL:https://meinlev.de/termin/regenbogentag-3-bis-6-jahre-2027-03-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-74@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270318T153000
+SUMMARY:Waldwichtels Frühlingsfest (3 bis 6 Jahre)
+LOCATION:NaturGut Ophoven\, Talstraße 62
+DESCRIPTION:Donnerstag\, 18.03.2027\, 15:30 bis 17 Uhr\nAlle Infos laut Ver
+ anstalter: https://meinlev.de/termin/waldwichtels-fruehlingsfest-3-bis-6-j
+ ahre-2027-03-18/
+URL:https://meinlev.de/termin/waldwichtels-fruehlingsfest-3-bis-6-jahre-202
+ 7-03-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-75@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270326
+SUMMARY:Osterferien im NaturGut: Luftschlösser und Traumhäuser (6 bis 10 
+ Jahre)
+LOCATION:NaturGut Ophoven\, Stauffenbergstraße 17
+DESCRIPTION:Montag\, 22.03.2027 bis Donnerstag\, 25.03.2027\, jeweils 9 bis
+  14:30 Uhr\nAlle Infos laut Veranstalter: https://meinlev.de/termin/osterf
+ erien-im-naturgut-luftschloesser-und-traumhaeuser-6-bi-2027-03-22/
+URL:https://meinlev.de/termin/osterferien-im-naturgut-luftschloesser-und-tr
+ aumhaeuser-6-bi-2027-03-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-76@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:Osterferien im NaturGut: Frühlingswild und kunterbunt! (6 bis 10 J
+ ahre)
+LOCATION:NaturGut Ophoven\, Talstraße 62
+DESCRIPTION:Dienstag\, 30.03.2027 bis Freitag\, 02.04.2027\, jeweils 9 bis 
+ 14:30 Uhr\nAlle Infos laut Veranstalter: https://meinlev.de/termin/osterfe
+ rien-im-naturgut-fruehlingswild-und-kunterbunt-6-bis-2027-03-30/
+URL:https://meinlev.de/termin/osterferien-im-naturgut-fruehlingswild-und-ku
+ nterbunt-6-bis-2027-03-30/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-40@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270404T110000
+SUMMARY:Dampfbahn Leverkusen: erster Fahrtag
+LOCATION:Stadtpark Wiesdorf
+DESCRIPTION:Sonntag\, 04.04.2027\, 11 bis 17 Uhr\nAlle Infos laut Veranstal
+ ter: https://meinlev.de/termin/dampfbahn-leverkusen-erster-fahrtag-2027-04
+ -04/
+URL:https://meinlev.de/termin/dampfbahn-leverkusen-erster-fahrtag-2027-04-0
+ 4/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-84@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270404T140000
+SUMMARY:Familienführung und offene Familienwerkstatt im Museum Morsbroich
+LOCATION:Museum Morsbroich\, Gustav-Heinemann-Straße 80
+DESCRIPTION:Sonntag\, 04.04.2027\, 14 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/familienfuehrung-und-offene-familienwerkstatt-im-m
+ useum-mors-2027-04-04/
+URL:https://meinlev.de/termin/familienfuehrung-und-offene-familienwerkstatt
+ -im-museum-mors-2027-04-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-28@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270425T160000
+SUMMARY:stARTfestival: Familienkonzert Krachmacher mit dem Ardemus Quartett
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Sonntag\, 25.04.2027\, 16 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/startfestival-familienkonzert-krachmacher-mit-dem-
+ ardemus-qu-2027-04-25/
+URL:https://meinlev.de/termin/startfestival-familienkonzert-krachmacher-mit
+ -dem-ardemus-qu-2027-04-25/
+END:VEVENT
+END:VCALENDAR

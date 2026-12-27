@@ -1,0 +1,268 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mein Leverkusen: Kirche und Gemeinde
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gd-12@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+SUMMARY:Weihnachtsgottesdienste in Bergisch Neukirchen (Evangelische Kirche
+ ngemeinde Bergisch Neukirchen)
+LOCATION:Ev. Kirche Bergisch Neukirchen\, Burscheider Straße 71
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Sonntag\, 27.12.2026\nAlle Infos 
+ laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in-be
+ rgisch-neukirchen-evangelische-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-bergisch-neukirche
+ n-evangelische-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-13@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270101
+SUMMARY:Weihnachtsgottesdienste in Hitdorf (Fliednerkirche\, Evangelische K
+ irchengemeinde Monheim)
+LOCATION:Fliednerkirche\, Theodor-Fliedner-Straße 3
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Donnerstag\, 31.12.2026\nAlle Inf
+ os laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in
+ -hitdorf-fliednerkirche-evangelisc-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-hitdorf-fliednerki
+ rche-evangelisc-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-04@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Weihnachtsgottesdienste in Lützenkirchen und Quettingen (St. Mauri
+ nus und St. Marien)
+LOCATION:St. Maurinus und St. Maria Rosenkranzkönigin
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Freitag\, 01.01.2027\nAlle Infos 
+ laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in-lu
+ etzenkirchen-und-quettingen-st-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-luetzenkirchen-und
+ -quettingen-st-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-05@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Weihnachtsgottesdienste in Opladen und Bergisch Neukirchen (Pfarrei
+  St. Remigius)
+LOCATION:St. Remigius · St. Michael · St. Elisabeth · St. Engelbert · H
+ eilige Drei Könige
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Freitag\, 01.01.2027\nAlle Infos 
+ laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in-op
+ laden-und-bergisch-neukirchen-p-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-opladen-und-bergis
+ ch-neukirchen-p-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-11@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Weihnachtsgottesdienste in Opladen\, Quettingen und Lützenkirchen 
+ (Evangelische Kirchengemeinde Opladen)
+LOCATION:Ev. Kirche Quettingen\, St. Anna Kapelle und Marianum
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Freitag\, 01.01.2027\nAlle Infos 
+ laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in-op
+ laden-quettingen-und-luetzenkir-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-opladen-quettingen
+ -und-luetzenkir-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-09@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270101
+SUMMARY:Weihnachtsgottesdienste in Rheindorf und Bürrig (Evangelische Kirc
+ hengemeinde an Dhünn\, Wupper und Rhein)
+LOCATION:Hoffnungskirche Rheindorf und Petruskirche Bürrig
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Donnerstag\, 31.12.2026\nAlle Inf
+ os laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in
+ -rheindorf-und-buerrig-evangelisch-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-rheindorf-und-buer
+ rig-evangelisch-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-02@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Weihnachtsgottesdienste in Rheindorf und Hitdorf (Pfarrei St. Aldeg
+ undis)
+LOCATION:St. Aldegundis · Zum Heiligen Kreuz · St. Stephanus Hitdorf
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Freitag\, 01.01.2027\nAlle Infos 
+ laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in-rh
+ eindorf-und-hitdorf-pfarrei-st-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-rheindorf-und-hitd
+ orf-pfarrei-st-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-07@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270101
+SUMMARY:Weihnachtsgottesdienste in Schlebusch (Evangelische Kirchengemeinde
+  Leverkusen-Schlebusch)
+LOCATION:Friedenskirche Waldsiedlung und Kirche Auf dem Blauen Berg
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Donnerstag\, 31.12.2026\nAlle Inf
+ os laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in
+ -schlebusch-evangelische-kirchenge-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-schlebusch-evangel
+ ische-kirchenge-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-01@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Weihnachtsgottesdienste in Schlebusch\, Steinbüchel\, Manfort und 
+ Alkenrath (Seelsorgebereich Leverkusen Südost)
+LOCATION:Katholische Kirchen im Seelsorgebereich Südost
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Freitag\, 01.01.2027\nAlle Infos 
+ laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in-sc
+ hlebusch-steinbuechel-manfort-u-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-schlebusch-steinbu
+ echel-manfort-u-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-08@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270101
+SUMMARY:Weihnachtsgottesdienste in Steinbüchel (Evangelische Kirchengemein
+ de Leverkusen-Steinbüchel)
+LOCATION:Gemeindezentrum Steinbüchel und Friedenskirche Schlebusch
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Donnerstag\, 31.12.2026\nAlle Inf
+ os laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in
+ -steinbuechel-evangelische-kirchen-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-steinbuechel-evang
+ elische-kirchen-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-06@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270101
+SUMMARY:Weihnachtsgottesdienste in Wiesdorf und Manfort (Evangelische Kirch
+ engemeinde Leverkusen-Mitte)
+LOCATION:Christuskirche und Johanneskirche
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Donnerstag\, 31.12.2026\nAlle Inf
+ os laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in
+ -wiesdorf-und-manfort-evangelische-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-wiesdorf-und-manfo
+ rt-evangelische-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:gd-03@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270102
+SUMMARY:Weihnachtsgottesdienste in Wiesdorf\, Bürrig und Küppersteg (Pfar
+ rei St. Stephanus)
+LOCATION:St. Hildegard · Christus König · Herz Jesu · St. Antonius · S
+ t. Stephanus Bürrig
+DESCRIPTION:Donnerstag\, 24.12.2026\, bis Freitag\, 01.01.2027\nAlle Infos 
+ laut Veranstalter: https://meinlev.de/termin/weihnachtsgottesdienste-in-wi
+ esdorf-buerrig-und-kueppersteg-2026-12-24/
+URL:https://meinlev.de/termin/weihnachtsgottesdienste-in-wiesdorf-buerrig-u
+ nd-kueppersteg-2026-12-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-23@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261227T100000
+SUMMARY:Gottesdienst „Von guten Mächten wunderbar geborgen“
+LOCATION:Christuskirche\, Dönhoffstraße 2
+DESCRIPTION:Sonntag\, 27.12.2026\, 10 Uhr\nAlle Infos laut Veranstalter: ht
+ tps://meinlev.de/termin/weihnachtsliedersingen-in-der-christuskirche-2026-
+ 12-27/
+URL:https://meinlev.de/termin/weihnachtsliedersingen-in-der-christuskirche-
+ 2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-01@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261228T110000
+SUMMARY:Sternsingen 2027: Vorbereitungstreffen
+LOCATION:Pfarrsaal Quettingen
+DESCRIPTION:Montag\, 28.12.2026\, 11 bis 12:30 Uhr\nAlle Infos laut Veranst
+ alter: https://meinlev.de/termin/sternsingen-2027-vorbereitungstreffen-202
+ 6-12-28/
+URL:https://meinlev.de/termin/sternsingen-2027-vorbereitungstreffen-2026-12
+ -28/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-25@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20261231T180000
+SUMMARY:Taizé-Abend zum Jahresende
+LOCATION:Christuskirche\, Dönhoffstraße 2
+DESCRIPTION:Donnerstag\, 31.12.2026\, 18 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/taize-abend-zum-jahresende-2026-12-31/
+URL:https://meinlev.de/termin/taize-abend-zum-jahresende-2026-12-31/
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-02@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270106
+SUMMARY:Sternsingen 2027: Die Sternsinger sind unterwegs
+LOCATION:Pfarrei St. Maurinus und Marien\, Lützenkirchen und Quettingen
+DESCRIPTION:Sonntag\, 03.01.2027 bis Dienstag\, 05.01.2027\nAlle Infos laut
+  Veranstalter: https://meinlev.de/termin/sternsingen-2027-die-sternsinger-
+ sind-unterwegs-2027-01-03/
+URL:https://meinlev.de/termin/sternsingen-2027-die-sternsinger-sind-unterwe
+ gs-2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-35@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270207T111100
+SUMMARY:Familiengottesdienst am Karnevalssonntag
+LOCATION:Christuskirche\, Dönhoffstraße 2
+DESCRIPTION:Sonntag\, 07.02.2027\, 11:11 Uhr\nAlle Infos laut Veranstalter:
+  https://meinlev.de/termin/familiengottesdienst-am-karnevalssonntag-2027-0
+ 2-07/
+URL:https://meinlev.de/termin/familiengottesdienst-am-karnevalssonntag-2027
+ -02-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:v-36@meinlev.de
+DTSTAMP:20261227T133759Z
+DTSTART;TZID=Europe/Berlin:20270211T193000
+SUMMARY:Rilke-Abend: Und das Lied bleibt schön
+LOCATION:Christuskirche\, Dönhoffstraße 2
+DESCRIPTION:Donnerstag\, 11.02.2027\, 19:30 Uhr\nAlle Infos laut Veranstalt
+ er: https://meinlev.de/termin/rilke-abend-und-das-lied-bleibt-schoen-2027-
+ 02-11/
+URL:https://meinlev.de/termin/rilke-abend-und-das-lied-bleibt-schoen-2027-0
+ 2-11/
+END:VEVENT
+END:VCALENDAR

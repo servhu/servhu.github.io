@@ -1151,3 +1151,19 @@ footer .soz svg { width: 18px; height: 18px; }
 .blick .preis-info { display: grid; gap: 2px; margin: 0; padding: 12px 0 2px; border-top: 1.5px dashed var(--line); grid-column: 1 / -1; }
 .blick .preis-info b { font-size: 17px; }
 .blick .preis-info small { color: var(--muted); font-size: 13.5px; line-height: 1.4; }
+
+/* Portal-Vergleich 27.12.2026, Punkt 5: Mehr von diesem Veranstalter */
+.mehr-org { margin-top: 26px; }
+.mehr-org h2 { font-size: 26px; margin-bottom: 10px; }
+.mehr-org-link { margin: 12px 0 0; font-weight: 600; }
+.linkknopf { background: none; border: 0; padding: 0; font: inherit; color: var(--blue, #0047ab); text-decoration: underline; cursor: pointer; }
+.abo-liste li { margin: 4px 0; }
+
+/* Portal-Vergleich 27.12.2026, Punkt 6: Tagesleiste */
+.tagesleiste { display: flex; gap: 6px; overflow-x: auto; padding: 6px 0 2px; margin-top: 6px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.tagesleiste::-webkit-scrollbar { display: none; }
+.tagesleiste .chip.tagchip { flex: 0 0 auto; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-width: 50px; padding: 6px 8px; line-height: 1.1; }
+.tagesleiste .chip.tagchip i { font-style: normal; font-size: 12px; font-weight: 700; opacity: .8; }
+.tagesleiste .chip.tagchip b { font-size: 14px; }
+.kal-abo { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 14px 0 0; font-size: 15px; }
+.kal-abo a { font-weight: 600; }
