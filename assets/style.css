@@ -1077,3 +1077,21 @@ picture{display:contents}
 .vorbei-banner { background: #ffe9a8; color: #3a2e00; border-bottom: 1px solid #e8cf7a; }
 .vorbei-banner .wrap { padding-top: 12px; padding-bottom: 12px; font-size: 16px; line-height: 1.4; }
 .vorbei-banner b { font-weight: 800; }
+
+/* Folge-uns-Links (27.12.2026) */
+footer .fl-soz { display: grid; gap: 8px; margin-top: 8px; }
+footer .fl-soz ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+footer .fl-soz li { display: flex; align-items: center; gap: 6px; }
+footer .fl-soz li span { color: #dce7ff; font-size: 13.5px; margin-right: 2px; }
+footer .soz { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; color: #fff; text-decoration: none; }
+footer .soz.wa { background: #1f8f4a; }
+footer .soz.ig { background: linear-gradient(45deg, #f58529, #dd2a7b 55%, #8134af); }
+footer .soz:hover { filter: brightness(1.12); }
+footer .soz svg { width: 18px; height: 18px; }
+.nichts-kan { list-style: none; margin: 2px 0 0; padding: 0; display: grid; gap: 8px; }
+@media (min-width: 760px) { .nichts-kan { grid-template-columns: 1fr 1fr; } }
+.nichts-kan li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; background: rgba(255,255,255,.09); border-radius: 14px; padding: 10px 12px; }
+.nichts-kan b { color: #fff; font-size: 16px; }
+.nk-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.nk-btns .btn svg { width: 1.2em; height: 1.2em; flex: none; }
+.nichts .nk-mehr a { color: #ffd166; font-weight: 700; }
