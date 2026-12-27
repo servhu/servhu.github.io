@@ -105,7 +105,7 @@
       '<div class="body"><p class="wz">' + esc(wzeile(t)) + "</p>" +
       '<h3><a href="' + U("termin/" + t.slug + "/") + '">' + esc(t.t) + "</a></h3>" +
       '<p class="ort">' + ico("i-pin") + "<span><b>" + esc(ven) + "</b>" + (stl ? " · " + stl : "") + "</span></p>" +
-      '<p class="sub"><span class="kat">' + ico(DATA.katicon[t.kat]) + esc(DATA.kat[t.kat]) + '</span><span class="badge" data-badge hidden></span></p></div>' +
+      '<p class="sub"><span class="kat">' + ico(DATA.katicon[t.kat]) + esc(DATA.kat[t.kat]) + '</span>' + (t.p ? '<span class="preis' + (/frei/i.test(t.p) ? " frei" : "") + '">' + esc(t.p) + "</span>" : "") + '<span class="badge" data-badge hidden></span></p></div>' +
       '<button type="button" class="merk herz" data-merk="' + t.id + '" aria-pressed="false">' + ico("i-heart") + '<span class="sr">Merken</span></button></li>';
   }
 
@@ -119,9 +119,12 @@
     if (s === TODAY) return [1, "1" + z];
     var morgen = addDays(TODAY, 1);
     if (s === morgen) return [2, "2" + z];
-    if (s < TODAY) return [3, "3" + e];
+    if (s < TODAY) return [3, "3" + (laengerNeben(li) ? "1" : "0") + e];
     return [4, "4" + s + z];
   }
+  /* Portal-Vergleich 27.12.: Sammel-Eintraege (Gottesdienste, Telefon-Hilfen) laufen lang, sind aber selten das Ziel: hinten im Block "Läuft noch länger" */
+  function laengerNeben(li) { var id = li.getAttribute("data-id") || ""; return li.getAttribute("data-kat") === "kirche" || /^(hf|gd)-/.test(id); }
+  var LAENGER_MAX = 4;
   function sortier(ul) {
     var karten = $$(":scope > li.card", ul), pos = {};
     karten.forEach(function (li, i) { pos[li.getAttribute("data-id")] = i; li.__rang = rang(li); });
@@ -132,10 +135,12 @@
   function gruppen(ul) {
     $$(":scope > li.tagkopf", ul).forEach(function (x) { x.remove(); });
     sortier(ul);
-    var last = "";
+    var last = "", lg = [], kompakt = ul.__kompakt !== false;
     $$(":scope > li.card", ul).forEach(function (li) {
+      li.classList.remove("eingeklappt");
       if (li.hidden) return;
       var s = li.getAttribute("data-start"), r = li.__rang[0], key, label;
+      if (r === 3) lg.push(li);
       if (r === 9) { key = "vorbei"; label = "Schon vorbei"; }
       else if (r === 0) { key = "jetzt"; label = "Läuft gerade"; }
       else if (r === 3) { key = "laenger"; label = "Läuft noch länger"; }
@@ -145,6 +150,16 @@
         ul.insertBefore(h, li); last = key;
       }
     });
+    /* "Läuft noch länger" kurz halten (Portal-Vergleich 27.12.): die ersten 4 zeigen, Rest per Knopf; alle Karten bleiben im HTML */
+    if (kompakt && lg.length > LAENGER_MAX + 1) {
+      var offen = !!ul.__laengerOffen;
+      lg.forEach(function (li, i) { if (i >= LAENGER_MAX && !offen) li.classList.add("eingeklappt"); });
+      var m = document.createElement("li"); m.className = "tagkopf laenger-mehr";
+      m.innerHTML = '<button type="button" class="laenger-knopf" aria-expanded="' + (offen ? "true" : "false") + '">' +
+        (offen ? "Weniger laufende Angebote zeigen" : "Alle " + lg.length + " laufenden Angebote anzeigen") + "</button>";
+      $("button", m).addEventListener("click", function () { ul.__laengerOffen = !offen; gruppen(ul); });
+      lg[lg.length - 1].after(m);
+    }
   }
 
   /* ---------- Status und Ausblenden ---------- */
@@ -298,6 +313,55 @@
       var wann = { heute: " heute", morgen: " morgen", we: " am Wochenende", "7": " in den nächsten 7 Tagen" }[S.zeit] || "";
       return was + wo + wann;
     }
+    /* Portal-Vergleich 27.12.: angeheftete Leiste mit aktiven Filtern (ohne Zahlen) und Monats-Sprungleiste; die Karten bleiben im HTML */
+    var MON = ["Jan", "Feb", "März", "Apr", "Mai", "Juni", "Juli", "Aug", "Sep", "Okt", "Nov", "Dez"];
+    var leiste = form.nextElementSibling && form.nextElementSibling.classList.contains("listen-leiste") ? form.nextElementSibling : null;
+    if (!leiste) {
+      leiste = document.createElement("div"); leiste.className = "listen-leiste"; leiste.hidden = true;
+      leiste.innerHTML = '<div class="aktiv" data-aktiv></div><nav class="monate" aria-label="Zu Monat springen" data-monate></nav>' +
+        '<button type="button" class="nach-oben" data-zumfilter>Filter ändern</button>';
+      form.after(leiste);
+      leiste.addEventListener("click", function (ev) {
+        var w = ev.target.closest("[data-weg]");
+        if (w) {
+          var k = w.getAttribute("data-weg");
+          if (k === "zeit") S.zeit = "alle"; else if (k === "vorbei") S.vorbei = false; else S[k] = "";
+          sync(); run(true); return;
+        }
+        var m = ev.target.closest("[data-monat]");
+        if (m) {
+          ev.preventDefault();
+          var ziel = document.getElementById("monat-" + m.getAttribute("data-monat"));
+          if (ziel) ziel.scrollIntoView({ behavior: "smooth", block: "start" });
+          return;
+        }
+        if (ev.target.closest("[data-zumfilter]")) form.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
+    function aktivChips() {
+      var c = [];
+      if (S.q) c.push(["q", "„" + S.q + "“"]);
+      if (S.zeit && S.zeit !== "alle") c.push(["zeit", { heute: "Heute", morgen: "Morgen", we: "Wochenende", "7": "Nächste 7 Tage" }[S.zeit] || S.zeit]);
+      if (S.st) c.push(["st", S.st]);
+      if (S.kat) c.push(["kat", DATA.kat[S.kat] || S.kat]);
+      if (S.ab) c.push(["ab", "ab " + S.ab.split("-").reverse().join(".")]);
+      if (S.vorbei) c.push(["vorbei", "mit vergangenen"]);
+      return c.map(function (x) { return '<button type="button" class="chip aktiv-chip" data-weg="' + x[0] + '"><span>' + esc(x[1]) + '</span><span class="weg" aria-hidden="true">×</span><span class="sr">entfernen</span></button>'; }).join("");
+    }
+    function monate() {
+      var seen = {}, list = [], curM = TODAY.slice(0, 7);
+      $$(":scope > li.tagkopf", ul).forEach(function (h) { h.removeAttribute("id"); });
+      $$(":scope > li", ul).forEach(function (li, i, all) {
+        if (!li.classList.contains("tagkopf") || li.classList.contains("laenger-mehr")) return;
+        var nx = li.nextElementSibling; while (nx && (nx.hidden || nx.classList.contains("tagkopf"))) nx = nx.nextElementSibling;
+        if (!nx || !nx.classList.contains("card") || nx.__rang[0] === 9) return;
+        var m = nx.__rang[0] === 4 ? nx.getAttribute("data-start").slice(0, 7) : curM;
+        if (seen[m]) return; seen[m] = 1; li.id = "monat-" + m; list.push(m);
+      });
+      if (list.length < 2) return "";
+      var jahr = TODAY.slice(0, 4);
+      return list.map(function (m) { var y = m.slice(0, 4), mo = +m.slice(5, 7) - 1; return '<a href="#monat-' + m + '" data-monat="' + m + '">' + MON[mo] + (y !== jahr && mo === 0 ? " " + y : "") + "</a>"; }).join("");
+    }
     function run(push) {
       var words = norm(S.q).split(" ").filter(Boolean), rg = range(S.zeit), n = 0;
       $$("li.card", ul).forEach(function (li) {
@@ -312,7 +376,12 @@
       });
       $("[data-zaehler]", form).textContent = n ? ueberschrift() : "";
       var leer = $("[data-leer]", rootEl); if (leer) leer.hidden = n > 0;
+      ul.__kompakt = !S.q && !S.kat;
       gruppen(ul);
+      var ak = aktivChips(), mo = n ? monate() : "";
+      $("[data-aktiv]", leiste).innerHTML = ak; $("[data-monate]", leiste).innerHTML = mo;
+      $("[data-aktiv]", leiste).hidden = !ak; $("[data-monate]", leiste).hidden = !mo;
+      leiste.hidden = !ak && !mo;
       if (push && !PREVIEW) {
         var qs = []; ["q", "zeit", "st", "kat", "ab"].forEach(function (k) { if (S[k] && S[k] !== "alle") qs.push(k + "=" + encodeURIComponent(S[k])); });
         try { history.replaceState(null, "", location.pathname + (qs.length ? "?" + qs.join("&") : "")); } catch (e) { }

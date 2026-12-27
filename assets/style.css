@@ -1095,3 +1095,59 @@ footer .soz svg { width: 18px; height: 18px; }
 .nk-btns { display: flex; flex-wrap: wrap; gap: 6px; }
 .nk-btns .btn svg { width: 1.2em; height: 1.2em; flex: none; }
 .nichts .nk-mehr a { color: #ffd166; font-weight: 700; }
+
+/* Portal-Vergleich 27.12.2026: Suche und Schnellwahl ohne Scrollen sichtbar */
+@media (min-width: 800px) {
+  .slider[data-slider] .slide .foto > .wrap { min-height: clamp(250px, calc(100svh - 105px - 315px), 540px) !important; }
+}
+@media (max-width: 799px) {
+  .slider[data-slider] .slide .foto > .wrap { min-height: clamp(190px, calc(100svh - 83px - 470px), 460px) !important; }
+}
+.finder { padding-top: 10px !important; }
+.finder-card { padding: 16px 24px 16px !important; }
+.finder-card h1 { font-size: clamp(24px, 5vw, 34px) !important; }
+.finder-card .sub { font-size: 15.5px; margin-top: 4px; }
+.finder-card .suche { margin-top: 12px !important; }
+.finder-card .hero-chips { margin-top: 10px; }
+@media (max-height: 760px) and (min-width: 800px) { .finder-card .sub { display: none; } }
+@media (max-width: 799px) {
+  .finder-card .hero-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .finder-card .hero-chips::-webkit-scrollbar { display: none; }
+  .finder-card .hero-chips .quick { flex: none; }
+}
+@media (max-width: 799px) and (max-height: 760px) { .finder-card .sub { display: none; } }
+
+/* Portal-Vergleich 27.12.2026: "Läuft noch länger" eingeklappt */
+.list .card.eingeklappt { display: none !important; }
+.tagkopf.laenger-mehr { margin: 6px 0 4px; }
+.laenger-knopf { background: #fff; border: 1.5px solid var(--line); color: var(--ink); font-weight: 700; font-size: 15px; padding: 10px 18px; border-radius: 999px; cursor: pointer; font-family: inherit; }
+.laenger-knopf:hover { border-color: var(--blue); background: #e6efff; }
+
+/* Portal-Vergleich 27.12.2026: angeheftete Leiste über langen Listen (aktive Filter, Monate) */
+.listen-leiste { position: sticky; top: 0; z-index: 25; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 10px -4px 0; padding: 8px 4px; background: rgba(250,247,240,.96); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+.listen-leiste[hidden] { display: none; }
+.listen-leiste .aktiv { display: flex; flex-wrap: wrap; gap: 6px; }
+.listen-leiste .aktiv[hidden], .listen-leiste .monate[hidden] { display: none; }
+.aktiv-chip { padding: 6px 10px 6px 12px; font-size: 14px; background: var(--blue-dd); border-color: var(--blue-dd); color: #fff; }
+.aktiv-chip:hover { background: #0b2a6b; border-color: #0b2a6b; }
+.aktiv-chip .weg { font-size: 17px; line-height: 1; opacity: .85; }
+.listen-leiste .monate { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; flex: 1 1 auto; min-width: 0; }
+.listen-leiste .monate::-webkit-scrollbar { display: none; }
+.listen-leiste .monate a { flex: none; padding: 6px 11px; border-radius: 999px; font-weight: 700; font-size: 14.5px; color: var(--ink); text-decoration: none; background: #fff; border: 1.5px solid var(--line); }
+.listen-leiste .monate a:hover { border-color: var(--blue); background: #e6efff; }
+.listen-leiste .nach-oben { flex: none; margin-left: auto; background: none; border: 0; color: var(--blue-d); font: inherit; font-size: 14px; font-weight: 700; text-decoration: underline; cursor: pointer; padding: 4px; }
+.list .tagkopf[id] { scroll-margin-top: 70px; }
+
+/* Portal-Vergleich 27.12.2026: Preis nur, wenn der Veranstalter ihn nennt */
+.card .sub .preis { display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px; background: #f6f1e6; border: 1px solid #ece3d0; font-weight: 700; font-size: 13px; color: var(--ink); white-space: nowrap; }
+.card .sub .preis.frei { background: #e7f6ea; border-color: #bfe5c7; color: #17602a; }
+@media (max-width: 799px) {
+  .listen-leiste { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 6px; margin: 10px -16px 0; padding: 8px 16px; }
+  .listen-leiste::-webkit-scrollbar { display: none; }
+  .listen-leiste .aktiv { flex-wrap: nowrap; flex: none; }
+  .listen-leiste .monate { overflow: visible; flex: none; }
+  .listen-leiste .nach-oben { margin-left: 4px; }
+}
+.blick .preis-info { display: grid; gap: 2px; margin: 0; padding: 12px 0 2px; border-top: 1.5px dashed var(--line); grid-column: 1 / -1; }
+.blick .preis-info b { font-size: 17px; }
+.blick .preis-info small { color: var(--muted); font-size: 13.5px; line-height: 1.4; }
