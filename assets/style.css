@@ -1215,3 +1215,21 @@ footer .fk:hover, footer .fk:focus-visible { filter: brightness(1.08); }
 @media (max-width: 520px) { footer .fl-kacheln { gap: 8px; } footer .fl-kacheln li { padding: 10px; gap: 6px; } footer .fk { font-size: 13px; padding: 7px 6px; gap: 5px; min-height: 40px; } footer .fk svg { width: 16px; height: 16px; } }
 @media (min-width: 960px) { footer .fl-kacheln { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 339px) { footer .fl-kacheln { grid-template-columns: 1fr; } }
+/* E5 Gewinnspiel-Folie */
+.slide.v10.sf-gw .leiste { background: #5c4300; }
+.slide.v10.sf-gw .kl-det { color: #5c4300; }
+.slide.v10.sf-gw .kl li .ico { color: #ffd76a; }
+.slide.v10.sf-gw .eyebrow { background: #fff; color: #5c4300; }
+.slide.v10.sf-gw .foto .bg { background-size: cover; background-position: center; }
+.slide.v10.sf-gw .foto::after { background: linear-gradient(90deg, rgba(40,28,0,.82) 0%, rgba(40,28,0,.55) 45%, rgba(40,28,0,0) 70%); }
+.slide.v10.sf-gw .gw-bild { position: absolute; z-index: -1; top: 50%; right: max(24px, calc((100% - 1180px) / 2)); transform: translateY(-50%); height: 88%; aspect-ratio: 1; border-radius: 14px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.slide.v10.sf-gw .gw-bild img { width: 100%; height: 100%; display: block; }
+.slide.v10.sf-gw .text { max-width: min(560px, 52%); }
+@media (max-width: 799px) {
+  .slide.v10.sf-gw .foto .wrap { min-height: 500px; padding-top: 230px; }
+  .slide.v10.sf-gw .gw-bild { top: 14px; right: auto; left: 50%; transform: translateX(-50%); height: 200px; }
+  .slide.v10.sf-gw .foto::after { background: linear-gradient(180deg, rgba(40,28,0,0) 40%, rgba(40,28,0,.85) 58%); }
+  .slide.v10.sf-gw h2 { font-size: 28px; line-height: 1.15; }
+  .slide.v10.sf-gw .sl-titel { font-size: 15px; }
+  .slide.v10.sf-gw .text { max-width: none; }
+}
