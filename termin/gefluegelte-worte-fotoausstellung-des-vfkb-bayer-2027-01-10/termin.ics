@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-45@meinlev.de
+DTSTAMP:20261228T080000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270118
+SUMMARY:Geflügelte Worte: Fotoausstellung des VFkB Bayer
+LOCATION:Industriemuseum Freudenthaler Sensenhammer\, Freudenthal 68
+DESCRIPTION:Sonntag\, 10.01.2027\, bis Sonntag\, 17.01.2027 (Museum öffnet wieder am 10.01.2027)\nMehr Infos: https://meinlev.de/termin/gefluegelte-worte-fotoausstellung-des-vfkb-bayer-2027-01-10/
+URL:https://meinlev.de/termin/gefluegelte-worte-fotoausstellung-des-vfkb-bayer-2027-01-10/
+END:VEVENT
+END:VCALENDAR
