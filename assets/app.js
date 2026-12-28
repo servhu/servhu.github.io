@@ -713,3 +713,5 @@
   function start() { mitServerzeit(function () { init(document); }); }
   if (!PREVIEW) { if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start(); }
 })();
+/* E5 Aktuell-Hinweis */
+(function(){try{var d=new Date(),t=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'}).format(d);document.querySelectorAll('.akt-box[data-bis]').forEach(function(b){if(t>=b.getAttribute('data-von')&&t<=b.getAttribute('data-bis'))b.hidden=false;});}catch(e){}})();
