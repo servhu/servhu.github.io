@@ -717,3 +717,28 @@
 (function(){try{var d=new Date(),t=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'}).format(d);document.querySelectorAll('.akt-box[data-bis]').forEach(function(b){if(t>=b.getAttribute('data-von')&&t<=b.getAttribute('data-bis'))b.hidden=false;});}catch(e){}})();
 /* E5 Gewinnspiel-Kasten */
 (function(){try{var t=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'}).format(new Date());document.querySelectorAll('.gw-kasten[data-bis]').forEach(function(b){if(t<=b.getAttribute('data-bis'))b.hidden=false;});}catch(e){}})();
+
+/* E5 Video-Header */
+(function () {
+  var reduce = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+  var sd = !!(navigator.connection && navigator.connection.saveData);
+  var pausiert = reduce || sd;
+  var ICON_P = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg>', ICON_A = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>';
+  function sync() {
+    var vs = document.querySelectorAll("video[data-vh]");
+    for (var i = 0; i < vs.length; i++) {
+      var v = vs[i], s = v.closest(".slide"), an = !pausiert && s && s.classList.contains("aktiv") && !s.classList.contains("klon") && !document.hidden;
+      if (an) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.pause(); }
+    }
+    var bs = document.querySelectorAll("[data-vh-pause]");
+    for (var j = 0; j < bs.length; j++) { bs[j].innerHTML = pausiert ? ICON_A : ICON_P; bs[j].setAttribute("aria-label", pausiert ? "Video abspielen" : "Video anhalten"); bs[j].setAttribute("aria-pressed", pausiert ? "true" : "false"); }
+  }
+  document.addEventListener("click", function (e) { var b = e.target.closest && e.target.closest("[data-vh-pause]"); if (!b) return; pausiert = !pausiert; sync(); });
+  document.addEventListener("visibilitychange", sync);
+  function start() {
+    var sl = document.querySelector(".slider"); if (!sl || !document.querySelector("video[data-vh]")) return;
+    new MutationObserver(sync).observe(sl, { attributes: true, attributeFilter: ["class", "hidden"], subtree: true });
+    sync(); setTimeout(sync, 600);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+})();

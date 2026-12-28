@@ -1239,3 +1239,12 @@ footer .fk:hover, footer .fk:focus-visible { filter: brightness(1.08); }
 .blinks .l-tix svg.ico{color:#0b6b3a}.blinks a.tix-btn{display:inline-block;margin-top:4px;padding:7px 14px;border-radius:999px;background:var(--blue-dd);color:#fff;text-decoration:none;font-size:15px}.blinks a.tix-btn:hover{filter:brightness(1.1)}.blinks .tix-anz{font-size:11px;font-weight:400;opacity:.85}
 /* E5 Gewinnspiel-Kasten */
 .gw-kasten{padding:28px 0 10px}.gwk-in{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:center;background:#fff;border:1px solid #e6dcd0;border-left:6px solid #004ebe;border-radius:14px;padding:14px 16px}.gwk-bild img{display:block;width:150px;height:150px;border-radius:10px;object-fit:cover}.gwk-band{display:inline-block;margin:0 0 6px;background:#004ebe;color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em;padding:3px 9px;border-radius:4px}.gw-kasten h2{margin:0 0 6px;font-size:clamp(18px,3.6vw,22px);line-height:1.25;color:#1b2236}.gw-kasten p{margin:0 0 6px;font-size:15.5px;line-height:1.45}.gwk-links{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:8px 0}.gwk-btn{display:inline-block;padding:8px 16px;border-radius:999px;background:#004ebe;color:#fff!important;font-weight:700;text-decoration:none}.gwk-tn{font-weight:700;color:#004ebe}.gw-kasten .gwk-klein{font-size:12.5px;color:#5b6170;margin:0}@media(max-width:560px){.gwk-in{grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:start;padding:12px}.gwk-bild img{width:84px;height:84px}}
+
+/* E5 Video-Header */
+.slide .bg.bgv, .slide.aktiv .bg.bgv { width: 100%; height: 100%; object-fit: cover; transform: none; transition: none; background: #0d1b3a; }
+.slide .vh-pause { position: absolute; right: 12px; bottom: 12px; z-index: 3; width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,.55); background: rgba(0,0,0,.4); color: #fff; display: grid; place-items: center; cursor: pointer; padding: 0; }
+.slide .vh-pause:hover, .slide .vh-pause:focus-visible { background: rgba(0,0,0,.7); }
+.slide .vh-pause svg { width: 16px; height: 16px; fill: currentColor; }
+.slide.v10.sf-vh .leiste { background: #004ebe; }
+.slide.v10.sf-vh .foto::after { background: linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(6,14,40,.70) 100%); }
+.slide.v10.sf-fw .foto .sb { right: 12px; top: 10px; }
