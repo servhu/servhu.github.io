@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-54-1-1@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART:20261229T153000
+SUMMARY:Der Regenbogenfisch im Scala Cinema
+LOCATION:Scala Cinema\, Uhlandstraße 9
+DESCRIPTION:Dienstag\, 29.12.2026\, 15:30 Uhr und Mittwoch\, 30.12.2026\, 15:30 Uhr und Freitag\, 01.01.2027\, 15:30 Uhr und Samstag\, 02.01.2027\, 15:30 Uhr und Sonntag\, 03.01.2027\, 15:30 Uhr\nMehr Infos: https://meinlev.de/termin/der-regenbogenfisch-im-scala-cinema-2026-12-29/
+URL:https://meinlev.de/termin/der-regenbogenfisch-im-scala-cinema-2026-12-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-54-2-1@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART:20261230T153000
+SUMMARY:Der Regenbogenfisch im Scala Cinema
+LOCATION:Scala Cinema\, Uhlandstraße 9
+DESCRIPTION:Dienstag\, 29.12.2026\, 15:30 Uhr und Mittwoch\, 30.12.2026\, 15:30 Uhr und Freitag\, 01.01.2027\, 15:30 Uhr und Samstag\, 02.01.2027\, 15:30 Uhr und Sonntag\, 03.01.2027\, 15:30 Uhr\nMehr Infos: https://meinlev.de/termin/der-regenbogenfisch-im-scala-cinema-2026-12-29/
+URL:https://meinlev.de/termin/der-regenbogenfisch-im-scala-cinema-2026-12-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-54-3-1@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART:20270101T153000
+SUMMARY:Der Regenbogenfisch im Scala Cinema
+LOCATION:Scala Cinema\, Uhlandstraße 9
+DESCRIPTION:Dienstag\, 29.12.2026\, 15:30 Uhr und Mittwoch\, 30.12.2026\, 15:30 Uhr und Freitag\, 01.01.2027\, 15:30 Uhr und Samstag\, 02.01.2027\, 15:30 Uhr und Sonntag\, 03.01.2027\, 15:30 Uhr\nMehr Infos: https://meinlev.de/termin/der-regenbogenfisch-im-scala-cinema-2026-12-29/
+URL:https://meinlev.de/termin/der-regenbogenfisch-im-scala-cinema-2026-12-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-54-4-1@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART:20270102T153000
+SUMMARY:Der Regenbogenfisch im Scala Cinema
+LOCATION:Scala Cinema\, Uhlandstraße 9
+DESCRIPTION:Dienstag\, 29.12.2026\, 15:30 Uhr und Mittwoch\, 30.12.2026\, 15:30 Uhr und Freitag\, 01.01.2027\, 15:30 Uhr und Samstag\, 02.01.2027\, 15:30 Uhr und Sonntag\, 03.01.2027\, 15:30 Uhr\nMehr Infos: https://meinlev.de/termin/der-regenbogenfisch-im-scala-cinema-2026-12-29/
+URL:https://meinlev.de/termin/der-regenbogenfisch-im-scala-cinema-2026-12-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-54-5-1@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART:20270103T153000
+SUMMARY:Der Regenbogenfisch im Scala Cinema
+LOCATION:Scala Cinema\, Uhlandstraße 9
+DESCRIPTION:Dienstag\, 29.12.2026\, 15:30 Uhr und Mittwoch\, 30.12.2026\, 15:30 Uhr und Freitag\, 01.01.2027\, 15:30 Uhr und Samstag\, 02.01.2027\, 15:30 Uhr und Sonntag\, 03.01.2027\, 15:30 Uhr\nMehr Infos: https://meinlev.de/termin/der-regenbogenfisch-im-scala-cinema-2026-12-29/
+URL:https://meinlev.de/termin/der-regenbogenfisch-im-scala-cinema-2026-12-29/
+END:VEVENT
+END:VCALENDAR

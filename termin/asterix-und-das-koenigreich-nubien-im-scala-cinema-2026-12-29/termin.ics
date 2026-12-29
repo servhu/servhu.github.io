@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-55-1-1@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART:20261229T160000
+SUMMARY:Asterix und das Königreich Nubien im Scala Cinema
+LOCATION:Scala Cinema\, Uhlandstraße 9
+DESCRIPTION:Dienstag\, 29.12.2026\, 16 Uhr und Mittwoch\, 30.12.2026\, 16 Uhr und Freitag\, 01.01.2027\, 16 Uhr und Samstag\, 02.01.2027\, 16 Uhr und Sonntag\, 03.01.2027\, 16 Uhr\nMehr Infos: https://meinlev.de/termin/asterix-und-das-koenigreich-nubien-im-scala-cinema-2026-12-29/
+URL:https://meinlev.de/termin/asterix-und-das-koenigreich-nubien-im-scala-cinema-2026-12-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-55-2-1@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART:20261230T160000
+SUMMARY:Asterix und das Königreich Nubien im Scala Cinema
+LOCATION:Scala Cinema\, Uhlandstraße 9
+DESCRIPTION:Dienstag\, 29.12.2026\, 16 Uhr und Mittwoch\, 30.12.2026\, 16 Uhr und Freitag\, 01.01.2027\, 16 Uhr und Samstag\, 02.01.2027\, 16 Uhr und Sonntag\, 03.01.2027\, 16 Uhr\nMehr Infos: https://meinlev.de/termin/asterix-und-das-koenigreich-nubien-im-scala-cinema-2026-12-29/
+URL:https://meinlev.de/termin/asterix-und-das-koenigreich-nubien-im-scala-cinema-2026-12-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-55-3-1@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART:20270101T160000
+SUMMARY:Asterix und das Königreich Nubien im Scala Cinema
+LOCATION:Scala Cinema\, Uhlandstraße 9
+DESCRIPTION:Dienstag\, 29.12.2026\, 16 Uhr und Mittwoch\, 30.12.2026\, 16 Uhr und Freitag\, 01.01.2027\, 16 Uhr und Samstag\, 02.01.2027\, 16 Uhr und Sonntag\, 03.01.2027\, 16 Uhr\nMehr Infos: https://meinlev.de/termin/asterix-und-das-koenigreich-nubien-im-scala-cinema-2026-12-29/
+URL:https://meinlev.de/termin/asterix-und-das-koenigreich-nubien-im-scala-cinema-2026-12-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-55-4-1@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART:20270102T160000
+SUMMARY:Asterix und das Königreich Nubien im Scala Cinema
+LOCATION:Scala Cinema\, Uhlandstraße 9
+DESCRIPTION:Dienstag\, 29.12.2026\, 16 Uhr und Mittwoch\, 30.12.2026\, 16 Uhr und Freitag\, 01.01.2027\, 16 Uhr und Samstag\, 02.01.2027\, 16 Uhr und Sonntag\, 03.01.2027\, 16 Uhr\nMehr Infos: https://meinlev.de/termin/asterix-und-das-koenigreich-nubien-im-scala-cinema-2026-12-29/
+URL:https://meinlev.de/termin/asterix-und-das-koenigreich-nubien-im-scala-cinema-2026-12-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-55-5-1@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART:20270103T160000
+SUMMARY:Asterix und das Königreich Nubien im Scala Cinema
+LOCATION:Scala Cinema\, Uhlandstraße 9
+DESCRIPTION:Dienstag\, 29.12.2026\, 16 Uhr und Mittwoch\, 30.12.2026\, 16 Uhr und Freitag\, 01.01.2027\, 16 Uhr und Samstag\, 02.01.2027\, 16 Uhr und Sonntag\, 03.01.2027\, 16 Uhr\nMehr Infos: https://meinlev.de/termin/asterix-und-das-koenigreich-nubien-im-scala-cinema-2026-12-29/
+URL:https://meinlev.de/termin/asterix-und-das-koenigreich-nubien-im-scala-cinema-2026-12-29/
+END:VEVENT
+END:VCALENDAR
