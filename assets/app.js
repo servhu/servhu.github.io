@@ -742,3 +742,5 @@
 })();
 /* E5 Aktuell-Hinweis */
 (function(){try{var d=new Date(),t=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin'}).format(d);document.querySelectorAll('.akt-box[data-bis]').forEach(function(b){if(t>=b.getAttribute('data-von')&&t<=b.getAttribute('data-bis'))b.hidden=false;});}catch(e){}})();
+/* E5 AdSense-Einwilligung */
+(function(){var w=window;w.googlefc=w.googlefc||{};w.googlefc.callbackQueue=w.googlefc.callbackQueue||[];w.googlefc.callbackQueue.push({'CONSENT_API_READY':function(){document.querySelectorAll('[data-cmp-einst]').forEach(function(a){a.hidden=false;a.addEventListener('click',function(e){e.preventDefault();if(w.googlefc&&w.googlefc.showRevocationMessage)w.googlefc.showRevocationMessage();});});}});})();
