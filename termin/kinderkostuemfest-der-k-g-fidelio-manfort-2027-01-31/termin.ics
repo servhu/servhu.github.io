@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-47@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART:20270131T140000
+SUMMARY:Kinderkostümfest der K.G. Fidelio Manfort
+LOCATION:Jugendhaus Lindenhof\, Weiherstraße 49
+DESCRIPTION:Sonntag\, 31.01.2027\, 14 Uhr (Einlass 13 Uhr)\nMehr Infos: https://meinlev.de/termin/kinderkostuemfest-der-k-g-fidelio-manfort-2027-01-31/
+URL:https://meinlev.de/termin/kinderkostuemfest-der-k-g-fidelio-manfort-2027-01-31/
+END:VEVENT
+END:VCALENDAR
