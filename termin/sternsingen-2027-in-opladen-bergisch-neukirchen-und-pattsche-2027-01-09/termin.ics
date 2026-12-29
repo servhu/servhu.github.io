@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-56-1-1@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:Sternsingen 2027 in Opladen\, Bergisch Neukirchen und Pattscheid
+LOCATION:Pfarrei St. Remigius: Opladen\, Bergisch Neukirchen\, Pattscheid
+DESCRIPTION:Samstag\, 09.01.2027\, und Sonntag\, 10.01.2027\nMehr Infos: https://meinlev.de/termin/sternsingen-2027-in-opladen-bergisch-neukirchen-und-pattsche-2027-01-09/
+URL:https://meinlev.de/termin/sternsingen-2027-in-opladen-bergisch-neukirchen-und-pattsche-2027-01-09/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-56-2-1@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:Sternsingen 2027 in Opladen\, Bergisch Neukirchen und Pattscheid
+LOCATION:Pfarrei St. Remigius: Opladen\, Bergisch Neukirchen\, Pattscheid
+DESCRIPTION:Samstag\, 09.01.2027\, und Sonntag\, 10.01.2027\nMehr Infos: https://meinlev.de/termin/sternsingen-2027-in-opladen-bergisch-neukirchen-und-pattsche-2027-01-09/
+URL:https://meinlev.de/termin/sternsingen-2027-in-opladen-bergisch-neukirchen-und-pattsche-2027-01-09/
+END:VEVENT
+END:VCALENDAR

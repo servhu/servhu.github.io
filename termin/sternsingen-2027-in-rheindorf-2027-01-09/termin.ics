@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-59@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART:20270109T113000
+SUMMARY:Sternsingen 2027 in Rheindorf
+LOCATION:Pfarrei St. Aldegundis\, Rheindorf
+DESCRIPTION:Samstag\, 09.01.2027\, ab 11:30 Uhr (Rheindorf-Nord)\nMehr Infos: https://meinlev.de/termin/sternsingen-2027-in-rheindorf-2027-01-09/
+URL:https://meinlev.de/termin/sternsingen-2027-in-rheindorf-2027-01-09/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-57@meinlev.de
+DTSTAMP:20261229T080000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270110
+SUMMARY:Sternsingen 2027 in Bürrig\, Küppersteg und Wiesdorf
+LOCATION:Pfarrei St. Stephanus: Bürrig\, Küppersteg\, Wiesdorf
+DESCRIPTION:Samstag\, 02.01.2027 bis Samstag\, 09.01.2027\nMehr Infos: https://meinlev.de/termin/sternsingen-2027-in-buerrig-kueppersteg-und-wiesdorf-2027-01-02/
+URL:https://meinlev.de/termin/sternsingen-2027-in-buerrig-kueppersteg-und-wiesdorf-2027-01-02/
+END:VEVENT
+END:VCALENDAR
