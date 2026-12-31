@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:neu-24@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270624T200000
+SUMMARY:Jin Jim bei den Leverkusener Jazztagen
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Donnerstag\, 24.06.2027\, 20 Uhr\nMehr Infos: https://meinlev.de/termin/jin-jim-bei-den-leverkusener-jazztagen-2027-06-24/
+URL:https://meinlev.de/termin/jin-jim-bei-den-leverkusener-jazztagen-2027-06-24/
+END:VEVENT
+END:VCALENDAR
