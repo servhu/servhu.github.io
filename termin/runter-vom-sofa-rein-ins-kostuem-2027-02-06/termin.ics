@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-76@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270206T190000
+SUMMARY:Runter vom Sofa. Rein ins Kostüm.
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Samstag\, 06.02.2027\, 19 Uhr\nMehr Infos: https://meinlev.de/termin/runter-vom-sofa-rein-ins-kostuem-2027-02-06/
+URL:https://meinlev.de/termin/runter-vom-sofa-rein-ins-kostuem-2027-02-06/
+END:VEVENT
+END:VCALENDAR

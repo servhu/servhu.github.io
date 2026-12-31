@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-73@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270510T153000
+SUMMARY:Als der kleine Koriander kam: Figurentheater für Kinder
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Montag\, 10.05.2027\, 15:30 Uhr\nMehr Infos: https://meinlev.de/termin/als-der-kleine-koriander-kam-figurentheater-fuer-kinder-2027-05-10/
+URL:https://meinlev.de/termin/als-der-kleine-koriander-kam-figurentheater-fuer-kinder-2027-05-10/
+END:VEVENT
+END:VCALENDAR

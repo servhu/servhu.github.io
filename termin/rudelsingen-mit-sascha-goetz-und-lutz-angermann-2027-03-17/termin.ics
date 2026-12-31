@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-67@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270317T200000
+SUMMARY:Rudelsingen mit Sascha Götz und Lutz Angermann
+LOCATION:Erholungshaus\, Nobelstraße 37
+DESCRIPTION:Mittwoch\, 17.03.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/rudelsingen-mit-sascha-goetz-und-lutz-angermann-2027-03-17/
+URL:https://meinlev.de/termin/rudelsingen-mit-sascha-goetz-und-lutz-angermann-2027-03-17/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-75@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270601T193000
+SUMMARY:Stolz: Premiere der Young Actors
+LOCATION:Forum\, Am Büchelter Hof 9
+DESCRIPTION:Dienstag\, 01.06.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/stolz-premiere-der-young-actors-2027-06-01/
+URL:https://meinlev.de/termin/stolz-premiere-der-young-actors-2027-06-01/
+END:VEVENT
+END:VCALENDAR

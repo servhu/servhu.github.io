@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-68@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270602T200000
+SUMMARY:Gerd Dudenhöffer spielt Heinz Becker: Das Leben ist das Ende
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Mittwoch\, 02.06.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/gerd-dudenhoeffer-spielt-heinz-becker-das-leben-ist-das-ende-2027-06-02/
+URL:https://meinlev.de/termin/gerd-dudenhoeffer-spielt-heinz-becker-das-leben-ist-das-ende-2027-06-02/
+END:VEVENT
+END:VCALENDAR
