@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-81@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270827T180000
+SUMMARY:LiH-HitDorffest 2027
+LOCATION:Kirmesplatz an der Stadthalle\, Hitdorfer Straße 113
+DESCRIPTION:Freitag\, 27.08.2027\, 18 Uhr\, bis Sonntag\, 29.08.2027\, 23 Uhr\nMehr Infos: https://meinlev.de/termin/lih-hitdorffest-2027-2027-08-27/
+URL:https://meinlev.de/termin/lih-hitdorffest-2027-2027-08-27/
+END:VEVENT
+END:VCALENDAR

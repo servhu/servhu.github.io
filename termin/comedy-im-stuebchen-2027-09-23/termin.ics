@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-82@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270923T200000
+SUMMARY:Comedy im Stübchen
+LOCATION:Stadthalle Hitdorf\, Hitdorfer Straße 113
+DESCRIPTION:Donnerstag\, 23.09.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/comedy-im-stuebchen-2027-09-23/
+URL:https://meinlev.de/termin/comedy-im-stuebchen-2027-09-23/
+END:VEVENT
+END:VCALENDAR

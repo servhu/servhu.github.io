@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-77@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270313T110000
+SUMMARY:„Wir für Hitdorf“: Reinigung der Rheinauen
+LOCATION:Heimatmuseum „Türmchen am Werth“\, Am Werth 1
+DESCRIPTION:Samstag\, 13.03.2027\, 11 Uhr\nMehr Infos: https://meinlev.de/termin/wir-fuer-hitdorf-reinigung-der-rheinauen-2027-03-13/
+URL:https://meinlev.de/termin/wir-fuer-hitdorf-reinigung-der-rheinauen-2027-03-13/
+END:VEVENT
+END:VCALENDAR

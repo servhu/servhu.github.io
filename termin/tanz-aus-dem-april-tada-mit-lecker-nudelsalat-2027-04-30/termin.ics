@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-79@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270430T190000
+SUMMARY:Tanz aus dem April „TADA“ mit Lecker Nudelsalat
+LOCATION:Stadthalle Hitdorf\, Hitdorfer Straße 113
+DESCRIPTION:Freitag\, 30.04.2027\, 19 Uhr (Liveband ab 21 Uhr)\nMehr Infos: https://meinlev.de/termin/tanz-aus-dem-april-tada-mit-lecker-nudelsalat-2027-04-30/
+URL:https://meinlev.de/termin/tanz-aus-dem-april-tada-mit-lecker-nudelsalat-2027-04-30/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-80@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270717T190000
+SUMMARY:LiH Fährparty auf der Hitdorfer Fähre „St. Michael“
+LOCATION:Hitdorfer Fähre „St. Michael“
+DESCRIPTION:Samstag\, 17.07.2027\, 19 Uhr (Einlass 18 Uhr)\nMehr Infos: https://meinlev.de/termin/lih-faehrparty-auf-der-hitdorfer-faehre-st-michael-2027-07-17/
+URL:https://meinlev.de/termin/lih-faehrparty-auf-der-hitdorfer-faehre-st-michael-2027-07-17/
+END:VEVENT
+END:VCALENDAR
