@@ -644,7 +644,7 @@
     h.classList.toggle("vorbei", st === "vorbei");
     var bb = $("[data-bild]", rootEl); if (bb) bb.classList.toggle("vorbei", st === "vorbei");
     if (pill) { pill.hidden = st === "kommt"; pill.textContent = st === "vorbei" ? "vorbei" : (ruht(t) ? (wiederAb(t) ? "wieder offen ab " + wiederAb(t) : "Ruhetag") : t.s === t.e && !heuteBegonnen(t) ? "heute" : "läuft gerade"); }
-    if (hint) hint.hidden = st !== "vorbei";
+    if (hint) { if (st === "vorbei" && !hint.textContent) hint.textContent = "Dieser Termin ist vorbei. Schau bei den ähnlichen Terminen unten oder auf der Seite des Veranstalters."; hint.hidden = st !== "vorbei"; }
     /* Deutlicher Hinweis direkt unter dem Kopf, wenn der Termin vorbei ist (B 23.12.) */
     var lst = $(".hero-leiste", rootEl), alt = $(".vorbei-banner", rootEl);
     if (lst) lst.classList.toggle("vorbei", st === "vorbei");
