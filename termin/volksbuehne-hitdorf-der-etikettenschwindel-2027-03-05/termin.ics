@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-89-1-1@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270305T200000
+SUMMARY:Volksbühne Hitdorf: Der Etikettenschwindel
+LOCATION:Alte Zündholzfabrik – Volksbühne Hitdorf\, Hitdorfer Straße 169
+DESCRIPTION:Freitag\, 05.03.2027\, 20 Uhr\, und Sonntag\, 07.03.2027\, 12 Uhr\nMehr Infos: https://meinlev.de/termin/volksbuehne-hitdorf-der-etikettenschwindel-2027-03-05/
+URL:https://meinlev.de/termin/volksbuehne-hitdorf-der-etikettenschwindel-2027-03-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-89-2-1@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270307T120000
+SUMMARY:Volksbühne Hitdorf: Der Etikettenschwindel
+LOCATION:Alte Zündholzfabrik – Volksbühne Hitdorf\, Hitdorfer Straße 169
+DESCRIPTION:Freitag\, 05.03.2027\, 20 Uhr\, und Sonntag\, 07.03.2027\, 12 Uhr\nMehr Infos: https://meinlev.de/termin/volksbuehne-hitdorf-der-etikettenschwindel-2027-03-05/
+URL:https://meinlev.de/termin/volksbuehne-hitdorf-der-etikettenschwindel-2027-03-05/
+END:VEVENT
+END:VCALENDAR
