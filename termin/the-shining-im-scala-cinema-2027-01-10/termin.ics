@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-66-1-1@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270110T194500
+SUMMARY:The Shining im Scala Cinema
+LOCATION:Scala Cinema\, Uhlandstraße 9
+DESCRIPTION:Sonntag\, 10.01.2027\, 19:45 Uhr und Montag\, 25.01.2027\, 20:15 Uhr\nMehr Infos: https://meinlev.de/termin/the-shining-im-scala-cinema-2027-01-10/
+URL:https://meinlev.de/termin/the-shining-im-scala-cinema-2027-01-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:so-66-2-1@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270125T201500
+SUMMARY:The Shining im Scala Cinema
+LOCATION:Scala Cinema\, Uhlandstraße 9
+DESCRIPTION:Sonntag\, 10.01.2027\, 19:45 Uhr und Montag\, 25.01.2027\, 20:15 Uhr\nMehr Infos: https://meinlev.de/termin/the-shining-im-scala-cinema-2027-01-10/
+URL:https://meinlev.de/termin/the-shining-im-scala-cinema-2027-01-10/
+END:VEVENT
+END:VCALENDAR
