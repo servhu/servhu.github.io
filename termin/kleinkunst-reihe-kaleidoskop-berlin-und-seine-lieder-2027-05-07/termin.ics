@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-86@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270507T193000
+SUMMARY:Kleinkunst-Reihe Kaleidoskop: Berlin und seine Lieder
+LOCATION:Altes Bürgermeisteramt\, Bergische Landstraße 28
+DESCRIPTION:Freitag\, 07.05.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/kleinkunst-reihe-kaleidoskop-berlin-und-seine-lieder-2027-05-07/
+URL:https://meinlev.de/termin/kleinkunst-reihe-kaleidoskop-berlin-und-seine-lieder-2027-05-07/
+END:VEVENT
+END:VCALENDAR

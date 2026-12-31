@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-88@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20271203T193000
+SUMMARY:Kleinkunst-Reihe Kaleidoskop: „Adventsflüstern“
+LOCATION:Altes Bürgermeisteramt\, Bergische Landstraße 28
+DESCRIPTION:Freitag\, 03.12.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/kleinkunst-reihe-kaleidoskop-adventsfluestern-2027-12-03/
+URL:https://meinlev.de/termin/kleinkunst-reihe-kaleidoskop-adventsfluestern-2027-12-03/
+END:VEVENT
+END:VCALENDAR

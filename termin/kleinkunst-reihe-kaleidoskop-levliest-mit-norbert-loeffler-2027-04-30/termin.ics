@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-85@meinlev.de
+DTSTAMP:20261231T080000Z
+DTSTART:20270430T193000
+SUMMARY:Kleinkunst-Reihe Kaleidoskop: LEVLIEST mit Norbert Löffler
+LOCATION:Altes Bürgermeisteramt\, Bergische Landstraße 28
+DESCRIPTION:Freitag\, 30.04.2027\, 19:30 Uhr\nMehr Infos: https://meinlev.de/termin/kleinkunst-reihe-kaleidoskop-levliest-mit-norbert-loeffler-2027-04-30/
+URL:https://meinlev.de/termin/kleinkunst-reihe-kaleidoskop-levliest-mit-norbert-loeffler-2027-04-30/
+END:VEVENT
+END:VCALENDAR
