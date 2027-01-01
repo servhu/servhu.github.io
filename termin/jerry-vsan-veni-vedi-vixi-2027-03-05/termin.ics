@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mein Leverkusen Termine//DE
+BEGIN:VEVENT
+UID:so-90@meinlev.de
+DTSTAMP:20270101T080000Z
+DTSTART:20270305T200000
+SUMMARY:Jerry Vsan: VENI\, VEDI\, VIXI
+LOCATION:Scala Club\, Uhlandstraße 9
+DESCRIPTION:Freitag\, 05.03.2027\, 20 Uhr (Einlass 19 Uhr)\nMehr Infos: https://meinlev.de/termin/jerry-vsan-veni-vedi-vixi-2027-03-05/
+URL:https://meinlev.de/termin/jerry-vsan-veni-vedi-vixi-2027-03-05/
+END:VEVENT
+END:VCALENDAR
